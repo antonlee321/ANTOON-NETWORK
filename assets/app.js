@@ -1,6 +1,9 @@
+import { flightMarkup, mountFlight } from './home-flight.js';
+import { mountStageRadio } from './stage-radio.js';
 import { animateHome } from './home-motion.js';
 import { startBackgroundMusic } from './background-music.js';
 import { showOpening } from './opening.js';
+import { setupMobileNav } from './mobile-nav.js';
 import { site, routeOf, mediaPath } from './paths.js';
 import { isEnglish, t, toggleLanguage, translateTree, updateLanguageChrome } from './i18n.js';
 
@@ -45,22 +48,6 @@ function pageHead(title, subtitle, description) {
     <h1 lang="en">${title}</h1><p>${description}</p></div></section>`;
 }
 
-const worlds = [
-  {name: 'Photos', cn: '相册', key: 'photos', art: 'camera', text: '按日期与活动翻阅影像。'},
-  {name: 'Stage', cn: '直拍', key: 'stage', art: 'spotlight', text: '从歌曲和场合找到想重看的舞台。'},
-  {name: 'Music', cn: '音乐', key: 'music', art: 'vinyl', text: '个人ost、翻唱、推荐歌单'},
-  {name: 'Interviews', cn: '采访', key: 'interview', route: 'interviews', art: 'magazine', text: '杂志、视频与电台里的对话。'},
-  {name: 'TON-AIR', cn: '个人音乐博客', key: 'ton-air', art: 'journal', text: 'Keep Your Own Tune ON', lang: 'en'}
-];
-
-function worldCard(world) {
-  const content = `<span class="world-art ${world.key}">${icon(world.art)}</span>
-    <span class="world-copy"><span class="world-title"><strong lang="en">${world.name}</strong><span>${world.cn}</span></span>
-    <span class="world-desc"${world.lang ? ` lang="${world.lang}"` : ''}>${world.text}</span></span>`;
-  return world.future ? `<div class="world-card">${content}</div>` :
-    `<a class="world-card" href="${site((world.route || world.key) + '/')}">${content}</a>`;
-}
-
 function home() {
   return `<section class="hero">
     <div class="shell hero-inner">
@@ -94,21 +81,7 @@ function home() {
       </div>
     </div>
   </section>
-  <section class="shell collection" id="collection">
-    <div class="section-head"><h2 lang="en">${star}Still Dreaming</h2><span lang="en">THE COLLECTION</span></div>
-    <div class="world-grid">${worlds.map(worldCard).join('')}</div>
-  </section>`;
-}
-
-function stageCard(item) {
-  const id = youtubeId(item.url);
-  const preview = id ? `<img src="https://i.ytimg.com/vi/${id}/mqdefault.jpg" data-video-id="${id}" width="320" height="180" alt="" loading="lazy" decoding="async"><span class="play" aria-hidden="true">▶</span>` : icon('spotlight');
-  return `<article class="stage-card" id="${escape(item.id)}">
-    ${id ? `<button type="button" class="stage-preview" data-media="${escape(item.id)}" aria-label="${isEnglish() ? 'Play' : '播放'} ${escape(field(item, 'title'))}，${escape(field(item, 'event'))}，${item.date}">${preview}</button>` : `<a class="stage-preview" href="${escape(item.url)}" ${external} aria-label="${isEnglish() ? 'Watch' : '观看'} ${escape(field(item, 'title'))}">${preview}</a>`}
-    <div class="card-content">${stamp(item.date)}<h2>${escape(field(item, 'title'))}</h2>
-    <p class="event">${escape(field(item, 'event'))}</p>${tags(item)}${field(item, 'note') ? `<p>${escape(field(item, 'note'))}</p>` : ''}
-    <div class="attribution"><span>${label(item)}</span>${sourceLink(item)}</div></div>
-  </article>`;
+  ${flightMarkup((route) => site(route + '/'))}`;
 }
 
 function photoCard(item) {
@@ -131,16 +104,14 @@ function filters(items, definitions) {
   }).join('')}<button type="reset" class="reset">清除筛选</button></form>`;
 }
 
-function archive(items, isStage, criteriaBefore = {}) {
-  const records = items.filter((item) => item.type === (isStage ? 'stage' : 'photo'));
+function photoArchive(items, criteriaBefore = {}) {
+  const records = items.filter((item) => item.type === 'photo');
   if (!records.length) {
-    document.querySelector('#archive').innerHTML = isStage ? '<p class="empty">目前没有舞台记录。</p>' :
-      `<div class="photo-empty"><div class="empty-print" aria-hidden="true">${icon('camera')}</div>
+    document.querySelector('#archive').innerHTML = `<div class="photo-empty"><div class="empty-print" aria-hidden="true">${icon('camera')}</div>
         <div><h2>相册等候第一张照片</h2><p>取得作者许可或确认可转载授权后，照片会按活动和日期整理在这里。</p><a class="source-link" href="${site('about/')}#contact">了解收录与授权</a></div></div>`;
     return;
   }
-  const definitions = isStage ? [['song', '歌曲'], ['event', '场合'], ['date', '日期']] :
-    [['event', '活动'], ['date', '日期']];
+  const definitions = [['event', '活动'], ['date', '日期']];
   const container = document.querySelector('#archive');
   container.innerHTML = `${filters(records, definitions)}<p id="result-count" class="result-count" role="status"></p><div id="results"></div>`;
   const form = container.querySelector('form');
@@ -154,8 +125,6 @@ function archive(items, isStage, criteriaBefore = {}) {
     container.querySelector('#result-count').textContent = isEnglish() ? `${matches.length} ${matches.length === 1 ? 'record' : 'records'}` : `${matches.length} 条记录`;
     if (!matches.length) {
       results.innerHTML = '<p class="empty">没有符合条件的记录。</p>';
-    } else if (isStage) {
-      results.innerHTML = `<div class="archive-grid">${matches.map(stageCard).join('')}</div>`;
     } else {
       const groups = new Map();
       for (const item of matches) {
@@ -171,15 +140,6 @@ function archive(items, isStage, criteriaBefore = {}) {
   }
   form.addEventListener('change', update);
   form.addEventListener('reset', () => requestAnimationFrame(update));
-  container.addEventListener('error', (event) => {
-    const image = event.target;
-    if (!image.matches('.stage-preview img[data-video-id]')) return;
-    if (image.src.endsWith('/hqdefault.jpg')) {
-      image.remove();
-    } else {
-      image.src = `https://i.ytimg.com/vi/${image.dataset.videoId}/hqdefault.jpg`;
-    }
-  }, true);
   container.addEventListener('click', (event) => {
     const trigger = event.target.closest('[data-media]');
     if (trigger) openMedia(records.find((item) => item.id === trigger.dataset.media));
@@ -188,11 +148,9 @@ function archive(items, isStage, criteriaBefore = {}) {
 }
 
 function openMedia(item) {
-  const id = item.type === 'stage' ? youtubeId(item.url) : null;
   dialog.innerHTML = `<div class="dialog-head"><h2 id="media-title">${escape(field(item, 'title'))}</h2>
     <form method="dialog"><button class="close" aria-label="关闭">×</button></form></div>
-    ${id ? `<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1" title="${escape(field(item, 'title'))} · YouTube" allow="autoplay; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe>` :
-    `<img class="dialog-photo" src="${escape(mediaPath(item.image))}" alt="${escape(field(item, 'alt'))}">`}
+    <img class="dialog-photo" src="${escape(mediaPath(item.image))}" alt="${escape(field(item, 'alt'))}">
     <div class="dialog-caption">${stamp(item.date)} <span>${label(item)}</span>${sourceLink(item)}</div>`;
   translateTree(dialog);
   dialog.showModal();
@@ -235,6 +193,9 @@ function episodeCards(episodes) {
         <ul class="episode-links" aria-label="${escape(field(episode, 'title'))}${isEnglish() ? ' listening links' : ' 的收听链接'}">
           ${services.filter(([key]) => episode[key]).map(([key, name]) =>
             `<li><a class="episode-key ${key}" href="${escape(episode[key])}" ${external} lang="en"><span class="episode-key-icon" aria-hidden="true"></span>${name}</a></li>`).join('')}
+          <li>${episode.subtitles
+            ? `<a class="episode-key subtitles" href="${escape(episode.subtitles)}" ${external} lang="${isEnglish() ? 'en' : 'zh-CN'}"><span class="episode-key-icon" aria-hidden="true"></span>${t('中文字幕版')}</a>`
+            : `<span class="episode-key subtitles" role="link" aria-disabled="true" lang="${isEnglish() ? 'en' : 'zh-CN'}"><span class="episode-key-icon" aria-hidden="true"></span>${t('中文字幕版')}</span>`}</li>
         </ul>
       </div>
     </article>`).join('')}</div>`;
@@ -293,6 +254,7 @@ const music = startBackgroundMusic(audio, { hold: Boolean(opening) && !routeOf(l
 function scrollToHash() {
   if (location.hash) document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView();
 }
+const mobileNavigation = setupMobileNav();
 let currentPage;
 let renderVersion = 0;
 let stopPageMotion;
@@ -304,8 +266,10 @@ async function render({ navigation = false, changingLanguage = false } = {}) {
   const firstPage = currentPage === undefined;
   const version = ++renderVersion;
   currentPage = page;
+  if (!changingLanguage) mobileNavigation.close();
   stopPageMotion?.();
   stopPageMotion = undefined;
+  main.removeAttribute('lang');
   if (dialog.open) dialog.close();
   document.body.classList.remove('home-page', 'photos-page', 'stage-page', 'ton-air-page', 'music-page', 'about-page', 'interviews-page');
   if (!page || Object.hasOwn(titles, page)) document.body.classList.add(`${page || 'home'}-page`);
@@ -325,15 +289,27 @@ async function render({ navigation = false, changingLanguage = false } = {}) {
         main.innerHTML = home();
         music.updateButtons();
         translateTree(main);
+        const stopFlight = mountFlight(main.querySelector('.flight'));
+        let stopHero;
+        stopPageMotion = () => {
+          stopHero?.();
+          stopFlight();
+        };
         const animate = () => {
-          if (version === renderVersion) stopPageMotion = animateHome(main.querySelector('.hero'));
+          if (version === renderVersion) stopHero = animateHome(main.querySelector('.hero'));
         };
         if (firstPage && opening) {
           showOpening(opening, {
             onEnter: music.release,
-            onClose: () => {
+            onClose: (keyboard) => {
               animate();
-              main.focus({preventScroll: true});
+              if (keyboard) {
+                const target = main.querySelector(location.hash === '#collection' ? '#flight-title' : '.hero h1');
+                if (target) {
+                  target.tabIndex = -1;
+                  target.focus({preventScroll: true});
+                }
+              }
               scrollToHash();
             }
           });
@@ -342,16 +318,21 @@ async function render({ navigation = false, changingLanguage = false } = {}) {
         animate();
         break;
       }
-      case 'photos':
-      case 'stage': {
-        const stage = page === 'stage';
-        main.innerHTML = `${stage ? pageHead('Stage', 'UNDER THE SPOTLIGHT', '收录 ANTON 的公开舞台直拍，按歌曲、场合和日期查找。') :
-          pageHead('Photos', 'THE PHOTO ALBUM', '按日期和活动整理的相册。点击照片可查看大图。')}
+      case 'photos': {
+        main.innerHTML = `${pageHead('Photos', 'THE PHOTO ALBUM', '按日期和活动整理的相册。点击照片可查看大图。')}
           <div class="shell archive" id="archive" aria-label="档案记录"><p class="empty">正在读取档案…</p></div>`;
         translateTree(main);
-        const records = await getData(stage ? 'stage' : 'photos');
+        const records = await getData('photos');
         if (version !== renderVersion) return;
-        archive(records, stage, criteriaBefore);
+        photoArchive(records, criteriaBefore);
+        break;
+      }
+      case 'stage': {
+        main.innerHTML = '<p class="shell empty">正在读取舞台…</p>';
+        translateTree(main);
+        const records = await getData('stage');
+        if (version !== renderVersion) return;
+        stopPageMotion = mountStageRadio(main, records, { youtubeId, pauseMusic: music.pause, tonAirHref: site('ton-air/') });
         break;
       }
       case 'ton-air': {
@@ -401,6 +382,8 @@ async function render({ navigation = false, changingLanguage = false } = {}) {
     console.error(error);
     const target = document.querySelector('#archive') ?? main;
     target.innerHTML = `<p class="empty" role="alert">${t('暂时无法读取档案。请刷新页面重试。')}</p>`;
+  } finally {
+    if (version === renderVersion) mobileNavigation.sync();
   }
 }
 
@@ -434,8 +417,12 @@ window.addEventListener('popstate', () => {
 document.querySelector('.language-toggle').addEventListener('click', () => {
   toggleLanguage();
   updateLanguageChrome();
+  mobileNavigation.sync();
   music.updateButtons();
-  render({changingLanguage: true});
+  if (currentPage === 'stage') document.dispatchEvent(new Event('stage-language'));
+  else if (currentPage === '') document.dispatchEvent(new Event('home-language'));
+  else render({changingLanguage: true});
 });
 updateLanguageChrome();
+mobileNavigation.sync();
 render();

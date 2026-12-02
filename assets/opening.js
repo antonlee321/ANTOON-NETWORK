@@ -20,6 +20,7 @@ export function showOpening(opening, { onEnter, onClose }) {
   frame.src = `https://www.youtube-nocookie.com/embed/${trailerId}?${options}`;
 
   let leaving = false;
+  let keyboardExit = false;
   let player;
   let apiScript;
   function connectPlayer() {
@@ -39,9 +40,10 @@ export function showOpening(opening, { onEnter, onClose }) {
     });
   }
 
-  function leave() {
+  function leave(byKeyboard = false) {
     if (leaving) return;
     leaving = true;
+    keyboardExit = byKeyboard;
     opening.dataset.phase = 'leaving';
     // Remove the player immediately, including its audio, before fading into the homepage.
     try {
@@ -69,20 +71,22 @@ export function showOpening(opening, { onEnter, onClose }) {
     sound.textContent = t(enable ? '关闭声音' : '开启声音');
   });
   opening.addEventListener('click', (event) => {
-    if (!event.target.closest('.intro-sound, .intro-screen iframe')) leave();
+    if (!event.target.closest('.intro-sound, .intro-screen iframe')) {
+      leave(event.detail === 0 && enter.contains(event.target));
+    }
   });
   opening.addEventListener('keydown', (event) => {
     if (event.key !== 'Enter' || event.isComposing || event.target === sound || event.target === frame) return;
     event.preventDefault();
-    leave();
+    leave(true);
   });
   opening.addEventListener('cancel', (event) => {
     event.preventDefault();
-    leave();
+    leave(true);
   });
   opening.addEventListener('close', () => {
     document.documentElement.classList.remove('intro-open');
-    onClose();
+    onClose(keyboardExit);
   }, { once: true });
 
   screen.append(frame);

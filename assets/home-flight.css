@@ -1,0 +1,179 @@
+.flight {
+  background:
+    radial-gradient(ellipse at 68% 28%, #e0eaf14f, transparent 55%),
+    radial-gradient(ellipse at 21% 68%, #dce8ef73, transparent 56%),
+    #f8f7f0;
+  padding-block: clamp(49px, 8vw, 96px) clamp(47px, 9vw, 105px);
+  scroll-margin-top: 12px;
+}
+.home-page .flight .flight-map { width: min(1090px, calc(100% - 64px)); }
+.flight-head {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: clamp(27px, 5vw, 58px);
+  padding-bottom: 24px;
+  border-bottom: 1px solid #bdcbd0;
+}
+.flight-head h2 { color: #263f55; font: clamp(2.4rem, 6.3vw, 5rem)/1 var(--serif); }
+.flight[lang="zh-CN"] .flight-head h2 { font: 600 clamp(1.8rem, 5vw, 3.5rem)/1.16 var(--sans); }
+.flight-head h2 > [aria-hidden] { color: #ab864b; font-size: .48em; vertical-align: 18%; }
+.flight-head p { margin-top: 12px; color: #4d656e; font-size: .94rem; }
+.flight-language {
+  min-width: 44px;
+  min-height: 38px;
+  padding: 0 .64rem;
+  border: 1px solid #8196a2;
+  border-radius: 5px;
+  background: #fffcf4;
+  color: #263f55;
+  font-size: .82rem;
+}
+.flight-track { position: relative; }
+.flight-stops { position: relative; padding: 0; margin: 0; list-style: none; }
+.flight-stop {
+  --station-x: 30%;
+  --planet-size: clamp(90px, 12vw, 132px);
+  --planet-gap: clamp(16px, 3vw, 38px);
+  --art-ink: #456781;
+  --art-fill: #dae8f0;
+  --art-accent: #9c7847;
+  position: relative;
+  min-height: clamp(216px, 26vw, 304px);
+  display: grid;
+  align-items: center;
+}
+.flight-stop:nth-child(even) { --station-x: 70%; }
+.flight-headphones { --art-ink: #514c75; --art-fill: #e1dff0; --art-accent: #957b57; }
+.flight-dinosaur { --art-ink: #3b665b; --art-fill: #d8e7d9; --art-accent: #697746; }
+.flight-record { --art-ink: #736040; --art-fill: #efe3c5; --art-accent: #8d6841; }
+.flight-letter { --art-ink: #7a505a; --art-fill: #eddee0; --art-accent: #97654d; }
+.flight-route {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  fill: none;
+  pointer-events: none;
+}
+.flight-route > path { stroke: #7c96a6; stroke-width: 1.2; stroke-dasharray: 4 7; stroke-linecap: round; }
+.flight-twinkle { stroke: #a18451; stroke-width: 1.15; stroke-linecap: round; opacity: .8; }
+.flight-copy {
+  position: relative;
+  z-index: 3;
+  justify-self: start;
+  width: min(calc(100% - var(--station-x) - var(--planet-size) / 2 - var(--planet-gap)), 390px);
+  margin-left: calc(var(--station-x) + var(--planet-size) / 2 + var(--planet-gap));
+}
+.flight-stop:nth-child(even) .flight-copy {
+  position: relative;
+  z-index: 3;
+  justify-self: end;
+  width: min(calc(var(--station-x) - var(--planet-size) / 2 - var(--planet-gap)), 390px);
+  margin-left: 0;
+  margin-right: calc(100% - var(--station-x) + var(--planet-size) / 2 + var(--planet-gap));
+  text-align: right;
+}
+.flight-number { color: #556e7b; font: .88rem/1.4 ui-monospace, monospace; letter-spacing: .1em; font-variant-numeric: tabular-nums; }
+.flight-copy h3 { margin-top: 4px; }
+.flight-title {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  min-height: 44px;
+  color: #253e55;
+  text-decoration: none;
+  font: clamp(2.55rem, 6vw, 4.8rem)/.98 var(--serif);
+}
+.flight-name { display: inline-block; transform-origin: left center; transition: transform .25s; }
+.flight-stop:nth-child(even) .flight-name { transform-origin: right center; }
+.flight-stop:nth-child(even) .flight-title { flex-direction: row-reverse; }
+.flight-mini { display: inline-flex; flex: 0 0 auto; width: clamp(28px, 3.6vw, 51px); }
+.flight-planet svg, .flight-mini svg { display: block; width: 100%; color: var(--art-ink); }
+.flight-art-fill { fill: var(--art-fill); }
+.flight-art-accent { stroke: var(--art-accent); }
+.flight-text { margin-top: 9px; color: #3f5664; line-height: 1.7; }
+.flight-node {
+  position: absolute;
+  z-index: 3;
+  left: var(--station-x);
+  top: 50%;
+  width: var(--planet-size);
+  height: var(--planet-size);
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  text-decoration: none;
+}
+.flight-planet {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border: 1px solid #a2b5bf;
+  border-radius: 49% 51% 48% 52%;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle at 33% 24%, #fffdf4 0%, var(--art-fill) 85%);
+  box-shadow: inset 0 0 0 4px #fffcf496, 0 6px 18px #344e671c;
+  transform-origin: center;
+  transition: box-shadow .25s;
+}
+.flight-planet::after {
+  content: '';
+  position: absolute;
+  inset: 18% -14%;
+  transform: rotate(-23deg);
+  border: 1px solid #718f9f66;
+  border-radius: 50%;
+  pointer-events: none;
+}
+.flight-planet svg { width: 55%; z-index: 1; rotate: -5deg; }
+.flight-stop:nth-child(even) .flight-planet svg { rotate: 5deg; }
+.flight-title:focus-visible .flight-name { transform: scale(1.08); }
+.flight-title:focus-visible .flight-mini { animation: flight-wiggle .52s ease-in-out both; }
+@media (hover: hover) and (pointer: fine) {
+  .flight-title:hover .flight-name { transform: scale(1.08); }
+  .flight-title:hover .flight-mini { animation: flight-wiggle .52s ease-in-out both; }
+  .flight-node:hover .flight-planet { box-shadow: inset 0 0 0 4px #fffaf3, 0 5px 16px #344e673b; }
+}
+.flight-stop:focus-within .flight-planet { box-shadow: inset 0 0 0 4px #fffaf3, 0 5px 16px #344e673b; }
+@keyframes flight-wiggle { 30% { transform: rotate(-9deg); } 68% { transform: rotate(6deg); } }
+.flight-rocket {
+  position: absolute;
+  z-index: 2;
+  top: 0;
+  left: 0;
+  width: clamp(27px, 4.5vw, 53px);
+  opacity: 0;
+  pointer-events: none;
+  filter: drop-shadow(0 3px 3px #35547640);
+}
+.flight-rocket svg { display: block; width: 100%; height: auto; }
+.flight-rocket-ready { opacity: 1; }
+.flight-rocket-covered { opacity: 0; }
+
+@media (max-width: 680px) {
+  .home-page .flight .flight-map { width: calc(100% - 32px); }
+  .flight-stop, .flight-stop:nth-child(even) {
+    --planet-size: clamp(52px, 16vw, 75px);
+    --planet-gap: clamp(10px, 3.45vw, 21px);
+    --station-x: calc(var(--planet-size) / 2 + 7px);
+    min-height: clamp(170px, 39vw, 224px);
+  }
+  .flight-stop .flight-copy, .flight-stop:nth-child(even) .flight-copy {
+    justify-self: start;
+    width: calc(100% - var(--station-x) - var(--planet-size) / 2 - var(--planet-gap));
+    margin: 0 0 0 calc(var(--station-x) + var(--planet-size) / 2 + var(--planet-gap));
+    text-align: left;
+  }
+  .flight-title, .flight-stop:nth-child(even) .flight-title { flex-direction: row; gap: 6px 9px; font-size: clamp(2rem, 8.5vw, 3.15rem); }
+  .flight-stop:nth-child(even) .flight-name { transform-origin: left center; }
+  .flight-text { font-size: .92rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .flight-title:is(:focus-visible, :hover) .flight-name { transform: none; }
+  .flight-title:is(:focus-visible, :hover) .flight-mini { animation: none; }
+}

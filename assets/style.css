@@ -1,4 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Noto+Sans+SC:wght@400;500;600;700&display=swap');
+@import url('./stage-radio.css');
+@import url('./home-flight.css');
+@import url('./mobile-nav.css');
 
 :root {
   color-scheme: light;
@@ -31,8 +34,8 @@ p { line-height: 1.75; }
 .head-inner, .foot-inner { display: flex; justify-content: space-between; align-items: center; gap: 24px; min-height: 74px; }
 .brand { display: inline-flex; align-items: center; gap: 9px; flex-shrink: 0; font: 1.7rem/1 var(--serif); text-decoration: none; }
 .brand-star { font: 1.25rem/1 var(--sans); color: var(--blue); }
-nav { display: flex; align-items: stretch; gap: clamp(16px, 3vw, 43px); align-self: stretch; flex-wrap: wrap; row-gap: 0; }
-nav a { display: flex; align-items: center; border-bottom: 2px solid transparent; min-height: 44px; font-size: .91rem; text-decoration: none; color: var(--muted); }
+nav { display: flex; min-width: 0; align-items: stretch; gap: clamp(16px, 3vw, 43px); align-self: stretch; flex-wrap: wrap; row-gap: 0; }
+nav a { display: flex; flex: 0 0 auto; white-space: nowrap; align-items: center; border-bottom: 2px solid transparent; min-height: 44px; font-size: .91rem; text-decoration: none; color: var(--muted); }
 nav a:hover, nav a[aria-current] { color: var(--ink); border-bottom-color: var(--blue); }
 .footer { border-top: 1px solid var(--line); }
 .foot-inner { min-height: 92px; }
@@ -276,7 +279,7 @@ dialog iframe { display: block; width: 100%; aspect-ratio: 16/9; border: 0; back
 @media (max-width: 680px) {
   .shell { width: calc(100% - 32px); }
   .head-inner { flex-direction: column; align-items: flex-start; gap: 6px; padding-top: 13px; }
-  nav { min-height: 46px; justify-content: space-between; column-gap: 8px; }
+  nav { min-height: 46px; justify-content: flex-start; column-gap: 13px; }
   .hero-inner { grid-template-columns: 1fr; padding-block: 30px 27px; gap: 24px; }
   .hero h1 { margin-block: 20px; font-size: clamp(4.7rem, 15vw, 6.5rem); }
   .hero-description { font-size: .96rem; }
@@ -640,15 +643,15 @@ html.intro-open { overflow: hidden; }
   color: #fffdf5;
   font-size: .92rem;
 }
-.episode-key:hover { filter: brightness(1.08); }
-.episode-key:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--episode-ink); }
+a.episode-key:hover { filter: brightness(1.08); }
+a.episode-key:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--episode-ink); }
 .episode-key-icon {
   width: 0;
   height: 0;
   border-block: 4px solid transparent;
   border-left: 6px solid currentColor;
 }
-.playlist .episode-key-icon {
+:is(.playlist, .subtitles) .episode-key-icon {
   width: 9px;
   height: 9px;
   border: 0;
@@ -695,7 +698,36 @@ html.intro-open { overflow: hidden; }
 }
 .bgm-fixed:hover { background: var(--paper); border-color: var(--blue); }
 :is(.home-page, .ton-air-page) .bgm-fixed { display: none; }
-body:not(.home-page, .ton-air-page) .footer { padding-bottom: 50px; }
+body:not(.home-page, .ton-air-page) { padding-bottom: calc(60px + env(safe-area-inset-bottom, 0px)); }
+.bgm-fixed {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  min-height: 38px;
+  height: 38px;
+  padding: 0;
+}
+.bgm-fixed svg { display: block; }
+.bgm-fixed[aria-pressed="true"] .bgm-fixed-note,
+.bgm-fixed[aria-pressed="false"] .bgm-fixed-pause { display: none; }
+
+@media (max-width: 920px) {
+  .head-inner nav {
+    max-width: 100%;
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    gap: clamp(12px, 2vw, 23px);
+    scrollbar-width: thin;
+    scrollbar-color: var(--line) transparent;
+  }
+  .head-inner nav a:focus-visible { outline-offset: -3px; }
+}
+#main:focus:not(:focus-visible) { outline: none; }
+#main :is(.hero h1, #flight-title)[tabindex="-1"]:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 5px;
+}
+
 
 @media (prefers-reduced-motion: reduce) {
   .print, .print[aria-pressed="true"], .print-back { transform: none; transition: none; }
@@ -722,3 +754,7 @@ body:not(.home-page, .ton-air-page) .footer { padding-bottom: 50px; }
 }
 
 .music-page .page-head { background: #ebdfc3; }
+
+.episode-key[aria-disabled="true"] { opacity: .58; box-shadow: none; cursor: default; }
+
+@media (min-width: 681px) { .head-inner nav { margin-left: auto; } }

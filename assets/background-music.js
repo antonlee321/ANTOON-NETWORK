@@ -8,7 +8,9 @@ export function startBackgroundMusic(audio, { hold = false } = {}) {
     const playing = !audio.paused;
     document.querySelectorAll('.bgm-toggle').forEach((button) => {
       button.setAttribute('aria-pressed', String(playing));
-      button.textContent = t(playing ? '暂停 BGM' : '播放 BGM');
+      const label = t(playing ? '暂停 BGM' : '播放 BGM');
+      if (button.classList.contains('bgm-fixed')) button.setAttribute('aria-label', label);
+      else button.textContent = label;
     });
   }
 
