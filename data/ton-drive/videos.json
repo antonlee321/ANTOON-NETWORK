@@ -1,1 +1,1538 @@
-[]
+[
+  {
+    "id": "v230909-1",
+    "date": "2023-09-09",
+    "title": "TAEYONG · Get A Guitar",
+    "category": "challenge",
+    "status": "source-only",
+    "links": {},
+    "url": "https://theqoo.net/square/2924768936",
+    "note": "分类按标题推定;未找到 TikTok 原链;仅有出处线索,未找到 IG / TikTok 原帖"
+  },
+  {
+    "id": "v231106-1",
+    "date": "2023-11-06",
+    "title": "Jessi · Gum",
+    "category": "challenge",
+    "status": "source-only",
+    "links": {},
+    "url": "https://www.reddit.com/r/riize/comments/17ozd48",
+    "note": "分类按标题推定;未找到 TikTok 原链;仅有出处线索,未找到 IG / TikTok 原帖"
+  },
+  {
+    "id": "v240101-1",
+    "date": "2024-01-01",
+    "title": "尹尚 · Get A Guitar",
+    "category": "challenge",
+    "status": "source-only",
+    "links": {},
+    "url": "https://www.reddit.com/r/riize/comments/18vsnan",
+    "note": "分类按标题推定;未找到 TikTok 原链;仅有出处线索,未找到 IG / TikTok 原帖"
+  },
+  {
+    "id": "v240120-1",
+    "date": "2024-01-20",
+    "title": "NMIXX · JIWOO · DASH",
+    "category": "challenge",
+    "status": "source-only",
+    "links": {},
+    "url": "https://theqoo.net/square/3077543234",
+    "note": "分类按标题推定;未找到 TikTok 原链;仅有出处线索,未找到 IG / TikTok 原帖"
+  },
+  {
+    "id": "v240122-1",
+    "date": "2024-01-22",
+    "title": "NMIXX · JIWOO · Love 119（Sped Up）",
+    "category": "challenge",
+    "status": "source-only",
+    "links": {},
+    "url": "https://theqoo.net/square/3079466149",
+    "note": "分类按标题推定;未找到 TikTok 原链;仅有出处线索,未找到 IG / TikTok 原帖"
+  },
+  {
+    "id": "v240224-1",
+    "date": "2024-02-24",
+    "title": "IU · I stan U（ANTON 单人参与挑战）",
+    "category": "challenge",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/C3ueMy6RYna/",
+      "tiktok": "https://vt.tiktok.com/ZSFhHrUD3/"
+    },
+    "url": "https://theqoo.net/anton/3125483721?m=0",
+    "note": "TikTok 短链,核验时替换为展开后的原帖地址"
+  },
+  {
+    "id": "v240229-1",
+    "date": "2024-02-29",
+    "title": "TAEYONG × SOHEE × ANTON · TAP",
+    "category": "challenge",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/C37kfPJhCWF/",
+      "tiktok": "https://vt.tiktok.com/ZSFSAdKD6/"
+    },
+    "url": "https://theqoo.net/anton/3125483721?m=0",
+    "note": "TikTok 短链,核验时替换为展开后的原帖地址"
+  },
+  {
+    "id": "v240304-1",
+    "date": "2024-03-04",
+    "title": "IU · Holssi",
+    "category": "challenge",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/p/C4E5MzcS5Td/",
+      "tiktok": "https://vt.tiktok.com/ZSFD2F681/"
+    },
+    "url": "https://theqoo.net/anton/3163903585?listStyle=viewer",
+    "note": "TikTok 短链,核验时替换为展开后的原帖地址"
+  },
+  {
+    "id": "v240304-2",
+    "date": "2024-03-04",
+    "title": "IU · Love 119",
+    "category": "challenge",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/p/C4E_6NaRFoC/",
+      "tiktok": "https://vt.tiktok.com/ZSFD2qkrB/"
+    },
+    "url": "https://theqoo.net/anton/3163903585?listStyle=viewer",
+    "note": "TikTok 短链,核验时替换为展开后的原帖地址"
+  },
+  {
+    "id": "v240321-1",
+    "date": "2024-03-21",
+    "title": "20 岁生日 🦕",
+    "category": "solo",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/C4vYeatC2AZ/",
+      "tiktok": "https://vt.tiktok.com/ZSFH1n8Jd/"
+    },
+    "url": "https://theqoo.net/anton/3163903585?listStyle=viewer",
+    "note": "TikTok 短链,核验时替换为展开后的原帖地址"
+  },
+  {
+    "id": "v240408-1",
+    "date": "2024-04-08",
+    "title": "SUPER JUNIOR-D&E · GGB",
+    "category": "challenge",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/C5fYIRvNDDB/"
+    },
+    "url": "https://theqoo.net/anton/3210300551?category=3092120071",
+    "note": "未找到 TikTok 原链"
+  },
+  {
+    "id": "v240413-1",
+    "date": "2024-04-13",
+    "title": "@mlmurakami · Love 119",
+    "category": "challenge",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/C5r4_FOSQPL/",
+      "tiktok": "https://vt.tiktok.com/ZSFsgxfbC/"
+    },
+    "url": "https://theqoo.net/anton/3210300551?category=3092120071",
+    "note": "TikTok 短链,核验时替换为展开后的原帖地址"
+  },
+  {
+    "id": "v240428-1",
+    "date": "2024-04-28",
+    "title": "李镇赫 · Relax",
+    "category": "challenge",
+    "status": "pending",
+    "links": {
+      "tiktok": "https://vt.tiktok.com/ZSF3VnxfA/"
+    },
+    "url": "https://theqoo.net/anton/3210300551?category=3092120071",
+    "note": "TikTok 短链,核验时替换为展开后的原帖地址;IG 原帖待补"
+  },
+  {
+    "id": "v240512-1",
+    "date": "2024-05-12",
+    "title": "东京任务 · 我是 ANTON",
+    "category": "solo",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/C62yWYwOeiZ/",
+      "tiktok": "https://vt.tiktok.com/ZSYeeY1h7/"
+    },
+    "url": "https://theqoo.net/anton/3257332246",
+    "note": "TikTok 短链,核验时替换为展开后的原帖地址"
+  },
+  {
+    "id": "v240606-1",
+    "date": "2024-06-06",
+    "title": "Kaycee Rice",
+    "category": "collab",
+    "status": "pending",
+    "links": {
+      "tiktok": "https://vt.tiktok.com/ZSYkRfTvv/"
+    },
+    "url": "https://theqoo.net/anton/3301063654",
+    "note": "TikTok 短链,核验时替换为展开后的原帖地址;IG 原帖待补"
+  },
+  {
+    "id": "v240625-1",
+    "date": "2024-06-25",
+    "title": "NAYEON × SOHEE × ANTON · ABCD",
+    "category": "challenge",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/C8oLgjrvSmU/",
+      "tiktok": "https://vt.tiktok.com/ZSYmBGfLo/"
+    },
+    "url": "https://theqoo.net/anton/3301063654",
+    "note": "TikTok 短链,核验时替换为展开后的原帖地址"
+  },
+  {
+    "id": "v240628-1",
+    "date": "2024-06-28",
+    "title": "SEULGI · Cosmic Bass",
+    "category": "challenge",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/C8wA7x3gAgS/",
+      "tiktok": "https://vt.tiktok.com/ZSYHSM6TP/"
+    },
+    "url": "https://theqoo.net/anton/3301063654",
+    "note": "TikTok 短链,核验时替换为展开后的原帖地址"
+  },
+  {
+    "id": "v240629-1",
+    "date": "2024-06-29",
+    "title": "DOYOUNG × HAECHAN · Boom Boom Bass for dessert",
+    "category": "challenge",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/C8zLarcAmxE/",
+      "tiktok": "https://vt.tiktok.com/ZSY9NMnkW/"
+    },
+    "url": "https://theqoo.net/anton/3301063654",
+    "note": "TikTok 短链,核验时替换为展开后的原帖地址"
+  },
+  {
+    "id": "v240708-1",
+    "date": "2024-07-08",
+    "title": "NCT WISH · Songbird Bass",
+    "category": "challenge",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/C9JcPWmgBML/",
+      "tiktok": "https://vt.tiktok.com/ZSY497aLH/"
+    },
+    "url": "https://theqoo.net/anton/3343474428",
+    "note": "TikTok 短链,核验时替换为展开后的原帖地址"
+  },
+  {
+    "id": "v240708-2",
+    "date": "2024-07-08",
+    "title": "NCT WISH · Songbird duo",
+    "category": "challenge",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/C9KPv8MOl2D/",
+      "tiktok": "https://vt.tiktok.com/ZSY4t4VTW/"
+    },
+    "url": "https://theqoo.net/anton/3343474428",
+    "note": "TikTok 短链,核验时替换为展开后的原帖地址"
+  },
+  {
+    "id": "v240716-1",
+    "date": "2024-07-16",
+    "title": "@andweaso × ANTON × SOHEE",
+    "category": "collab",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/C9fBfExPZNn/",
+      "tiktok": "https://vt.tiktok.com/ZSYGyaxXJ/"
+    },
+    "url": "https://theqoo.net/anton/3343474428",
+    "note": "TikTok 短链,核验时替换为展开后的原帖地址"
+  },
+  {
+    "id": "v240728-1",
+    "date": "2024-07-28",
+    "title": "曼谷任务 · 念出曼谷全名",
+    "category": "solo",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/C988RtgAsJ7/",
+      "tiktok": "https://vt.tiktok.com/ZSY3rnwyg/"
+    },
+    "url": "https://theqoo.net/anton/3343474428",
+    "note": "TikTok 短链,核验时替换为展开后的原帖地址"
+  },
+  {
+    "id": "v240729-1",
+    "date": "2024-07-29",
+    "title": "Win Metawin · Lucky",
+    "category": "challenge",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/C9_gs3qghKv/"
+    },
+    "url": "https://theqoo.net/anton/3343474428",
+    "note": "未找到 TikTok 原链"
+  },
+  {
+    "id": "v240803-1",
+    "date": "2024-08-03",
+    "title": "ChillLit · XOXOX",
+    "category": "collab",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/C-MYbZog-hy",
+      "tiktok": "https://vt.tiktok.com/ZSYEjcSKH/"
+    },
+    "url": "https://theqoo.net/anton/3386263429?category=3092119797&listStyle=viewer",
+    "note": "TikTok 短链,核验时替换为展开后的原帖地址"
+  },
+  {
+    "id": "v240826-1",
+    "date": "2024-08-26",
+    "title": "In Heaven",
+    "category": "challenge",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/C_IBgAkxWER/",
+      "tiktok": "https://vt.tiktok.com/ZS2rWpMjy/"
+    },
+    "url": "https://theqoo.net/anton/3386263429?category=3092119797&listStyle=viewer",
+    "note": "TikTok 短链,核验时替换为展开后的原帖地址"
+  },
+  {
+    "id": "v240826-2",
+    "date": "2024-08-26",
+    "title": "Happy Order?",
+    "category": "challenge",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/C_IKY3Iy6nJ/",
+      "tiktok": "https://vt.tiktok.com/ZS2rWtAUF/"
+    },
+    "url": "https://theqoo.net/anton/3386263429?category=3092119797&listStyle=viewer",
+    "note": "TikTok 短链,核验时替换为展开后的原帖地址"
+  },
+  {
+    "id": "v240902-1",
+    "date": "2024-09-02",
+    "title": "@kalmalogy",
+    "category": "collab",
+    "status": "pending",
+    "links": {
+      "tiktok": "https://www.tiktok.com/t/ZS2A7D2nP/"
+    },
+    "url": "https://theqoo.net/anton/3425328613",
+    "note": "TikTok 短链,核验时替换为展开后的原帖地址;IG 原帖待补"
+  },
+  {
+    "id": "v240902-2",
+    "date": "2024-09-02",
+    "title": "@bondol.jpg",
+    "category": "collab",
+    "status": "pending",
+    "links": {
+      "tiktok": "https://www.tiktok.com/t/ZS2AKEYvc/"
+    },
+    "url": "https://theqoo.net/anton/3425328613",
+    "note": "TikTok 短链,核验时替换为展开后的原帖地址;IG 原帖待补"
+  },
+  {
+    "id": "v240903-1",
+    "date": "2024-09-03",
+    "title": "@jojosumanti",
+    "category": "collab",
+    "status": "pending",
+    "links": {
+      "tiktok": "https://www.tiktok.com/t/ZS2DQSywj/"
+    },
+    "url": "https://theqoo.net/anton/3425328613",
+    "note": "TikTok 短链,核验时替换为展开后的原帖地址;IG 原帖待补"
+  },
+  {
+    "id": "v241003-1",
+    "date": "2024-10-03",
+    "title": "Siren’s calling 🤣",
+    "category": "solo",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DAqGZZagnsq/",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7421486612170706194"
+    },
+    "url": "https://theqoo.net/riize/3467416666"
+  },
+  {
+    "id": "v241022-1",
+    "date": "2024-10-22",
+    "title": "@mym___official · Lucky",
+    "category": "challenge",
+    "account": "@riize_jpn",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/p/DBbLo3qP3nI/",
+      "tiktok": "https://www.tiktok.com/@riize_jpn/video/7428559156262571282"
+    },
+    "url": "https://theqoo.net/riize/3467416666"
+  },
+  {
+    "id": "v241122-1",
+    "date": "2024-11-22",
+    "title": "Kida The Great · Boom Boom Bass",
+    "category": "challenge",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DCqoiyjzTrJ",
+      "tiktok": "https://vt.tiktok.com/ZSjQLJyDH/"
+    },
+    "url": "https://theqoo.net/anton/3509591105",
+    "note": "TikTok 短链,核验时替换为展开后的原帖地址"
+  },
+  {
+    "id": "v241225-1",
+    "date": "2024-12-25",
+    "title": "Christmas ’til the end",
+    "category": "solo",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/p/DEBzkI3zhnT/",
+      "tiktok": "https://lite.tiktok.com/t/ZS6MkGuBe/"
+    },
+    "url": "https://theqoo.net/anton/3552375295?category=3092119378",
+    "note": "TikTok 短链,核验时替换为展开后的原帖地址"
+  },
+  {
+    "id": "v250226-1",
+    "date": "2025-02-26",
+    "title": "海底捞 🍜",
+    "category": "solo",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DGhuAFZT65X/",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7475619189605076232"
+    },
+    "url": "https://theqoo.net/anton/3629789291"
+  },
+  {
+    "id": "v250321-1",
+    "date": "2025-03-21",
+    "title": "21 岁生日 🎂",
+    "category": "solo",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/riize_official/reel/DHbOf36Tviu/",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7483906650764545296"
+    },
+    "url": "https://theqoo.net/anton/3673543271?category=3092119460"
+  },
+  {
+    "id": "v250501-1",
+    "date": "2025-05-01",
+    "title": "R double I Z E",
+    "category": "solo",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/riize_official/reel/DJHJ8X6zIt5/",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7499460772834135312"
+    },
+    "url": "https://theqoo.net/?document_srl=3760600868&mid=anton"
+  },
+  {
+    "id": "v250518-1",
+    "date": "2025-05-18",
+    "title": "REESE × DEXTER · Fly Up",
+    "category": "challenge",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/p/DJySb5szxPq/",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7505677244392656129"
+    },
+    "url": "https://theqoo.net/?document_srl=3760600868&mid=anton"
+  },
+  {
+    "id": "v250522-1",
+    "date": "2025-05-22",
+    "title": "梁世灿 · Fly Up",
+    "category": "challenge",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/p/DJ8zwiiTWMQ/",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7507192766976380177"
+    },
+    "url": "https://theqoo.net/?document_srl=3760600868&mid=anton"
+  },
+  {
+    "id": "v250523-1",
+    "date": "2025-05-23",
+    "title": "상민 · Fly Up",
+    "category": "challenge",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DJ_slIIzMR7/",
+      "tiktok": "https://vt.tiktok.com/ZShvj8xh1/"
+    },
+    "url": "https://theqoo.net/?document_srl=3760600868&mid=anton",
+    "note": "TikTok 短链,核验时替换为展开后的原帖地址"
+  },
+  {
+    "id": "v250524-1",
+    "date": "2025-05-24",
+    "title": "JUNGWOO · Fly Up",
+    "category": "challenge",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/riize_official/reel/DKCLHv-TolR/",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7507966316612029712"
+    },
+    "url": "https://theqoo.net/?document_srl=3760600868&mid=anton"
+  },
+  {
+    "id": "v250526-1",
+    "date": "2025-05-26",
+    "title": "Leroy Sanchez · Fly Up 原声版",
+    "category": "collab",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/p/DKGrFROz0Pu/",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7508614548568444161"
+    },
+    "url": "https://theqoo.net/?document_srl=3760600868&mid=anton"
+  },
+  {
+    "id": "v250526-2",
+    "date": "2025-05-26",
+    "title": "dearALICE · Olly",
+    "category": "collab",
+    "account": "@dearalice_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DKHiD-MK_2t/",
+      "tiktok": "https://www.tiktok.com/@dearalice_official/video/7508738464578293014"
+    },
+    "url": "https://theqoo.net/?document_srl=3760600868&mid=anton"
+  },
+  {
+    "id": "v250531-1",
+    "date": "2025-05-31",
+    "title": "i-dle × WONBIN × ANTON · Good Thing",
+    "category": "challenge",
+    "account": "@official_i_dle",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/p/DKUTDSozxnq/",
+      "tiktok": "https://www.tiktok.com/@official_i_dle/video/7510578274037140744"
+    },
+    "url": "https://theqoo.net/?document_srl=3760600868&mid=anton"
+  },
+  {
+    "id": "v250601-1",
+    "date": "2025-06-01",
+    "title": "i-dle · Fly Up",
+    "category": "challenge",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/p/DKWcfnUTuyg/",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7510887425703546128"
+    },
+    "url": "https://theqoo.net/anton/3806959606"
+  },
+  {
+    "id": "v250701-1",
+    "date": "2025-07-01",
+    "title": "London Bridge",
+    "category": "solo",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DLjnAttzYj1/",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7522008233393868039"
+    },
+    "url": "https://theqoo.net/anton/3849519211"
+  },
+  {
+    "id": "v250727-1",
+    "date": "2025-07-27",
+    "title": "HANA · NAOKO × JISOO",
+    "category": "challenge",
+    "account": "@riize_jpn",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DMmGwa_PlI2/",
+      "tiktok": "https://www.tiktok.com/@riize_jpn/video/7531592166334844178"
+    },
+    "url": "https://theqoo.net/anton/3849519211"
+  },
+  {
+    "id": "v250812-1",
+    "date": "2025-08-12",
+    "title": "NCT · Surf",
+    "category": "challenge",
+    "account": "@official_nct",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DNQVrunJKdt/",
+      "tiktok": "https://www.tiktok.com/@official_nct/video/7537677750589558023"
+    },
+    "url": "https://theqoo.net/?document_srl=3895572070&mid=anton"
+  },
+  {
+    "id": "v250821-1",
+    "date": "2025-08-21",
+    "title": "JOY · Love Splash!",
+    "category": "challenge",
+    "account": "@redvelvet_smtown",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/redvelvet.smtown/reel/DNnOlfSy3-s/",
+      "tiktok": "https://www.tiktok.com/@redvelvet_smtown/video/7540976166598102290"
+    },
+    "url": "https://theqoo.net/?document_srl=3895572070&mid=anton"
+  },
+  {
+    "id": "v250914-1",
+    "date": "2025-09-14",
+    "title": "Mrs. GREEN APPLE · 若井滉斗",
+    "category": "challenge",
+    "account": "@riize_jpn",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/p/DOkKvhTjxnu/",
+      "tiktok": "https://www.tiktok.com/@riize_jpn/video/7549758911314726162"
+    },
+    "url": "https://theqoo.net/anton/3935107111"
+  },
+  {
+    "id": "v250916-1",
+    "date": "2025-09-16",
+    "title": "MON7A · 日本官方版",
+    "category": "challenge",
+    "account": "@riize_jpn",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/p/DOqEWMDD-nl/",
+      "tiktok": "https://www.tiktok.com/@riize_jpn/video/7550613093219421458"
+    },
+    "url": "https://theqoo.net/anton/3935107111"
+  },
+  {
+    "id": "v250916-2",
+    "date": "2025-09-16",
+    "title": "MON7A · 对方账号版",
+    "category": "collab",
+    "account": "@7montar",
+    "status": "pending",
+    "links": {
+      "tiktok": "https://www.tiktok.com/@7montar/video/7550609517411618055"
+    },
+    "url": "https://theqoo.net/anton/3935107111",
+    "note": "IG 原帖待补"
+  },
+  {
+    "id": "v250921-1",
+    "date": "2025-09-21",
+    "title": "Win Metawin · 泰国合作短片",
+    "category": "collab",
+    "account": "@winmtw",
+    "status": "pending",
+    "links": {
+      "tiktok": "https://www.tiktok.com/@winmtw/video/7552555059003821313"
+    },
+    "url": "https://theqoo.net/anton/3935107111",
+    "note": "IG 原帖待补"
+  },
+  {
+    "id": "v250923-1",
+    "date": "2025-09-23",
+    "title": "Kongthap Peak · Fly Up",
+    "category": "challenge",
+    "account": "@kongthappeak",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/p/DO8KS8vCXJQ/",
+      "tiktok": "https://www.tiktok.com/@kongthappeak/video/7553226543586168072"
+    },
+    "url": "https://theqoo.net/anton/3935107111"
+  },
+  {
+    "id": "v251126-1",
+    "date": "2025-11-26",
+    "title": "朴明洙 · Fame",
+    "category": "challenge",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/p/DRguSyTE7gC/",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7576933509118381333"
+    },
+    "url": "https://theqoo.net/anton/4012048401?category=3092119596"
+  },
+  {
+    "id": "v251126-2",
+    "date": "2025-11-26",
+    "title": "DinDin · Fame",
+    "category": "challenge",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/p/DRgx3fQk1YV/",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7576940627091361045"
+    },
+    "url": "https://theqoo.net/anton/4012048401?category=3092119596"
+  },
+  {
+    "id": "v251129-1",
+    "date": "2025-11-29",
+    "title": "@fruits_of_love · Fame",
+    "category": "challenge",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/p/DRoSjKYk1K5/",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7578022450844142865"
+    },
+    "url": "https://theqoo.net/anton/4012048401?category=3092119596"
+  },
+  {
+    "id": "v251213-1",
+    "date": "2025-12-13",
+    "title": "King & Prince · 永濑廉",
+    "category": "challenge",
+    "account": "@riize_jpn",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DSMqUTHEoHi/",
+      "tiktok": "https://www.tiktok.com/@riize_jpn/video/7583265143530818834"
+    },
+    "url": "https://theqoo.net/anton/4046369673"
+  },
+  {
+    "id": "v251213-2",
+    "date": "2025-12-13",
+    "title": "King & Prince · Theater",
+    "category": "challenge",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DSM9T9nD54j/"
+    },
+    "url": "https://theqoo.net/anton/4046369673",
+    "note": "未找到 TikTok 原链"
+  },
+  {
+    "id": "v260107-1",
+    "date": "2026-01-07",
+    "title": "Gameboy",
+    "category": "solo",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/p/DTNCK-XEyo_",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7592541663109582100"
+    },
+    "url": "https://theqoo.net/anton/4078388981"
+  },
+  {
+    "id": "v260122-1",
+    "date": "2026-01-22",
+    "title": "2016s anthem",
+    "category": "solo",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/p/DT2BLAZE8nx",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7598099868602830098"
+    },
+    "url": "https://theqoo.net/anton/4078388981"
+  },
+  {
+    "id": "v260207-1",
+    "date": "2026-02-07",
+    "title": "ATEEZ × EUNSEOK × ANTON · Adrenaline",
+    "category": "challenge",
+    "account": "@ateez_official_",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DUdSSYbEQ4e/",
+      "tiktok": "https://www.tiktok.com/@ateez_official_/video/7604003395938127125"
+    },
+    "url": "https://theqoo.net/anton/4108517158"
+  },
+  {
+    "id": "v260211-1",
+    "date": "2026-02-11",
+    "title": "Hearts2Hearts · JIWOO × YE-ON · All of You",
+    "category": "challenge",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/p/DUm8UnDk11i",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7605498583629958407"
+    },
+    "url": "https://theqoo.net/anton/4108517158"
+  },
+  {
+    "id": "v260212-1",
+    "date": "2026-02-12",
+    "title": "SUPER JUNIOR · SHINDONG × EUNHYUK · All of You",
+    "category": "challenge",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/p/DUphFock9Kz",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7605870392061840660"
+    },
+    "url": "https://theqoo.net/anton/4108517158"
+  },
+  {
+    "id": "v260213-1",
+    "date": "2026-02-13",
+    "title": "From the front to the back",
+    "category": "solo",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/p/DUrxXUKk3Br",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7606193636178480404"
+    },
+    "url": "https://theqoo.net/anton/4108517158"
+  },
+  {
+    "id": "v260217-1",
+    "date": "2026-02-17",
+    "title": "Win Metawin · Honto kawaii-nae",
+    "category": "challenge",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/p/DU3JgzTkxFE/",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7607835350966340885"
+    },
+    "url": "https://theqoo.net/anton/4108517158"
+  },
+  {
+    "id": "v260218-1",
+    "date": "2026-02-18",
+    "title": "Alek Teeradetch · Honto kawaii-nae",
+    "category": "challenge",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/p/DU5t4e-k6Wf/",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7608205175249046804"
+    },
+    "url": "https://theqoo.net/anton/4108517158"
+  },
+  {
+    "id": "v260219-1",
+    "date": "2026-02-19",
+    "title": "RISER MUSIC · I am yours",
+    "category": "challenge",
+    "account": "@risermusicth",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/p/DU7-A1uE09i/",
+      "tiktok": "https://www.tiktok.com/@risermusicth/video/7608529383262850312"
+    },
+    "url": "https://theqoo.net/anton/4108517158"
+  },
+  {
+    "id": "v260223-1",
+    "date": "2026-02-23",
+    "title": "Hearts2Hearts × SUNGCHAN × ANTON · RUDE!",
+    "category": "challenge",
+    "account": "@hearts2hearts",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DVF06OkD4xU/",
+      "tiktok": "https://www.tiktok.com/@hearts2hearts/video/7609949770387426580"
+    },
+    "url": "https://theqoo.net/anton/4108517158"
+  },
+  {
+    "id": "v260303-1",
+    "date": "2026-03-03",
+    "title": "金吉莉 · A quick meetup for Fame",
+    "category": "challenge",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/p/DVaOdQ9E7HM",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7612890546914233621"
+    },
+    "url": "https://theqoo.net/anton/4145350470?category=3092119460"
+  },
+  {
+    "id": "v260309-1",
+    "date": "2026-03-09",
+    "title": "SUNGCHAN × ANTON · RUDE! 未剪辑版",
+    "category": "challenge",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DVqNkfyEzpW/",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7615193565144141063"
+    },
+    "url": "https://theqoo.net/anton/4145350470?category=3092119460"
+  },
+  {
+    "id": "v260313-1",
+    "date": "2026-03-13",
+    "title": "JETSKI · lol i tried",
+    "category": "solo",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DV0S9pGk6F3/",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7616646670234766613"
+    },
+    "url": "https://theqoo.net/anton/4145350470?category=3092119460"
+  },
+  {
+    "id": "v260321-1",
+    "date": "2026-03-21",
+    "title": "22 岁生日 🦕 · TikTok 转址待核",
+    "category": "solo",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DWHErM6EzB_/"
+    },
+    "url": "https://theqoo.net/anton/4145350470?category=3092119460",
+    "note": "TikTok 转址待核:https://t.co/PyOLduGV6H"
+  },
+  {
+    "id": "v260331-1",
+    "date": "2026-03-31",
+    "title": "Aight u antonioholics im back",
+    "category": "solo",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/p/DWiv7wwkyIa/",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7623341384334052628"
+    },
+    "url": "https://theqoo.net/anton/4145350470?category=3092119460"
+  },
+  {
+    "id": "v260427-1",
+    "date": "2026-04-27",
+    "title": "I wanna dance in the dark",
+    "category": "solo",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DXoXBawE0qg/",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7633376192376196359"
+    },
+    "url": "https://theqoo.net/anton/4183979532"
+  },
+  {
+    "id": "v260430-1",
+    "date": "2026-04-30",
+    "title": "Butterbear · Dance",
+    "category": "challenge",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DXvfjtPT-Kj",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7634402084900654343"
+    },
+    "url": "https://theqoo.net/anton/4183979532"
+  },
+  {
+    "id": "v260511-1",
+    "date": "2026-05-11",
+    "title": "너를 향해가",
+    "category": "solo",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/p/DYLyK9fT1SJ",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7638478632423279890"
+    },
+    "url": "https://theqoo.net/anton/4221973459"
+  },
+  {
+    "id": "v260520-1",
+    "date": "2026-05-20",
+    "title": "no.",
+    "category": "solo",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DYj7JCIznVI/",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7641957949711092999"
+    },
+    "url": "https://theqoo.net/anton/4221973459"
+  },
+  {
+    "id": "v260524-1",
+    "date": "2026-05-24",
+    "title": "DAYOUNG · Fame",
+    "category": "challenge",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DYtULI3To2v",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7643310825154858261"
+    },
+    "url": "https://theqoo.net/anton/4221973459"
+  },
+  {
+    "id": "v260612-1",
+    "date": "2026-06-12",
+    "title": "SM Indonesia · Kicaaww",
+    "category": "collab",
+    "account": "@smtown_indonesia",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/p/DZhgv74yITN",
+      "tiktok": "https://www.tiktok.com/@smtown_indonesia/video/7650442937905466645"
+    },
+    "url": "https://theqoo.net/anton/4256419518"
+  },
+  {
+    "id": "v260613-1",
+    "date": "2026-06-13",
+    "title": "朴明洙 × 郑埻夏 · Do your dance",
+    "category": "challenge",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DZhgQ5nTJD1/",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7650833895704890644"
+    },
+    "url": "https://theqoo.net/anton/4256419518"
+  },
+  {
+    "id": "v260614-1",
+    "date": "2026-06-14",
+    "title": "Ruel · Fit Check",
+    "category": "collab",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DZjp_UfTQbB/",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7651142839593684245"
+    },
+    "url": "https://theqoo.net/anton/4256419518"
+  },
+  {
+    "id": "v260617-1",
+    "date": "2026-06-17",
+    "title": "Paul Kim · Do your dance",
+    "category": "challenge",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DZrHLTWTMJT/",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7652217198643072277"
+    },
+    "url": "https://theqoo.net/anton/4256419518"
+  },
+  {
+    "id": "v260620-1",
+    "date": "2026-06-20",
+    "title": "昌珉 × 灿烈 · Do your dance",
+    "category": "challenge",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DZzbcT_y254/",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7653325185939983636"
+    },
+    "url": "https://theqoo.net/anton/4256419518"
+  },
+  {
+    "id": "v260623-1",
+    "date": "2026-06-23",
+    "title": "MEOVV · SOOIN · Do your dance",
+    "category": "challenge",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DZ6xzEdSMum/",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7654464280787422485"
+    },
+    "url": "https://theqoo.net/anton/4262535819?listStyle=viewer"
+  },
+  {
+    "id": "v260628-1",
+    "date": "2026-06-28",
+    "title": "SEEYA · Do your dance",
+    "category": "challenge",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DaIB0UxJgKE",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7656305760426626324"
+    },
+    "url": "https://theqoo.net/anton/4262535819?listStyle=viewer"
+  },
+  {
+    "id": "v260629-1",
+    "date": "2026-06-29",
+    "title": "Like a Pro · ANTON",
+    "category": "solo",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DaK7it0zosC/",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7656802819021737237"
+    },
+    "url": "https://theqoo.net/anton/4262535819?listStyle=viewer"
+  },
+  {
+    "id": "v260703-1",
+    "date": "2026-07-03",
+    "title": "izna · CHOI JUNGEUN · Do your dance",
+    "category": "challenge",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/p/DaUQnPUyt9z/",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7658114736172633364"
+    },
+    "url": "https://theqoo.net/anton/4297619387?category=3092119460&listStyle=viewer&m=0"
+  },
+  {
+    "id": "v260704-1",
+    "date": "2026-07-04",
+    "title": "金宰元 · Do your dance",
+    "category": "challenge",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DaW1XhVpaFo",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7658319309126602004"
+    },
+    "url": "https://theqoo.net/anton/4297619387?category=3092119460&listStyle=viewer&m=0"
+  },
+  {
+    "id": "v260704-2",
+    "date": "2026-07-04",
+    "title": "izna · Moving like",
+    "category": "challenge",
+    "account": "@izna_offcl",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DaXQ4SOh5Hv/",
+      "tiktok": "https://www.tiktok.com/@izna_offcl/video/7658579575797992724"
+    },
+    "url": "https://theqoo.net/anton/4297619387?category=3092119460&listStyle=viewer&m=0"
+  },
+  {
+    "id": "v260704-3",
+    "date": "2026-07-04",
+    "title": "金宰元 · Anton is close to",
+    "category": "collab",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/p/DaW8O0MyOdM/",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7658321774920240404"
+    },
+    "url": "https://theqoo.net/anton/4297619387?category=3092119460&listStyle=viewer&m=0"
+  },
+  {
+    "id": "v260706-1",
+    "date": "2026-07-06",
+    "title": "SEOY · Do your dance",
+    "category": "challenge",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/Dacu94Xpsji",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7659332852479266068"
+    },
+    "url": "https://theqoo.net/anton/4297619387?category=3092119460&listStyle=viewer&m=0"
+  },
+  {
+    "id": "v260707-1",
+    "date": "2026-07-07",
+    "title": "USPEER · 🍏🏹",
+    "category": "challenge",
+    "account": "@uspeer.official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/Dae4U-iTPYf",
+      "tiktok": "https://www.tiktok.com/@uspeer.official/video/7659677306251676949"
+    },
+    "url": "https://theqoo.net/anton/4297619387?category=3092119460&listStyle=viewer&m=0"
+  },
+  {
+    "id": "v260724-1",
+    "date": "2026-07-24",
+    "title": "李泳知 · Do your dance",
+    "category": "challenge",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DbLFXmISZNS/",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7666038431206001940"
+    },
+    "url": "https://theqoo.net/anton/4297619387?category=3092119460&listStyle=viewer&m=0"
+  },
+  {
+    "id": "v260729-1",
+    "date": "2026-07-29",
+    "title": "💋💋",
+    "category": "solo",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DbXh5Qezrgw/",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7667840183487728917"
+    },
+    "url": "https://theqoo.net/anton/4297619387?category=3092119460&listStyle=viewer&m=0"
+  },
+  {
+    "id": "v260810-1",
+    "date": "2026-08-10",
+    "title": "中岛健人 × SHOTARO × ANTON",
+    "category": "challenge",
+    "account": "@kento_nakajima313",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/Db1yKbzBHD3/",
+      "tiktok": "https://www.tiktok.com/@kento_nakajima313/video/7672204017790979335"
+    },
+    "url": "https://theqoo.net/anton/4330658502?category=3092119596"
+  },
+  {
+    "id": "v260811-1",
+    "date": "2026-08-11",
+    "title": "中岛健人 · If you jump I jump",
+    "category": "challenge",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/p/Db5AbiEppIX/",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7672664971238542612"
+    },
+    "url": "https://theqoo.net/anton/4330658502?category=3092119596"
+  },
+  {
+    "id": "v260812-1",
+    "date": "2026-08-12",
+    "title": "YE-ON · If you jump I jump",
+    "category": "challenge",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/p/Db7lCcFzr8R/",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7673035846219533589"
+    },
+    "url": "https://theqoo.net/anton/4330658502?category=3092119596"
+  },
+  {
+    "id": "v260818-1",
+    "date": "2026-08-18",
+    "title": "CANDY TUNE · 日本官方版",
+    "category": "challenge",
+    "account": "@riize_jpn",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/p/DcLIkX-vQ01/",
+      "tiktok": "https://www.tiktok.com/@riize_jpn/video/7675278585455856916"
+    },
+    "url": "https://theqoo.net/anton/4330658502?category=3092119596"
+  },
+  {
+    "id": "v260827-1",
+    "date": "2026-08-27",
+    "title": "Hearts2Hearts · 렛츠고 춤추자",
+    "category": "challenge",
+    "account": "@hearts2hearts",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/p/Dci6rt0JsJK/",
+      "tiktok": "https://www.tiktok.com/@hearts2hearts/video/7678707567849426194"
+    },
+    "url": "https://theqoo.net/anton/4330658502?category=3092119596"
+  },
+  {
+    "id": "v260828-1",
+    "date": "2026-08-28",
+    "title": "CANDY TUNE · 倍倍FIGHT!",
+    "category": "challenge",
+    "account": "@candy_tune",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DclAm8dvw-v/",
+      "tiktok": "https://www.tiktok.com/@candy_tune/video/7679007389009448213"
+    },
+    "url": "https://theqoo.net/anton/4330658502?category=3092119596"
+  },
+  {
+    "id": "v260910-1",
+    "date": "2026-09-10",
+    "title": "Scooby Doo",
+    "category": "solo",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DdGdoQiTz0n/",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7683828438708489492"
+    },
+    "url": "https://theqoo.net/anton/4360855117"
+  },
+  {
+    "id": "v260921-1",
+    "date": "2026-09-21",
+    "title": "Ayumu Imazu · 🌅",
+    "category": "challenge",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/Ddi5ancT8_S/",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7687926106619481364"
+    },
+    "url": "https://theqoo.net/anton/4360855117"
+  },
+  {
+    "id": "v260926-1",
+    "date": "2026-09-26",
+    "title": "🙏",
+    "category": "solo",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DdvH5kVTvsn/",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7689688136145800468"
+    },
+    "url": "https://theqoo.net/anton/4360855117"
+  },
+  {
+    "id": "v260928-1",
+    "date": "2026-09-28",
+    "title": "幾田りら · If you jump I jump",
+    "category": "challenge",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/Dd0Rt_tTT1t/",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7690431797053639956"
+    },
+    "url": "https://theqoo.net/anton/4360855117"
+  },
+  {
+    "id": "v260928-2",
+    "date": "2026-09-28",
+    "title": "幾田りら · Cafe Latte",
+    "category": "challenge",
+    "account": "@lilas_staff",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/p/Dd0fMqMTYZ2/",
+      "tiktok": "https://www.tiktok.com/@lilas_staff/video/7690461665900416276"
+    },
+    "url": "https://theqoo.net/anton/4360855117"
+  },
+  {
+    "id": "v260930-1",
+    "date": "2026-09-30",
+    "title": "The Eiffel Tower?!",
+    "category": "solo",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/Dd5UNh9TxMG/",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7691157161036270900"
+    },
+    "url": "https://theqoo.net/anton/4360855117"
+  },
+  {
+    "id": "v261007-1",
+    "date": "2026-10-07",
+    "title": "🕶️",
+    "category": "solo",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DeMnLitTXb9/",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7693937546337864981"
+    },
+    "url": "https://theqoo.net/anton/4391839252?category=3092119596&filter_mode=hot"
+  },
+  {
+    "id": "v261030-1",
+    "date": "2026-10-30",
+    "title": "Have you?",
+    "category": "solo",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DfHefrjTAqU/",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7702421257593343253"
+    },
+    "url": "https://theqoo.net/anton/4391839252?category=3092119596&filter_mode=hot"
+  },
+  {
+    "id": "v261114-1",
+    "date": "2026-11-14",
+    "title": "MINAMI crew · Do your dance（MMA）",
+    "category": "challenge",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DfuQyBTTvL_/",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7708010831685995784"
+    },
+    "url": "https://theqoo.net/anton/4422102337?m=0"
+  },
+  {
+    "id": "v261125-1",
+    "date": "2026-11-25",
+    "title": "Elliot YJ You · Session",
+    "category": "collab",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DgKyH1fT8Rj/",
+      "tiktok": "https://vt.tiktok.com/ZSs6uCLqu/"
+    },
+    "url": "https://theqoo.net/anton/4422102337?m=0",
+    "note": "TikTok 短链,核验时替换为展开后的原帖地址"
+  },
+  {
+    "id": "v261129-1",
+    "date": "2026-11-29",
+    "title": "Scooby-Doo · Scoobydoo",
+    "category": "challenge",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DgUWZiTTuJt/",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7713499947039116552"
+    },
+    "url": "https://theqoo.net/anton/4422102337?m=0"
+  },
+  {
+    "id": "v261201-1",
+    "date": "2026-12-01",
+    "title": "PLAVE × ANTON · Lowkey",
+    "category": "challenge",
+    "account": "@plave_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DgZqZ5eAY6S/",
+      "tiktok": "https://www.tiktok.com/@plave_official/video/7714214948586474770"
+    },
+    "url": "https://theqoo.net/riize/3128649808?_filter=search&category=2908762396&listStyle=viewer&m=0"
+  },
+  {
+    "id": "v261204-1",
+    "date": "2026-12-04",
+    "title": "PLAVE × ANTON · Talk About Lowkey",
+    "category": "collab",
+    "account": "@plave_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/p/DghVWR8AEFe/",
+      "tiktok": "https://www.tiktok.com/@plave_official/video/7715354636906925319"
+    },
+    "url": "https://theqoo.net/riize/3128649808?_filter=search&category=2908762396&listStyle=viewer&m=0"
+  },
+  {
+    "id": "v261207-1",
+    "date": "2026-12-07",
+    "title": "Feeling Beethoven tonight",
+    "category": "solo",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/riize_official/reel/DgpKnJ5zuEK/",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7716499858705796372"
+    },
+    "url": "https://theqoo.net/riize/3128649808?_filter=search&category=2908762396&listStyle=viewer&m=0"
+  },
+  {
+    "id": "v261208-1",
+    "date": "2026-12-08",
+    "title": "What if we were New Yorkers?",
+    "category": "solo",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/p/Dgrr4luzXkB/",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7716862979374992660"
+    },
+    "url": "https://theqoo.net/riize/3128649808?_filter=search&category=2908762396&listStyle=viewer&m=0"
+  },
+  {
+    "id": "v261210-1",
+    "date": "2026-12-10",
+    "title": "PIKOTARO · RIIZE 日本账号版",
+    "category": "challenge",
+    "account": "@riize_jpn",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/riize_jpn/reel/DgxGtsfRYXd/",
+      "tiktok": "https://www.tiktok.com/@riize_jpn/video/7717644298660891924"
+    },
+    "url": "https://theqoo.net/riize/3128649808?_filter=search&category=2908762396&listStyle=viewer&m=0"
+  },
+  {
+    "id": "v261210-2",
+    "date": "2026-12-10",
+    "title": "PIKOTARO · PPAP 对方账号版",
+    "category": "challenge",
+    "account": "@pikotaro2016ppap",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/pikotaro_ppap_official/reel/DgxGuz5N6K-/",
+      "tiktok": "https://www.tiktok.com/@pikotaro2016ppap/video/7717634448090598674"
+    },
+    "url": "https://theqoo.net/riize/3128649808?_filter=search&category=2908762396&listStyle=viewer&m=0"
+  },
+  {
+    "id": "v261211-1",
+    "date": "2026-12-11",
+    "title": "モナキ × EUNSEOK × ANTON · All of You",
+    "category": "challenge",
+    "account": "@riize_jpn",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/reels/DgzW5znhiEi/",
+      "tiktok": "https://www.tiktok.com/@riize_jpn/video/7717968675701050645"
+    },
+    "url": "https://theqoo.net/riize/3128649808?_filter=search&category=2908762396&listStyle=viewer&m=0"
+  },
+  {
+    "id": "v261211-2",
+    "date": "2026-12-11",
+    "title": "モナキ × EUNSEOK × ANTON · 对方账号版",
+    "category": "challenge",
+    "account": "@monaki__official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/monaki_official/reel/DgzW4vUh5VH/",
+      "tiktok": "https://www.tiktok.com/@monaki__official/video/7717946913340984596"
+    },
+    "url": "https://theqoo.net/riize/3128649808?_filter=search&category=2908762396&listStyle=viewer&m=0"
+  },
+  {
+    "id": "v261215-1",
+    "date": "2026-12-15",
+    "title": "もっと近くにきて",
+    "category": "solo",
+    "account": "@riize_official",
+    "status": "pending",
+    "links": {
+      "instagram": "https://www.instagram.com/riize_official/reel/Dg9i6OkTWQt/",
+      "tiktok": "https://www.tiktok.com/@riize_official/video/7719437003757997318"
+    },
+    "url": "https://theqoo.net/riize/3128649808?_filter=search&category=2908762396&listStyle=viewer&m=0"
+  }
+]
