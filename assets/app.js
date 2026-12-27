@@ -7,18 +7,30 @@ import { setupMobileNav } from './mobile-nav.js';
 import { site, routeOf, mediaPath } from './paths.js';
 import { isEnglish, t, toggleLanguage, translateTree, updateLanguageChrome } from './i18n.js';
 
+function driveDestination(url) {
+  if (url.origin !== location.origin) return url;
+  const route = routeOf(url.pathname);
+  if (route === 'photos') {
+    const hash = url.hash;
+    if (!hash) url.hash = '#photos';
+    else if (hash !== '#photos' && !hash.startsWith('#photos/')) url.hash = '#photos/item/' + hash.slice(1);
+  }
+  if (route === 'photos' || route === 'ton-drive') url.pathname = site('ton-drive/');
+  return url;
+}
+
 const main = document.querySelector('#main');
-const dialog = document.querySelector('#media-dialog');
+const initialUrl = driveDestination(new URL(location.href));
+if (initialUrl.href !== location.href) history.replaceState(history.state, '', initialUrl);
 // Resolve the shell once, before client-side navigation changes the document URL.
 for (const link of document.querySelectorAll('.header a[href], .footer a[href]')) {
   link.setAttribute('href', link.href);
 }
 const audio = document.querySelector('#opening-bgm');
 audio.src = site('assets/opening-bgm.mp3');
-const titles = {photos: 'Photos', stage: 'Stage', 'ton-air': 'TON-AIR', music: 'Music', about: 'About', interviews: 'Interviews'};
+const titles = {'ton-drive': 'TON DRIVE', stage: 'Stage', 'ton-air': 'TON-AIR', music: 'Music', about: 'About', interviews: 'Interviews'};
 const escape = (value) => String(value ?? '').replace(/[&<>"']/g, (char) =>
   ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[char]));
-const icon = (name) => `<span class="art-icon ${name}" aria-hidden="true"><i></i></span>`;
 const star = '<span class="small-star" aria-hidden="true">✦</span>';
 const external = 'target="_blank" rel="noopener noreferrer"';
 const field = (item, key) => (isEnglish() && item[key + '_en']) || item[key];
@@ -83,79 +95,6 @@ function home() {
   </section>
   ${flightMarkup((route) => site(route + '/'))}`;
 }
-
-function photoCard(item) {
-  return `<article class="photo-card" id="${escape(item.id)}">
-    <button class="photo-preview" type="button" data-media="${escape(item.id)}" aria-label="${isEnglish() ? 'Enlarge: ' : '查看大图：'}${escape(field(item, 'title'))}">
-      <img src="${escape(mediaPath(item.image))}" alt="${escape(field(item, 'alt'))}" loading="lazy">
-    </button>
-    <div class="card-content">${stamp(item.date)} <span class="category">Photos</span><h3>${escape(field(item, 'title'))}</h3>
-    ${tags(item)}${field(item, 'note') ? `<p>${escape(field(item, 'note'))}</p>` : ''}
-    <div class="attribution"><span>${label(item)}</span>${sourceLink(item)}</div></div>
-  </article>`;
-}
-
-function filters(items, definitions) {
-  return `<form class="filters" aria-label="筛选记录">${definitions.map(([key, name]) => {
-    const values = [...new Set(items.map((item) => item[key]))].sort();
-    if (key === 'date') values.reverse();
-    return `<label>${name}<select name="${key}"><option value="">全部${name}</option>
-      ${values.map((value) => `<option value="${escape(value)}">${escape(field(items.find((item) => item[key] === value), key))}</option>`).join('')}</select></label>`;
-  }).join('')}<button type="reset" class="reset">清除筛选</button></form>`;
-}
-
-function photoArchive(items, criteriaBefore = {}) {
-  const records = items.filter((item) => item.type === 'photo');
-  if (!records.length) {
-    document.querySelector('#archive').innerHTML = `<div class="photo-empty"><div class="empty-print" aria-hidden="true">${icon('camera')}</div>
-        <div><h2>相册等候第一张照片</h2><p>取得作者许可或确认可转载授权后，照片会按活动和日期整理在这里。</p><a class="source-link" href="${site('about/')}#contact">了解收录与授权</a></div></div>`;
-    return;
-  }
-  const definitions = [['event', '活动'], ['date', '日期']];
-  const container = document.querySelector('#archive');
-  container.innerHTML = `${filters(records, definitions)}<p id="result-count" class="result-count" role="status"></p><div id="results"></div>`;
-  const form = container.querySelector('form');
-  const results = container.querySelector('#results');
-  for (const select of form.querySelectorAll('select')) {
-    if (Object.hasOwn(criteriaBefore, select.name)) select.value = criteriaBefore[select.name];
-  }
-  function update() {
-    const criteria = [...new FormData(form)];
-    const matches = records.filter((item) => criteria.every(([key, value]) => !value || item[key] === value));
-    container.querySelector('#result-count').textContent = isEnglish() ? `${matches.length} ${matches.length === 1 ? 'record' : 'records'}` : `${matches.length} 条记录`;
-    if (!matches.length) {
-      results.innerHTML = '<p class="empty">没有符合条件的记录。</p>';
-    } else {
-      const groups = new Map();
-      for (const item of matches) {
-        const key = JSON.stringify([item.date, item.event]);
-        if (!groups.has(key)) groups.set(key, []);
-        groups.get(key).push(item);
-      }
-      results.innerHTML = [...groups.values()].map((group) => `<section class="photo-group">
-        <h2>${stamp(group[0].date)} <span>${escape(field(group[0], 'event'))}</span></h2>
-        <div class="archive-grid">${group.map(photoCard).join('')}</div></section>`).join('');
-    }
-    translateTree(results);
-  }
-  form.addEventListener('change', update);
-  form.addEventListener('reset', () => requestAnimationFrame(update));
-  container.addEventListener('click', (event) => {
-    const trigger = event.target.closest('[data-media]');
-    if (trigger) openMedia(records.find((item) => item.id === trigger.dataset.media));
-  });
-  update();
-}
-
-function openMedia(item) {
-  dialog.innerHTML = `<div class="dialog-head"><h2 id="media-title">${escape(field(item, 'title'))}</h2>
-    <form method="dialog"><button class="close" aria-label="关闭">×</button></form></div>
-    <img class="dialog-photo" src="${escape(mediaPath(item.image))}" alt="${escape(field(item, 'alt'))}">
-    <div class="dialog-caption">${stamp(item.date)} <span>${label(item)}</span>${sourceLink(item)}</div>`;
-  translateTree(dialog);
-  dialog.showModal();
-}
-dialog.addEventListener('close', () => { dialog.innerHTML = ''; });
 
 function tonAirHead() {
   return `<section class="ton-air-head">
@@ -261,8 +200,6 @@ let stopPageMotion;
 
 async function render({ navigation = false, changingLanguage = false } = {}) {
   const page = routeOf(location.pathname);
-  const form = changingLanguage && main.querySelector('.filters');
-  const criteriaBefore = form ? Object.fromEntries(new FormData(form)) : {};
   const firstPage = currentPage === undefined;
   const version = ++renderVersion;
   currentPage = page;
@@ -270,8 +207,7 @@ async function render({ navigation = false, changingLanguage = false } = {}) {
   stopPageMotion?.();
   stopPageMotion = undefined;
   main.removeAttribute('lang');
-  if (dialog.open) dialog.close();
-  document.body.classList.remove('home-page', 'photos-page', 'stage-page', 'ton-air-page', 'music-page', 'about-page', 'interviews-page');
+  document.body.classList.remove('home-page', 'ton-drive-page', 'stage-page', 'ton-air-page', 'music-page', 'about-page', 'interviews-page');
   if (!page || Object.hasOwn(titles, page)) document.body.classList.add(`${page || 'home'}-page`);
   for (const link of document.querySelectorAll('nav a')) {
     if (routeOf(link.pathname) === page) link.setAttribute('aria-current', 'page');
@@ -318,14 +254,12 @@ async function render({ navigation = false, changingLanguage = false } = {}) {
         animate();
         break;
       }
-      case 'photos': {
-        main.innerHTML = `${pageHead('Photos', 'THE PHOTO ALBUM', '按日期和活动整理的相册。点击照片可查看大图。')}
-          <div class="shell archive" id="archive" aria-label="档案记录"><p class="empty">正在读取档案…</p></div>`;
-        translateTree(main);
-        const records = await getData('photos');
+      case 'ton-drive': {
+        main.innerHTML = `<p class="shell empty">${t('正在读取档案…')}</p>`;
+        const { mountDrive } = await import('./ton-drive/drive.js');
         if (version !== renderVersion) return;
-        photoArchive(records, criteriaBefore);
-        break;
+        stopPageMotion = mountDrive(main, { music });
+        return;
       }
       case 'stage': {
         main.innerHTML = '<p class="shell empty">正在读取舞台…</p>';
@@ -391,11 +325,19 @@ document.addEventListener('click', (event) => {
   if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
   const link = event.target.closest('a[href]');
   if (!link || link.target || link.hasAttribute('download')) return;
-  const destination = new URL(link.href);
+  const destination = driveDestination(new URL(link.href));
   const page = routeOf(destination.pathname);
   if (destination.origin !== location.origin || page === null || (page && !Object.hasOwn(titles, page))) return;
 
-  // Anchor-only navigation stays native. Cross-page links reuse the current audio element.
+  // The archive owns its hash navigation. Other anchors retain native scrolling.
+  if (page === currentPage && page === 'ton-drive') {
+    event.preventDefault();
+    if (destination.href !== location.href) {
+      history.pushState(null, '', destination);
+      window.dispatchEvent(new HashChangeEvent('hashchange'));
+    } else if (!destination.hash) window.scrollTo({top: 0, behavior: 'instant'});
+    return;
+  }
   if (page === currentPage && destination.hash) return;
   event.preventDefault();
   if (destination.href !== location.href) history.pushState(null, '', destination);
@@ -420,6 +362,7 @@ document.querySelector('.language-toggle').addEventListener('click', () => {
   mobileNavigation.sync();
   music.updateButtons();
   if (currentPage === 'stage') document.dispatchEvent(new Event('stage-language'));
+  else if (currentPage === 'ton-drive') document.dispatchEvent(new Event('drive-language'));
   else if (currentPage === '') document.dispatchEvent(new Event('home-language'));
   else render({changingLanguage: true});
 });

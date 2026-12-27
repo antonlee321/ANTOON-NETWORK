@@ -3,7 +3,7 @@ import { drawing } from './home-flight.js';
 const items = {
   '': ['首页', 'Home', 'star'],
   'ton-air': ['TON-AIR', 'TON-AIR', 'headphones'],
-  photos: ['相册', 'Photos', 'camera'],
+  'ton-drive': ['TON DRIVE', 'TON DRIVE', 'drive'],
   stage: ['舞台', 'Stage', 'dinosaur'],
   music: ['音乐', 'Music', 'record'],
   interviews: ['采访', 'Interviews', 'magazine'],

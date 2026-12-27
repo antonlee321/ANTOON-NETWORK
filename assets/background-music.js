@@ -2,6 +2,8 @@ import { t } from './i18n.js';
 
 export function startBackgroundMusic(audio, { hold = false } = {}) {
   let pausedByListener = false;
+  let mediaHolds = 0;
+  let resumeAfterMedia = false;
   audio.volume = 0.85;
 
   function updateButtons() {
@@ -9,13 +11,13 @@ export function startBackgroundMusic(audio, { hold = false } = {}) {
     document.querySelectorAll('.bgm-toggle').forEach((button) => {
       button.setAttribute('aria-pressed', String(playing));
       const label = t(playing ? '暂停 BGM' : '播放 BGM');
-      if (button.classList.contains('bgm-fixed')) button.setAttribute('aria-label', label);
+      if (button.classList.contains('bgm-fixed') || button.hasAttribute('data-bgm-icon')) button.setAttribute('aria-label', label);
       else button.textContent = label;
     });
   }
 
   function play() {
-    if (!hold && !pausedByListener && audio.paused) audio.play().catch(updateButtons);
+    if (!hold && !mediaHolds && !pausedByListener && audio.paused) audio.play().catch(updateButtons);
   }
 
   function afterInteraction(event) {
@@ -31,6 +33,11 @@ export function startBackgroundMusic(audio, { hold = false } = {}) {
 
   document.addEventListener('click', (event) => {
     if (!event.target.closest('.bgm-toggle')) return;
+    if (mediaHolds) {
+      resumeAfterMedia = !resumeAfterMedia;
+      pausedByListener = !resumeAfterMedia;
+      return;
+    }
     if (!audio.paused) pause();
     else {
       pausedByListener = false;
@@ -50,6 +57,18 @@ export function startBackgroundMusic(audio, { hold = false } = {}) {
   return {
     updateButtons,
     pause,
+    suspend() {
+      if (!mediaHolds) resumeAfterMedia = !audio.paused;
+      mediaHolds++;
+      audio.pause();
+      let released = false;
+      return () => {
+        if (released) return;
+        released = true;
+        mediaHolds--;
+        if (!mediaHolds && resumeAfterMedia) play();
+      };
+    },
     release() {
       hold = false;
       play();
