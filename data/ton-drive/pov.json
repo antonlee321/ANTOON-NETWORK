@@ -1,1 +1,345 @@
-[]
+[
+  {
+    "id": "pov-2023-2023",
+    "title": "POV 系列 2023",
+    "title_en": "POV series 2023",
+    "year": "2023",
+    "episodes": [
+      {
+        "id": "pov-2023-2023-1",
+        "number": 1,
+        "date": "2023-09-03",
+        "title": "POV · ep.1 · ANTON 与 SEUNGHAN",
+        "status": "source-only",
+        "links": {},
+        "url": "https://www.reddit.com/r/riize/comments/168qb6w",
+        "note": "未找到 TikTok 原链;仅有出处线索,未找到 IG / TikTok 原帖"
+      },
+      {
+        "id": "pov-2023-2023-2",
+        "number": 2,
+        "date": "2023-09-23",
+        "title": "ep.2 · Replying to @kei",
+        "status": "pending",
+        "links": {
+          "tiktok": "https://www.tiktok.com/@riize_official/video/7281864440927079682"
+        },
+        "url": "https://theqoo.net/wonbin/4409876950",
+        "note": "IG 原帖待补"
+      }
+    ]
+  },
+  {
+    "id": "anton-in-paris-2024",
+    "title": "Anton in Paris",
+    "title_en": "Anton in Paris",
+    "city": "巴黎",
+    "city_en": "Paris",
+    "year": "2024",
+    "episodes": [
+      {
+        "id": "anton-in-paris-2024-1",
+        "number": 1,
+        "date": "2024-02-21",
+        "title": "Anton in Paris ①",
+        "status": "pending",
+        "links": {
+          "instagram": "https://www.instagram.com/reel/C3mSrrpu1Gh/",
+          "tiktok": "https://vt.tiktok.com/ZSFMqgf2w/"
+        },
+        "url": "https://theqoo.net/anton/3125483721?m=0",
+        "note": "TikTok 短链,核验时替换为展开后的原帖地址"
+      },
+      {
+        "id": "anton-in-paris-2024-2",
+        "number": 2,
+        "date": "2024-02-24",
+        "title": "Anton in Paris ②",
+        "status": "pending",
+        "links": {
+          "instagram": "https://www.instagram.com/reel/C3t0r75RSGj/",
+          "tiktok": "https://vt.tiktok.com/ZSFhDEn2h/"
+        },
+        "url": "https://theqoo.net/anton/3125483721?m=0",
+        "note": "TikTok 短链,核验时替换为展开后的原帖地址"
+      },
+      {
+        "id": "anton-in-paris-2024-3",
+        "number": 3,
+        "date": "2024-02-27",
+        "title": "Anton in Paris ③",
+        "status": "pending",
+        "links": {
+          "instagram": "https://www.instagram.com/reel/C31jD9AxOYo/",
+          "tiktok": "https://vt.tiktok.com/ZSFk37fCm/"
+        },
+        "url": "https://theqoo.net/anton/3125483721?m=0",
+        "note": "TikTok 短链,核验时替换为展开后的原帖地址"
+      }
+    ]
+  },
+  {
+    "id": "our-mama-journey-2024",
+    "title": "Our MAMA Journey",
+    "title_en": "Our MAMA Journey",
+    "year": "2024",
+    "episodes": [
+      {
+        "id": "our-mama-journey-2024-1",
+        "number": 1,
+        "date": "2024-11-29",
+        "title": "Our MAMA Journey",
+        "status": "pending",
+        "links": {
+          "instagram": "https://www.instagram.com/reel/DC8rKv_T88g/",
+          "tiktok": "https://vt.tiktok.com/ZSjpf7Y4b/"
+        },
+        "url": "https://theqoo.net/anton/3509591105",
+        "note": "TikTok 短链,核验时替换为展开后的原帖地址"
+      }
+    ]
+  },
+  {
+    "id": "our-rolling-loud-journey-2024",
+    "title": "Our Rolling Loud Journey",
+    "title_en": "Our Rolling Loud Journey",
+    "year": "2024",
+    "episodes": [
+      {
+        "id": "our-rolling-loud-journey-2024-1",
+        "number": 1,
+        "date": "2024-12-02",
+        "title": "Our Rolling Loud Journey",
+        "status": "pending",
+        "links": {
+          "instagram": "https://www.instagram.com/p/DDESlO6Tgqf/",
+          "tiktok": "https://vt.tiktok.com/ZSjGU5a9V/"
+        },
+        "url": "https://theqoo.net/anton/3552375295?category=3092119378",
+        "note": "TikTok 短链,核验时替换为展开后的原帖地址"
+      }
+    ]
+  },
+  {
+    "id": "our-acl-journey-2025",
+    "title": "Our ACL Journey",
+    "title_en": "Our ACL Journey",
+    "year": "2025",
+    "episodes": [
+      {
+        "id": "our-acl-journey-2025-1",
+        "number": 1,
+        "date": "2025-10-13",
+        "title": "Our ACL Journey ①",
+        "status": "pending",
+        "links": {
+          "instagram": "https://www.instagram.com/p/DPvDYcTEyQ8",
+          "tiktok": "https://www.tiktok.com/@riize_official/video/7560550821822352661"
+        },
+        "url": "https://theqoo.net/anton/3972889472"
+      },
+      {
+        "id": "our-acl-journey-2025-2",
+        "number": 2,
+        "date": "2025-10-15",
+        "title": "Our ACL Journey ②",
+        "status": "pending",
+        "links": {
+          "instagram": "https://www.instagram.com/p/DP0NEthE-59/",
+          "tiktok": "https://www.tiktok.com/@riize_official/video/7561293316571041045"
+        },
+        "url": "https://theqoo.net/anton/3972889472"
+      }
+    ]
+  },
+  {
+    "id": "lets-go-home-to-new-york-2025",
+    "title": "Let’s Go Home to New York",
+    "title_en": "Let’s Go Home to New York",
+    "city": "纽约",
+    "city_en": "New York",
+    "year": "2025",
+    "episodes": [
+      {
+        "id": "lets-go-home-to-new-york-2025-1",
+        "number": 1,
+        "date": "2025-11-08",
+        "title": "Let’s Go Home to New York ①",
+        "status": "pending",
+        "links": {
+          "instagram": "https://www.instagram.com/p/DQyUyAJk3Z5/",
+          "tiktok": "https://www.tiktok.com/@riize_official/video/7570246321035152661"
+        },
+        "url": "https://theqoo.net/anton/4012048401?category=3092119596"
+      },
+      {
+        "id": "lets-go-home-to-new-york-2025-2",
+        "number": 2,
+        "date": "2025-11-11",
+        "title": "Let’s Go Home to New York ②",
+        "status": "pending",
+        "links": {
+          "instagram": "https://www.instagram.com/p/DQ5ukwfkz76/",
+          "tiktok": "https://www.tiktok.com/@riize_official/video/7571312667466534164"
+        },
+        "url": "https://theqoo.net/anton/4012048401?category=3092119596"
+      }
+    ]
+  },
+  {
+    "id": "vegas-2026",
+    "title": "Vegas",
+    "title_en": "Vegas",
+    "city": "拉斯维加斯",
+    "city_en": "Las Vegas",
+    "year": "2026",
+    "episodes": [
+      {
+        "id": "vegas-2026-1",
+        "number": 1,
+        "date": "2026-01-13",
+        "title": "Vegas ①",
+        "status": "pending",
+        "links": {
+          "instagram": "https://www.instagram.com/p/DTcRNraE_-i",
+          "tiktok": "https://www.tiktok.com/@riize_official/video/7594737238957853973"
+        },
+        "url": "https://theqoo.net/anton/4078388981"
+      },
+      {
+        "id": "vegas-2026-2",
+        "number": 2,
+        "date": "2026-01-15",
+        "title": "Vegas ②",
+        "status": "pending",
+        "links": {
+          "instagram": "https://www.instagram.com/reel/DThayRNE0Un/",
+          "tiktok": "https://www.tiktok.com/@riize_official/video/7595480295420218644"
+        },
+        "url": "https://theqoo.net/anton/4078388981"
+      }
+    ]
+  },
+  {
+    "id": "lollapalooza-2026",
+    "title": "Lollapalooza",
+    "title_en": "Lollapalooza",
+    "year": "2026",
+    "episodes": [
+      {
+        "id": "lollapalooza-2026-1",
+        "number": 1,
+        "date": "2026-03-30",
+        "title": "Lollapalooza · Argentina",
+        "status": "pending",
+        "links": {
+          "instagram": "https://www.instagram.com/p/DWgLTPuk0Lc/",
+          "tiktok": "https://www.tiktok.com/@riize_official/video/7622970553384602900"
+        },
+        "url": "https://theqoo.net/anton/4145350470?category=3092119460"
+      },
+      {
+        "id": "lollapalooza-2026-2",
+        "number": 2,
+        "date": "2026-04-03",
+        "title": "Lollapalooza · Chile",
+        "status": "pending",
+        "links": {
+          "instagram": "https://www.instagram.com/reel/DWqptYwE0BY/",
+          "tiktok": "https://www.tiktok.com/@riize_official/video/7624478696602176775"
+        },
+        "url": "https://theqoo.net/anton/4183979532"
+      },
+      {
+        "id": "lollapalooza-2026-3",
+        "number": 3,
+        "date": "2026-04-08",
+        "title": "Lollapalooza · Brazil",
+        "status": "pending",
+        "links": {
+          "instagram": "https://www.instagram.com/p/DW3deM4E8yw",
+          "tiktok": "https://www.tiktok.com/@riize_official/video/7626326146598259976"
+        },
+        "url": "https://theqoo.net/anton/4183979532"
+      }
+    ]
+  },
+  {
+    "id": "ysl-2026",
+    "title": "YSL",
+    "title_en": "YSL",
+    "year": "2026",
+    "episodes": [
+      {
+        "id": "ysl-2026-1",
+        "number": 1,
+        "date": "2026-10-07",
+        "title": "YSL ①",
+        "status": "pending",
+        "links": {
+          "instagram": "https://www.instagram.com/reel/DeMGej6zisj/",
+          "tiktok": "https://www.tiktok.com/@riize_official/video/7693863497842560277"
+        },
+        "url": "https://theqoo.net/anton/4391839252?category=3092119596&filter_mode=hot"
+      },
+      {
+        "id": "ysl-2026-2",
+        "number": 2,
+        "date": "2026-10-09",
+        "title": "YSL ②",
+        "status": "pending",
+        "links": {
+          "instagram": "https://www.instagram.com/reel/DeRP0_sz84V/",
+          "tiktok": "https://www.tiktok.com/@riize_official/video/7694605598591126805"
+        },
+        "url": "https://theqoo.net/anton/4391839252?category=3092119596&filter_mode=hot"
+      }
+    ]
+  },
+  {
+    "id": "nyc-2026",
+    "title": "纽约 NYC",
+    "title_en": "New York NYC",
+    "city": "纽约",
+    "city_en": "New York",
+    "year": "2026",
+    "episodes": [
+      {
+        "id": "nyc-2026-1",
+        "number": 1,
+        "date": "2026-12-22",
+        "title": "纽约 NYC ① · we're going to New York",
+        "status": "pending",
+        "links": {
+          "instagram": "https://www.instagram.com/riize_official/reel/DhPyTGdzSUH/",
+          "tiktok": "https://www.tiktok.com/@riize_official/video/7722066088422395143"
+        },
+        "url": "https://theqoo.net/riize/3128649808?_filter=search&category=2908762396&listStyle=viewer&m=0"
+      },
+      {
+        "id": "nyc-2026-2",
+        "number": 2,
+        "date": "2026-12-23",
+        "title": "纽约 NYC ② · NYC pov pt.✌️",
+        "status": "pending",
+        "links": {
+          "instagram": "https://www.instagram.com/riize_official/reel/DhSWwwzTvRh/",
+          "tiktok": "https://www.tiktok.com/@riize_official/video/7722436441791384839"
+        },
+        "url": "https://theqoo.net/riize/3128649808?_filter=search&category=2908762396&listStyle=viewer&m=0"
+      },
+      {
+        "id": "nyc-2026-3",
+        "number": 3,
+        "date": "2026-12-24",
+        "title": "纽约 NYC ③ · see you next time NYC",
+        "status": "pending",
+        "links": {
+          "instagram": "https://www.instagram.com/reel/DhUS1NyTOkQ/",
+          "tiktok": "https://www.tiktok.com/@riize_official/video/7722715107268005128"
+        },
+        "url": "https://theqoo.net/riize/3128649808?_filter=search&category=2908762396&listStyle=viewer&m=0"
+      }
+    ]
+  }
+]
