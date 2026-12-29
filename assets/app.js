@@ -329,6 +329,11 @@ document.addEventListener('click', (event) => {
   const page = routeOf(destination.pathname);
   if (destination.origin !== location.origin || page === null || (page && !Object.hasOwn(titles, page))) return;
 
+  if (page === 'ton-drive' && !destination.hash) {
+    event.preventDefault();
+    location.assign(site('ton-drive/locker/') + destination.search);
+    return;
+  }
   // The archive owns its hash navigation. Other anchors retain native scrolling.
   if (page === currentPage && page === 'ton-drive') {
     event.preventDefault();
@@ -369,3 +374,4 @@ document.querySelector('.language-toggle').addEventListener('click', () => {
 updateLanguageChrome();
 mobileNavigation.sync();
 render();
+
