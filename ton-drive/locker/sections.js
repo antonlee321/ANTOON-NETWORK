@@ -35,6 +35,7 @@ function wireTools(){
  toggle('#filterToggle','searching');toggle('#indexToggle','indexed')
 }
 function startSection(k){
+ if(k==='pov')return openTonPhone('pov')
  if(k==='mp4')return openTonPhone()
  page=entry=slide=0;unlockedPhone=false
  A.className='edition '+k+'Book'
@@ -200,24 +201,35 @@ function videoPlayer(i){
  swipe($('.track'),d=>view(i+d),true)
 }
 
-function openTonPhone(){
+function openTonPhone(kind='phone'){
  const popup=document.createElement('dialog')
  popup.style.cssText='position:fixed;inset:0;margin:0;padding:0;border:0;border-radius:0;width:100%;height:100%;max-width:none;max-height:none;overflow:hidden;background:#e4eff9'
  const frame=document.createElement('iframe')
- frame.title="ANTON’s Phone"
+ frame.title=kind==='pov'?'TON.POV':"ANTON’s Phone"
  frame.style.cssText='display:block;width:100%;height:100%;border:none'
  frame.allow='autoplay; fullscreen; encrypted-media; picture-in-picture'
- frame.src='../phone/'
+ frame.src='../'+kind+'/'+(kind==='phone'?'?v=321b':'')
  popup.append(frame)
  document.body.append(popup)
+ let pushed=false,fromBack=false
+ function back(){fromBack=true;if(popup.open)popup.close()}
  function receive(e){
-  if(e.origin!==location.origin||e.source!==frame.contentWindow||!['locker','jpg','text'].includes(e.data))return
-  popup.close()
-  if(e.data!=='locker')launch(e.data)
+  if(e.origin!==location.origin||e.source!==frame.contentWindow||!['locker','jpg','text','pov'].includes(e.data))return
+  popup.close(e.data)
  }
  window.addEventListener('message',receive)
- popup.onclose=()=>{window.removeEventListener('message',receive);popup.remove()}
+ popup.onclose=()=>{
+  window.removeEventListener('message',receive);window.removeEventListener('popstate',back)
+  const dest=popup.returnValue
+  popup.remove()
+  const done=()=>{if(dest&&dest!=='locker')launch(dest)}
+  if(pushed&&!fromBack&&history.state?.tonPanel===kind){
+   window.addEventListener('popstate',done,{once:true});history.back()
+  }else done()
+ }
+ try{history.pushState({tonPanel:kind},'',location.href);pushed=true;window.addEventListener('popstate',back)}catch{}
  popup.showModal()
  frame.focus()
 }
+
 

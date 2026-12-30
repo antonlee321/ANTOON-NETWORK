@@ -12,6 +12,7 @@ function bind(el,label,fn){el.setAttribute('role','button');el.setAttribute('ari
 function dismiss(){clearInterval(timer);q('.sheet')?.remove()}
 function show(n,source){
  dismiss();let box=main.getBoundingClientRect(),pt=source?.getBoundingClientRect(),old=current
+ if(old!==n&&pages[old].contains(document.activeElement)){main.tabIndex=-1;main.focus({preventScroll:true})}
  current=n;pages.forEach((p,i)=>p.classList.toggle('active',i===n))
  if(n===0)lock.classList.remove('revealed')
  pages[n].style.transformOrigin=pt?((pt.left+pt.width/2-box.left)/box.width*100)+'% '+((pt.top+pt.height/2-box.top)/box.height*100)+'%':'50% 60%'
@@ -29,7 +30,12 @@ function out(url){window.open(url,'_blank','noopener')}
 let urlLink=(name,url)=>'<a target="_blank" rel="noopener" href="'+url+'">'+name+'</a>'
 function music(){sheet('<iframe title="TON AIR" src="https://open.spotify.com/embed/episode/'+pod+'" allow="autoplay; encrypted-media"></iframe>'+urlLink('TON AIR · 全部节目',root+'ton-air/')+urlLink('Spotify','https://open.spotify.com/episode/'+pod))}
 bind(q('.music'),'TON AIR 播放器',music);bind(q('.weather'),'世界时钟',clock)
+function rememberPhone(){
+ try{sessionStorage.setItem('ton.mp4.last',JSON.stringify({page:current,category,scroll:feed.scrollTop,search:!form.hidden,values:fields.map(f=>f.value)}))}catch{}
+}
+window.addEventListener('pagehide',rememberPhone)
 function locker(dest){
+ rememberPhone()
  if(parent!==window)parent.postMessage(dest,location.origin)
  else location.assign(base)
 }
@@ -39,9 +45,14 @@ leave.style.cssText='position:absolute;top:14px;left:19px;color:white;font-size:
 leave.onclick=e=>{e.stopPropagation();locker('locker')}
 leave.onkeydown=e=>e.stopPropagation()
 lock.append(leave)
+for(const n of [1,2]){
+ const home=q('.status b',pages[n])
+ home.textContent='‹  TON DRIVE';home.className='driveLink'
+ bind(home,'返回储物柜',()=>locker('locker'))
+}
 bind(q('.snap'),'TON.JPG',()=>locker('jpg'))
 all('.dock>span').forEach((b,i)=>bind(b,['Instagram','Photos','Stage','Files'][i],[()=>show(2,b),()=>locker('jpg'),()=>out(root+'stage/'),()=>locker('locker')][i]))
-all('.apps>div').forEach((b,i)=>bind(b,b.textContent.trim().slice(-5),[()=>locker('text'),()=>openMovie(povs,0,b),()=>sheet('<h3>TON POOL</h3><p>留言板尚未开放</p>'),clock][i]))
+all('.apps>div').forEach((b,i)=>bind(b,b.textContent.trim().slice(-5),[()=>locker('text'),()=>parent===window?location.assign('../pov/'):locker('pov'),()=>sheet('<h3>TON POOL</h3><p>留言板尚未开放</p>'),clock][i]))
 const [back,search]=all('svg',nav)
 nav.replaceChildren(back,q('b',nav),search);nav.insertAdjacentHTML('beforeend','<button aria-label="更多">•••</button>')
 bind(back,'返回桌面',()=>show(1));nav.lastChild.onclick=()=>sheet('<button onclick="locker(&quot;locker&quot;)">TON DRIVE</button>'+urlLink('TON AIR',root+'ton-air/')+urlLink('Stage',root+'stage/')+'<button id="reset">回到锁屏</button>').querySelector('#reset').onclick=()=>show(0)
@@ -75,6 +86,8 @@ function paint(dir){
  viewer.innerHTML='<div class="tools"><button aria-label="关闭视频">×</button><b>'+(x.category==='POV'?'TON.POV':'Reels')+'</b><span>'+(idx+1)+' / '+playlist.length+'</span><button aria-label="收藏视频"></button></div><div class="movie">'+(x.pic?'<img alt="" src="'+x.pic+'">':'')+'<button class="start">'+(sources.length?'▶　播放':'查看原帖')+'</button></div><div class="actions"><button aria-label="上一条">⌃</button><div class="desc"><b>'+x.date+' · '+x.category+'</b></div><button aria-label="下一条">⌄</button></div><div class="links sources"></div><div class="links external"></div><button class="end" aria-label="返回"></button>'
  const screen=q('.movie'),fav=q('.tools button:last-child'),mark=()=>{fav.textContent=favorites.has(x.id)?'♥':'♡';fav.style.color=favorites.has(x.id)?'#ff8595':'white'}
  mark();fav.onclick=()=>{save(x);mark()};q('.desc').append(x.title);q('.tools button').onclick=q('.end').onclick=exit
+ const shortcut=q('.tools b',viewer);shortcut.textContent='‹ TON DRIVE';shortcut.className='driveLink'
+ bind(shortcut,'返回储物柜',()=>locker('locker'))
  let [prev,next]=all('.actions button');prev.onclick=()=>change(-1);next.onclick=()=>change(1);prev.disabled=idx===0;next.disabled=idx===playlist.length-1
  drag(q('.actions'),change);drag(screen,change)
  function play(i){let f=document.createElement('iframe');f.title=sources[i][0];f.allow='autoplay; encrypted-media; fullscreen; picture-in-picture';f.allowFullscreen=true;f.src=sources[i][1];screen.replaceChildren(f);all('.sources button').forEach((b,j)=>b.classList.toggle('sel',j===i))}
@@ -85,4 +98,11 @@ function paint(dir){
  if(dir)animate(screen,[{transform:'translateY('+dir*70+'%)',opacity:.4},{transform:'none',opacity:1}])
 }
 document.onkeydown=e=>{if(e.key==='Escape'){if(q('.sheet'))dismiss();else if(viewer)exit();else show(Math.max(0,current-1))}else if(viewer&&e.key==='ArrowDown')change(1);else if(viewer&&e.key==='ArrowUp')change(-1)}
-render();show(0)
+let last
+try{last=JSON.parse(sessionStorage.getItem('ton.mp4.last'))}catch{}
+if(last&&[1,2].includes(last.page)){
+ category=last.category;form.hidden=!last.search
+ fields.forEach((f,i)=>f.value=last.values[i])
+ render();show(last.page);feed.scrollTop=last.scroll
+}else{render();show(0)}
+

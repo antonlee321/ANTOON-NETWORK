@@ -59,7 +59,7 @@ press('#audio',()=>{sound=!sound;$('#audio').classList.toggle('on',sound);$('#au
 function draw(){
  $('#lang').textContent=en?'中文':'EN';document.documentElement.lang=en?'en':'zh-CN'
  $('#tapDoor').setAttribute('aria-label',tr('输入储物柜密码','Enter locker code'))
- $('#enter').textContent=busy?(opened?tr('正在开门…','Opening…'):tr('正在关门…','Closing…')):opened?tr('关上柜门','Close locker'):tr('输入密码','Enter code')
+ $('#enter').textContent=busy?(opened?tr('正在开门…','Opening…'):tr('正在关门…','Closing…')):opened?tr('关上柜门','Close locker'):remembered?tr('打开储物柜','Open locker'):tr('输入密码','Enter code')
  $('#manual').hidden=busy||!opened;$('#manual').textContent=tr('查看课程表','Class schedule')
  stage.classList.toggle('open',opened);stage.classList.toggle('busy',busy);stage.classList.toggle('ready',opened&&!busy)
  $('.rear').inert=$('#shelves').inert=busy||!opened
@@ -80,8 +80,12 @@ async function moveDoor(next,key){
  if(next&&key)launch(key)
 }
 function closeLocker(){if(opened&&!busy)moveDoor(false)}
+const lockerKey='ton.drive.unlocked.v1'
+let remembered=false
+try{remembered=localStorage.getItem(lockerKey)==='yes'}catch{}
 function askCode(key){
  if(opened||busy||D.open)return
+ if(remembered)return moveDoor(true,key)
  popup(tr('储物柜密码','Locker code'),'<form autocomplete="off"><label for="pin" class="tiny">'+tr('灿荣的生日 · 四位数字','Anton’s birthday · MMDD')+'</label><br><input id="pin" type="text" aria-label="PIN" inputmode="numeric" autocomplete="off" maxlength="4" placeholder="••••" aria-describedby="msg"><p id="msg" role="status"></p><button class="primary" type="submit">'+tr('解锁','Unlock')+'</button></form>')
  const pin=$('#pin'),msg=$('#msg')
  pin.focus()
@@ -92,6 +96,7 @@ function askCode(key){
    msg.className='error';msg.textContent=pin.value.length===4?tr('密码不对，再想想他的生日。','Try his birthday again.'):tr('请输入四位数字。','Enter four digits.')
    pin.setAttribute('aria-invalid','true');pin.focus();pin.select();return
   }
+  remembered=true;try{localStorage.setItem(lockerKey,'yes')}catch{}
   pin.value='';D.close();moveDoor(true,key)
  }
 }
@@ -135,5 +140,5 @@ function view(i){
  press('#viewer .x',()=>V.close());press('#prev',()=>view(i-1));press('#next',()=>view(i+1));press('#fav',()=>{favs=flag?favs.filter(v=>v!==a.id):favs.concat(a.id);try{localStorage.driveFav=JSON.stringify(favs)}catch{}view(i)})
  let box=$('.viewpic'),x,y;box.onclick=()=>box.classList.toggle('zoom');box.ontouchstart=e=>{x=e.touches[0].clientX;y=e.touches[0].clientY};box.ontouchend=e=>{let dx=x-e.changedTouches[0].clientX,dy=y-e.changedTouches[0].clientY,d=Math.abs(dx)>Math.abs(dy)?dx:dy;if(Math.abs(d)>45)view(i+Math.sign(d))};V.onkeydown=e=>{if(e.key==='ArrowLeft')view(i-1);if(e.key==='ArrowRight')view(i+1)};if(!V.open)V.showModal()
 }
-V.onclose=()=>{if(A.open&&favOnly)paint()};draw()
-</script><script src="./wphotos.js"></script><script src="./weverse.js"></script><script src="./sections.js"></script></html>
+V.onclose=()=>{if(A.open&&favOnly)paint()};opened=remembered;draw()
+</script><script src="./wphotos.js"></script><script src="./weverse.js"></script><script src="./sections.js?v=321b"></script></html>
