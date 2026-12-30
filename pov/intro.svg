@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="125 442 337 151" width="674" height="302" role="img" aria-labelledby="invitation">
+<title id="invitation">Why don’t you come fly with me :p</title>
+<style>
+@keyframes tonSign{from{stroke-dashoffset:1.01}to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:no-preference){.tonInk path{stroke-dasharray:1.01 1.01;animation-name:tonSign;animation-timing-function:linear;animation-fill-mode:both}}
+</style>
+<g class="tonInk" fill="none" stroke="#0b2046" stroke-width="1.44" stroke-linejoin="round" stroke-linecap="round">
+<path d="M136 475 L153 465 C149 472 131 506 139 504 Q144 504 160 477 C155 503 161 505 176 478 C187 458 190 442 181 456" pathLength="1" style="animation-duration:304ms;animation-delay:130ms"/>
+<path d="M176 492 C186 465 197 451 197 459 Q197 465 176 491 Q195 472 186 487 Q184 494 195 483" pathLength="1" style="animation-duration:162ms;animation-delay:439ms"/>
+<path d="M195 482 Q185 500 205 481 C200 491 187 524 183 519 Q179 513 211 485" pathLength="1" style="animation-duration:153ms;animation-delay:606ms"/>
+<path d="M232 481 C230 475 220 485 222 489 Q224 492 236 476 C257 449 246 445 235 475 Q226 498 241 480" pathLength="1" style="animation-duration:173ms;animation-delay:764ms"/>
+<path d="M245 479 C239 475 234 497 244 485 Q250 476 243 479 Q245 485 255 478" pathLength="1" style="animation-duration:72ms;animation-delay:942ms"/>
+<path d="M254 478 L249 488 Q266 469 261 481 Q257 491 271 478" pathLength="1" style="animation-duration:79ms;animation-delay:1019ms"/>
+<path d="M272 464 l-2 4" pathLength="1" style="animation-duration:23ms;animation-delay:1103ms"/>
+<path d="M286 458 Q260 504 286 479" pathLength="1" style="animation-duration:76ms;animation-delay:1131ms"/>
+<path d="M272 471 L288 469" pathLength="1" style="animation-duration:39ms;animation-delay:1212ms"/>
+<path d="M309 473 Q295 493 316 473 C309 489 297 519 291 511 C287 504 303 489 326 474" pathLength="1" style="animation-duration:152ms;animation-delay:1256ms"/>
+<path d="M331 474 C327 468 318 490 329 481 Q336 472 329 473 Q331 478 341 472" pathLength="1" style="animation-duration:72ms;animation-delay:1413ms"/>
+<path d="M340 472 Q330 491 351 472 Q343 486 357 476" pathLength="1" style="animation-duration:72ms;animation-delay:1490ms"/>
+<path d="M376 470 C378 464 365 470 366 478 Q368 484 383 469" pathLength="1" style="animation-duration:72ms;animation-delay:1567ms"/>
+<path d="M390 470 C386 463 377 485 388 477 Q395 467 387 469 Q391 474 400 468" pathLength="1" style="animation-duration:68ms;animation-delay:1644ms"/>
+<path d="M400 468 L396 477 Q413 460 407 474 Q421 460 417 471 Q414 479 427 468" pathLength="1" style="animation-duration:90ms;animation-delay:1717ms"/>
+<path d="M426 471 Q438 466 432 465 C424 464 416 491 450 466" pathLength="1" style="animation-duration:85ms;animation-delay:1812ms"/>
+
+<path d="M198 551 C216 540 241 501 226 517 C214 529 192 574 193 583 Q196 589 204 569 Q208 558 204 548 Q211 553 222 539" pathLength="1" style="animation-duration:193ms;animation-delay:2032ms"/>
+<path d="M218 543 C247 518 251 503 239 516 C221 536 211 566 236 539" pathLength="1" style="animation-duration:97ms;animation-delay:2230ms"/>
+<path d="M235 540 Q226 557 247 539 C242 550 228 586 224 578 C219 569 241 554 254 542" pathLength="1" style="animation-duration:150ms;animation-delay:2332ms"/>
+<path d="M270 538 C260 557 268 547 279 536 C272 553 283 549 290 534 Q286 540 298 535" pathLength="1" style="animation-duration:117ms;animation-delay:2487ms"/>
+<path d="M299 534 Q288 553 308 534" pathLength="1" style="animation-duration:45ms;animation-delay:2609ms"/>
+<path d="M302 528 l-.8 1.5" pathLength="1" style="animation-duration:17ms;animation-delay:2659ms"/>
+<path d="M320 519 Q296 561 323 533" pathLength="1" style="animation-duration:54ms;animation-delay:2681ms"/>
+<path d="M307 531 L324 529" pathLength="1" style="animation-duration:33ms;animation-delay:2740ms"/>
+<path d="M318 544 Q330 509 337 508 C346 505 326 533 318 543 Q339 524 331 539 Q327 548 345 534" pathLength="1" style="animation-duration:131ms;animation-delay:2778ms"/>
+<path d="M347 531 L343 541 Q359 523 354 538 Q369 520 365 533 Q362 541 376 528" pathLength="1" style="animation-duration:101ms;animation-delay:2914ms"/>
+<path d="M375 531 C389 523 379 520 374 530 Q368 545 385 531" pathLength="1" style="animation-duration:72ms;animation-delay:3020ms"/>
+<path d="M397 523 l.8 -1" stroke-width="2.1" pathLength="1" style="animation-duration:16ms;animation-delay:3097ms"/>
+<path d="M393 533 l.8 -1" stroke-width="2.1" pathLength="1" style="animation-duration:16ms;animation-delay:3118ms"/>
+<path d="M407 520 Q402 534 397 547 Q402 530 409 523 C420 513 419 528 404 532" pathLength="1" style="animation-duration:80ms;animation-delay:3139ms"/>
+</g></svg>
