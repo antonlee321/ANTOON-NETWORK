@@ -35,6 +35,7 @@ function wireTools(){
  toggle('#filterToggle','searching');toggle('#indexToggle','indexed')
 }
 function startSection(k){
+ if(k==='mp4')return openTonPhone()
  page=entry=slide=0;unlockedPhone=false
  A.className='edition '+k+'Book'
  A.innerHTML=exitBtn()+'<div id="inside"></div>'
@@ -198,3 +199,25 @@ function videoPlayer(i){
  if(mode==='pov'){slide=i;playTape()}
  swipe($('.track'),d=>view(i+d),true)
 }
+
+function openTonPhone(){
+ const popup=document.createElement('dialog')
+ popup.style.cssText='position:fixed;inset:0;margin:0;padding:0;border:0;border-radius:0;width:100%;height:100%;max-width:none;max-height:none;overflow:hidden;background:#e4eff9'
+ const frame=document.createElement('iframe')
+ frame.title="ANTON’s Phone"
+ frame.style.cssText='display:block;width:100%;height:100%;border:none'
+ frame.allow='autoplay; fullscreen; encrypted-media; picture-in-picture'
+ frame.src='../phone/'
+ popup.append(frame)
+ document.body.append(popup)
+ function receive(e){
+  if(e.origin!==location.origin||e.source!==frame.contentWindow||!['locker','jpg','text'].includes(e.data))return
+  popup.close()
+  if(e.data!=='locker')launch(e.data)
+ }
+ window.addEventListener('message',receive)
+ popup.onclose=()=>{window.removeEventListener('message',receive);popup.remove()}
+ popup.showModal()
+ frame.focus()
+}
+

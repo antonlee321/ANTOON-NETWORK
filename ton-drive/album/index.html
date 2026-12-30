@@ -1,0 +1,38 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TON.JPG · Ton Petit Monde</title><link rel="stylesheet" href="style.css?solo=2">
+<body class="closed">
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="heart" viewBox="0 0 24 24"><path d="M12 21C9 18 2 14 2 8a5.3 5.3 0 0 1 10-2 5.3 5.3 0 0 1 10 2c0 6-7 10-10 13Z"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14"/></symbol>
+<symbol id="tiles" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+</defs></svg>
+<header><button id="home">Ton Petit Monde<sup>✦</sup></button><nav><button id="index"><svg><use href="#tiles"/></svg>INDEX</button><button id="likes" aria-label="我的收藏"><svg><use href="#heart"/></svg></button></nav></header>
+<main>
+<div id="desk">
+<div class="loose a"><img src="photos/C8OGt6dBVV9-1.webp" alt=""></div>
+<div class="loose b"><img src="photos/DKBwDcfzJ7O-1.webp" alt=""></div>
+<div class="loose c"><img src="photos/DLewhXrTYqX-1.webp" alt=""></div>
+<div class="loose d"><img src="photos/DUs85mqE6Te-1.webp" alt=""></div>
+<div id="album">
+<div class="pages"><div id="insert"><img alt=""></div></div>
+<div id="lid"><button id="cover" aria-label="打开 TON.JPG 相册">
+<i class="corner"></i><i class="corner lower"></i>
+<span class="name">TON.JPG</span><span class="sub">A N T O N　 L E E</span>
+<span class="print"><img src="photos/DO8M1PbE5uk-1.webp" alt="Anton"><i>Little moments ♡</i></span>
+<span class="badge">NTNI</span>
+<svg class="dino" viewBox="0 0 100 110" style="stroke:none"><path id="din" d="M40 57 Q44 44 40 18Q37 5 23 6Q7 5 5 16Q2 28 22 27 Q27 45 19 61 Q12 74 17 98Q23 105 30 99L31 89L47 90L49 100Q58 106 62 98L64 87Q83 87 95 67Q96 62 90 64Q76 72 65 61Q56 52 40 57Z" fill="#c0e2f9" stroke="#244b76" stroke-width="2.8"/><circle cx="25" cy="15" r="2.2" fill="#122f56"/><circle cx="44" cy="66" r="5" fill="#7aabd9"/><circle cx="55" cy="72" r="3" fill="#7aabd9"/><path d="M6 19q6 4 10 0" stroke="#244b76" stroke-width="2"/></svg>
+<span class="silver">★</span><span class="serial">0321</span></button>
+<div class="back"><div class="print"><img src="photos/C8bGGc1T2yw-1.webp" alt=""><i>03.21</i></div></div></div>
+<div class="ribbon"></div></div></div>
+<button id="open"><svg><use href="#book"/></svg>打开相册</button>
+<section id="space" hidden>
+<div id="scene"></div><div id="rail"></div>
+<div id="caption"><time></time><h1></h1></div>
+<button id="back">收回照片</button><div id="info"><p id="meta"></p><h2></h2><div class="actions"><a id="source" target="_blank" rel="noopener"></a><button id="save" aria-label="收藏当前照片"><svg><use href="#heart"/></svg></button><button id="zoom">原比例</button></div></div>
+<div id="controls"><button id="prev" aria-label="上一张">‹</button><span id="num"></span><button id="next" aria-label="下一张">›</button></div>
+</section></main>
+<footer><button id="random" title="随机回忆">✦ 03:21</button><button id="close"><svg><use href="#book"/></svg>合上相册</button><button id="years">2023 — 2026</button></footer>
+<dialog id="wall"><div class="panel"><div class="heading"><h2>Index</h2><button autofocus id="quit" aria-label="关闭">×</button></div>
+<div id="filters"><input id="query" placeholder="搜索原文、日期或标签" type="search" aria-label="搜索"><select id="year" aria-label="年份"><option value="">全部年份</option><option>2026</option><option>2025</option><option>2024</option><option>2023</option></select><select id="month" aria-label="月份"><option value="">月份</option></select><select id="platform" aria-label="来源"><option value="">来源</option><option>Instagram</option><option>Weverse</option></select><select id="kind" aria-label="类型"><option value="">类型</option><option>个人帖</option><option value="多人帖">单人精选</option><option>Post</option><option>Moment</option></select></div>
+<div class="summary"><span id="count"></span><span id="pg"><button id="newer" aria-label="上一页">‹</button><span id="pgNo" aria-live="polite"></span><button id="older" aria-label="下一页">›</button></span><button id="clear">清除筛选</button></div></div><div id="grid"></div></dialog>
+<dialog id="full"><button id="dismiss" aria-label="关闭">×</button><img alt="照片"><div id="message"></div></dialog>
+<div id="toast" role="status"></div><script src="data.js?solo=2"></script><script src="app.js?solo=2"></script></body></html>

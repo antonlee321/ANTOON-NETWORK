@@ -102,17 +102,27 @@ press('#manual',()=>{if(opened&&!busy)schedule()})
 function spot(par,title,x,y,w,h,fn,main=false){if(par==='.rear'){x=(x-66)*5.87;y=(y-5.27)*1.13;w*=5.87;h*=1.13}
  else{x=(x-39.52)*3.87;y=(y-2.73)*1.07;w*=3.87;h*=1.07}
  let b=document.createElement('button');b.className='spot'+(main?' main':'');b.style.cssText='left:'+x+'%;top:'+y+'%;width:'+w+'%;height:'+h+'%';b.innerHTML='<span>'+title+'</span>';b.onclick=()=>{ping();fn()};$(par).append(b)}
-spot('.rear','Photos',73,56,8,10,()=>{items=photos.filter(a=>['jpg37','jpg134','jpg35','jpg38'].includes(a.id));view(0)})
+spot('.rear','Photos',73,56,8,10,()=>launch('jpg'))
 spot('.rear','Close',80,44,3,12,closeLocker)
-function identity(){popup('Student ID','<p class="mono">ANTON LEE　·　NO. 0321</p><img class="polaroid" style="height:198px;width:158px" src="'+photos.find(x=>x.id==='jpg37').pic+'"><p>New Jersey　✦　Swim Team</p><button class="chip" id="turn">↻ '+tr('翻面','Flip')+'</button>');press('#turn',()=>{D.close();popup('A. Lee','<p>03.21.2004</p><p>Cello　/　Swimming　/　Music</p><p>✦　#4321　✦</p><button class="chip" id="turn">↻</button>');press('#turn',()=>{D.close();identity()})})}
+function identity(){popup('Student ID','<p class="mono">ANTON LEE　·　NO. 0321</p><img class="polaroid" style="height:198px;width:158px" src="../album/photos/DO8M1PbE5uk-1.webp"><p>New Jersey　✦　Swim Team</p><button class="chip" id="turn">↻ '+tr('翻面','Flip')+'</button>');press('#turn',()=>{D.close();popup('A. Lee','<p>03.21.2004</p><p>Cello　/　Swimming　/　Music</p><p>✦　#4321　✦</p><button class="chip" id="turn">↻</button>');press('#turn',()=>{D.close();identity()})})}
 spot('.rear','ID',67.5,41,9,12,identity);spot('.rear','♡',67.5,55,5,8,()=>popup('♡','<p>'+tr('便签彩蛋待补','Note coming soon')+'</p>'));spot('.rear','INDEX',67.5,68,14,19,schedule);spot('.rear','✦',77,24,5,10,()=>toast('🦕　Happy 03.21 !'))
 spot('#shelves','APPLE',41,81,5,8,()=>$('#bite').textContent=$('#bite').textContent?'':'●');spot('#shelves','♫',41,64,9,16,()=>{if(!sound)$('#audio').click();[262,330,392,523].forEach((n,i)=>setTimeout(()=>ping(n,.45),i*190))});spot('#shelves','SWIM',46,85,12,5,()=>{let w=document.createElement('div');w.className='swim';document.body.append(w);setTimeout(()=>w.remove(),1850)});spot('#shelves','★',51,65,5,18,()=>toast('🦕　0321'));spot('#shelves','♡',56,69,8,18,()=>{items=photos;view(Math.floor(Math.random()*items.length))})
 for(let [k,x,y,w,h] of [['jpg',41,11,12.5,23],['text',54,14,10,20],['mp4',42,38,8,21],['pov',52,38,12,22]]){
  let b=document.createElement('button');b.textContent=nameOf[k];b.onclick=()=>launch(k);$('nav').append(b);spot('#shelves',nameOf[k],x,y,w,h,()=>launch(k),true)
 }
+function openAlbum(){
+ const dialog=document.createElement('dialog'),frame=document.createElement('iframe')
+ dialog.style.cssText='margin:0;padding:0;width:100vw;max-width:none;height:100dvh;max-height:none;border:none;border-radius:0;overflow:hidden;background:#fafaf7'
+ frame.title='TON.JPG';frame.src='../album/index.html?locker';frame.style.cssText='border:none;width:100%;height:100%;display:block'
+ function receive(e){if(e.source===frame.contentWindow&&e.origin===location.origin&&e.data==='ton-album-close')dialog.close()}
+ window.addEventListener('message',receive)
+ dialog.onclose=()=>{window.removeEventListener('message',receive);dialog.remove()}
+ dialog.append(frame);document.body.append(dialog);dialog.showModal()
+}
 function launch(k){
  if(busy)return
  if(!opened)return askCode(k)
+ if(k==='jpg')return openAlbum()
  mode=k;query=year=month=group='';kind=k==='jpg'?'ALBUM':'';favOnly=false
  startSection(k)
 }
