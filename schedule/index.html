@@ -88,7 +88,7 @@ aside .stickers{margin:-10px auto 10px;aspect-ratio:100/75;z-index:1}
 #legend{padding:18px 0;gap:clamp(10px,2vw,20px)}
 #legend button,#legend button[aria-pressed=true],#legend button:hover{background:none;color:inherit;border:0;box-shadow:none;border-radius:0;padding:2px 0;font-size:13px}
 #legend button[aria-pressed=true],#legend button:hover{text-decoration:underline;text-underline-offset:4px}
-</style>
+</style><link rel="stylesheet" href="../assets/archive-nav.css">
 <main><div class="meta"><span>★　VOL. 01　 /　 antinitonny</span><span>THE WEEKLY CLUB</span><span id="issue"></span></div>
 <header><div class="row brand"><svg width="66" viewBox="0 0 70 74" id="sun"></svg><h1>anton's schedule</h1></div></header>
 <nav><div class="row"><h2 id="heading"></h2><button id="prev" class="arrow" aria-label="Previous" onclick="move(-1)">‹</button><button class="arrow" aria-label="Next" onclick="move(1)">›</button></div><div class="switch" id="tabs"></div></nav>
@@ -176,7 +176,7 @@ $('calendar').innerHTML=html
 }
 
 render()
-</script></html>
+</script><div class="archive-nav-fixed"><a class="archive-back" href="../ton-drive/locker/">返回储物柜</a><button class="archive-index-trigger" type="button">INDEX ☰</button></div><script src="../assets/archive-nav.js"></script></html>
 
 
 

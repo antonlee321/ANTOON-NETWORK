@@ -7,6 +7,7 @@ const items = {
   stage: ['舞台', 'Stage', 'dinosaur'],
   music: ['音乐', 'Music', 'record'],
   interviews: ['采访', 'Interviews', 'magazine'],
+  'ton-pool': ['TON POOL', 'TON POOL', 'pool'],
   about: ['关于', 'About', 'letter']
 };
 const pageSwitch = '.flight-language:not([hidden]), .radio-language:not([hidden])';

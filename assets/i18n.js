@@ -3,6 +3,7 @@ try { if (localStorage.getItem('ton-petit-monde-language') === 'en') language = 
 catch { /* The switch works without storage. */ }
 
 const english = {
+  'TON DRIVE · 预览与下载': 'TON DRIVE · Previews & downloads',
   '跳至内容': 'Skip to content', 'Ton Petit Monde 首页': 'Ton Petit Monde home', '主导航': 'Main navigation', '首页': 'Home',
   '版权与联系': 'Rights and contact', 'Ton Petit Monde 开场': 'Ton Petit Monde opening', '点击任意处开始': 'Click anywhere to begin',
   '开启声音': 'Turn sound on', '关闭声音': 'Turn sound off', '播放 BGM': 'Play BGM', '暂停 BGM': 'Pause BGM',

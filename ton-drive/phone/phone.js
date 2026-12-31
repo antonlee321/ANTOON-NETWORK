@@ -48,6 +48,11 @@ q('.snap').setAttribute('aria-label','照片小组件');
 all('.dock>span').forEach((b,i)=>bind(b,['Instagram','Photos','Stage','Files'][i],[()=>show(2,b),()=>locker('jpg'),()=>out(root+'stage/'),()=>backToLocker()][i]))
 all('.apps>div').forEach((b,i)=>bind(b,b.textContent.trim().slice(-5),[()=>locker('text'),()=>parent===window?location.assign('../pov/'):locker('pov'),()=>out(root+'ton-pool/'),clock][i]))
 q('.dock>span:last-child').remove();
+const apps=q('.apps');apps.replaceChildren();
+[['▶','Videos',0],['◉','Solo',1],['✦','Challenge',2],['♡','Saved',4]].forEach(([symbol,label,idx])=>{let b=document.createElement('div');b.innerHTML='<div class="icon video-shortcut">'+symbol+'</div><span>'+label+'</span>';bind(b,label,()=>{category=idx;render();show(2,b)});apps.append(b)});
+all('.dock>span').slice(1).forEach(b=>b.remove());
+q('.music').remove();q('.snap').style.pointerEvents='none';q('.dock').style.justifyContent='center';
+
 const [back,search]=all('svg',nav)
 const profileLink=document.createElement('a');profileLink.href='https://www.instagram.com/yesitsanton';profileLink.target='_blank';profileLink.rel='noopener noreferrer';profileLink.textContent='yesitsanton';profileLink.className='profileLink';profileLink.setAttribute('aria-label','yesitsanton · Instagram 主页')
 nav.replaceChildren(back,profileLink,search)

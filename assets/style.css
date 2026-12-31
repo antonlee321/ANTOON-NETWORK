@@ -759,3 +759,15 @@ body:not(.home-page, .ton-air-page) { padding-bottom: calc(60px + env(safe-area-
 .episode-key[aria-disabled="true"] { opacity: .58; box-shadow: none; cursor: default; }
 
 @media (min-width: 681px) { .head-inner nav { margin-left: auto; } }
+
+/* Dock the existing audio control beside the pool's lane label. */
+body.ton-pool-page:not(.home-page, .ton-air-page) { padding-bottom: env(safe-area-inset-bottom, 0px); }
+.ton-pool-page #main { position: relative; }
+.ton-pool-page .bgm-fixed { position: absolute; bottom: 9px; right: 3vw; }
+
+@media (min-width: 1024px) {
+  .head-inner nav { column-gap: clamp(14px, calc(8vw - 67px), 32px); flex-wrap: nowrap; }
+}
+
+.footer .drive-resources { display:none; }
+.ton-drive-page .footer .drive-resources { display:inline-block; padding-block:10px; font-size:.85rem; color:var(--blue); }

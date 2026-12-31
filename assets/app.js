@@ -28,7 +28,7 @@ for (const link of document.querySelectorAll('.header a[href], .footer a[href]')
 }
 const audio = document.querySelector('#opening-bgm');
 audio.src = site('assets/opening-bgm.mp3');
-const titles = {'ton-drive': 'TON DRIVE', stage: 'Stage', 'ton-air': 'TON-AIR', music: 'Music', about: 'About', interviews: 'Interviews'};
+const titles = {'ton-drive': 'TON DRIVE', stage: 'TON.CAM', 'ton-air': 'TON-AIR', music: 'Music', 'ton-pool': 'TON POOL', about: 'About', interviews: 'Interviews'};
 const escape = (value) => String(value ?? '').replace(/[&<>"']/g, (char) =>
   ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[char]));
 const star = '<span class="small-star" aria-hidden="true">✦</span>';
@@ -67,7 +67,7 @@ function home() {
         <p class="eyebrow">${star}<span lang="en">THE ANTON ARCHIVE</span></p>
         <h1 lang="fr"><span class="title-line"><span>Ton Petit</span></span> <span class="title-line"><span><em>Monde.</em></span></span></h1>
         <p class="hero-cn" lang="en">ANTOOON NETWORK :P</p>
-        <p class="hero-description" lang="en">The story from ‘antinitony’ to ‘ANTON LEE’</p>
+        <p class="hero-description" lang="en">The story from ‘antinitonny’ to ‘ANTON LEE’</p>
         <div class="hero-actions">
           <a class="pill" href="#collection">翻开收藏册</a>
           <button class="bgm-toggle" type="button" aria-controls="opening-bgm" aria-pressed="false">播放 BGM</button>
@@ -200,6 +200,7 @@ let stopPageMotion;
 
 async function render({ navigation = false, changingLanguage = false } = {}) {
   const page = routeOf(location.pathname);
+  if (page === '' && currentPage !== undefined) { location.reload(); return; }
   const firstPage = currentPage === undefined;
   const version = ++renderVersion;
   currentPage = page;
@@ -207,7 +208,7 @@ async function render({ navigation = false, changingLanguage = false } = {}) {
   stopPageMotion?.();
   stopPageMotion = undefined;
   main.removeAttribute('lang');
-  document.body.classList.remove('home-page', 'ton-drive-page', 'stage-page', 'ton-air-page', 'music-page', 'about-page', 'interviews-page');
+  document.body.classList.remove('home-page', 'ton-drive-page', 'stage-page', 'ton-air-page', 'music-page', 'ton-pool-page', 'about-page', 'interviews-page');
   if (!page || Object.hasOwn(titles, page)) document.body.classList.add(`${page || 'home'}-page`);
   for (const link of document.querySelectorAll('nav a')) {
     if (routeOf(link.pathname) === page) link.setAttribute('aria-current', 'page');
@@ -259,6 +260,13 @@ async function render({ navigation = false, changingLanguage = false } = {}) {
         const { mountDrive } = await import('./ton-drive/drive.js');
         if (version !== renderVersion) return;
         stopPageMotion = mountDrive(main, { music });
+        return;
+      }
+      case 'ton-pool': {
+        main.innerHTML = '<p class="shell empty">' + t('正在读取档案…') + '</p>';
+        const { mountPool } = await import('./ton-pool/pool.js');
+        if (version !== renderVersion) return;
+        stopPageMotion = mountPool(main);
         return;
       }
       case 'stage': {
@@ -329,6 +337,10 @@ document.addEventListener('click', (event) => {
   const page = routeOf(destination.pathname);
   if (destination.origin !== location.origin || page === null || (page && !Object.hasOwn(titles, page))) return;
 
+  // Keep legacy hash links with the old archive. Open the locker as its own document.
+  if (link.classList.contains('archive-back') || destination.pathname.endsWith('/ton-drive/locker/')) {
+    event.preventDefault(); location.assign(destination.href); return;
+  }
   if (page === 'ton-drive' && !destination.hash) {
     event.preventDefault();
     location.assign(site('ton-drive/locker/') + destination.search);
@@ -344,6 +356,7 @@ document.addEventListener('click', (event) => {
     return;
   }
   if (page === currentPage && destination.hash) return;
+  if (page !== currentPage) { event.preventDefault(); location.assign(destination.href); return; }
   event.preventDefault();
   if (destination.href !== location.href) history.pushState(null, '', destination);
   if (page !== currentPage) render({navigation: true});
@@ -368,10 +381,10 @@ document.querySelector('.language-toggle').addEventListener('click', () => {
   music.updateButtons();
   if (currentPage === 'stage') document.dispatchEvent(new Event('stage-language'));
   else if (currentPage === 'ton-drive') document.dispatchEvent(new Event('drive-language'));
+  else if (currentPage === 'ton-pool') document.dispatchEvent(new Event('pool-language'));
   else if (currentPage === '') document.dispatchEvent(new Event('home-language'));
   else render({changingLanguage: true});
 });
 updateLanguageChrome();
 mobileNavigation.sync();
 render();
-

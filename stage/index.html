@@ -10,30 +10,21 @@
   <link rel="stylesheet" href="../assets/style.css">
   <script src="../assets/vendor/gsap-3.15.1.min.js" defer></script>
   <script src="../assets/app.js" type="module"></script>
-</head>
+<link rel="stylesheet" href="../assets/archive-nav.css"></head>
 <body>
   <a class="skip" href="#main">跳至内容</a>
   <header class="header">
     <div class="shell head-inner">
-      <a class="brand" href="../" aria-label="Ton Petit Monde 首页"><span class="brand-star" aria-hidden="true">✦</span><span lang="fr">Ton Petit Monde</span></a>
-      <nav aria-label="主导航">
-        <a href="../">首页</a>
-        <a href="../ton-air/" lang="en">TON-AIR</a>
-        <a href="../ton-drive/" lang="en">TON DRIVE</a>
-        <a href="../stage/" lang="en">Stage</a>
-        <a href="../music/" lang="en">Music</a>
-        <a href="../interviews/" lang="en">Interviews</a>
-        <a href="../ton-pool/" lang="en">TON POOL</a>
-        <a href="../about/" lang="en">About</a>
-      </nav>
+      <a class="brand" href="../ton-drive/locker/" aria-label="Ton Petit Monde 首页"><span class="brand-star" aria-hidden="true">✦</span><span lang="fr">Ton Petit Monde</span></a>
+      <nav aria-label="主导航"><a class="archive-back" href="../ton-drive/locker/">返回储物柜</a><button type="button" class="archive-index-trigger">INDEX ☰</button></nav>
       <button class="language-toggle" type="button" aria-label="Switch to English" lang="en">EN</button>
     </div>
   </header>
   <main id="main" tabindex="-1"></main>
   <footer class="footer">
     <div class="shell foot-inner">
-      <a class="brand" href="../"><span class="brand-star" aria-hidden="true">✦</span><span lang="fr">Ton Petit Monde</span></a>
-      <a class="drive-resources" href="../downloads/" target="_blank" rel="noopener">TON DRIVE · 预览与下载</a>
+      <a class="brand" href="../ton-drive/locker/"><span class="brand-star" aria-hidden="true">✦</span><span lang="fr">Ton Petit Monde</span></a>
+      
       <a href="../about/#contact">版权与联系</a>
     </div>
   </footer>
@@ -41,5 +32,5 @@
   <audio id="opening-bgm" src="../assets/opening-bgm.mp3" preload="none" loop></audio>
   <dialog id="media-dialog" aria-labelledby="media-title"></dialog>
   <noscript>请启用 JavaScript 以浏览档案。</noscript>
-</body>
+<script src="../assets/archive-nav.js"></script></body>
 </html>

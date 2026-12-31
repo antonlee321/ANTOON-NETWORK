@@ -1,5 +1,5 @@
 const copy = {
-  heading: ['TON-CAM', 'TON-CAM'],
+  heading: ['TON.CAM', 'TON.CAM'],
   readout: ['调频刻度', 'Tuning scale'], knob: ['调频旋钮', 'Tuning knob'],
   song: ['歌曲', 'Song'], event: ['频道', 'Channel'], date: ['日期', 'Date'],
   allSong: ['全部歌曲', 'All songs'], allEvent: ['全部频道', 'All channels'], allDate: ['全部日期', 'All dates'],

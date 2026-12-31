@@ -159,9 +159,6 @@ view=function(i){
  defaultView(i)
  if(book){
   let pic=$('.viewpic')
-  pic.insertAdjacentHTML('afterend','<button class="flipPhoto">'+tr('翻到背面','Flip photo')+'</button>')
-  pic.insertAdjacentHTML('beforeend','<div class="reverseSide"><b>'+a.date+'</b><p>'+E(a.title)+'</p><small>ANTON　/　TON.JPG</small></div>')
-  press('.flipPhoto',()=>{pic.classList.remove('zoom');let back=pic.classList.toggle('flipped');$('.flipPhoto').textContent=back?tr('查看正面','Front'):tr('翻到背面','Flip photo')})
   swipe(pic,d=>view(i+d))
  }
 }
