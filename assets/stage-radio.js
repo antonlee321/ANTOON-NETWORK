@@ -6,7 +6,7 @@ const copy = {
   filters: ['筛选舞台', 'Filter performances'], reset: ['清除筛选', 'Clear filters'],
   previous: ['上一个频道', 'Previous station'], next: ['下一个频道', 'Next station'],
   my: ['我的电台', 'My radio'], random: ['随机信号', 'Random signal'],
-  easter: ['隐藏频道 03.21', 'Hidden station 03.21'],
+  easter: ['03.21 · 优先随机未看直拍', '03.21 · Surprise me with an unseen cam'],
   hidden: ['隐藏频道', 'Hidden station'],
   coming: ['隐藏视频待添加。', 'Hidden video coming soon.'],
   play: ['播放直拍', 'Play fancam'], source: ['查看原链接', 'Open original'],
@@ -62,7 +62,8 @@ export function mountStageRadio(container, records, { youtubeId, pauseMusic, ton
     <header class="radio-heading"><div><p class="radio-kicker" lang="en"><b aria-hidden="true">✦</b> STAGE</p><h1 data-copy="heading"></h1></div>
       <div class="radio-heading-actions"><button type="button" class="radio-chip radio-language"></button></div>
     </header>
-    <div class="radio-console">
+    <div class="studio"><div class="radio-console">
+      <div class="radio-quick"><button type="button" class="radio-expand" aria-expanded="false"></button><button class="radio-jump" type="button">Setlist ↓</button></div>
       <form class="radio-filters" aria-label="">
         ${filterKeys.map((key) => `<label><span data-copy="${key}"></span><select name="${key}"></select></label>`).join('')}
         <button class="radio-chip radio-reset" type="reset" data-copy="reset"></button>
@@ -70,7 +71,7 @@ export function mountStageRadio(container, records, { youtubeId, pauseMusic, ton
       <div class="radio-screen-frame">
         <div class="radio-screen" data-mode="idle"></div>
       </div>
-      <section class="radio-details">
+      <div class="radio-angles"></div><section class="radio-details">
         <div class="radio-details-copy"><h2 class="radio-title"></h2><p class="radio-meta"></p><p class="radio-note" hidden></p><a class="radio-source" target="_blank" rel="noopener noreferrer" data-copy="source" hidden></a></div>
         <div class="radio-details-actions">
           <span class="radio-playing-code" hidden></span><span class="radio-signal"><i aria-hidden="true"></i><span role="status"></span></span>
@@ -93,7 +94,14 @@ export function mountStageRadio(container, records, { youtubeId, pauseMusic, ton
         <div class="radio-actions"><a class="radio-chip radio-ton-air" href="${tonAirHref}">TON-AIR</a>
           <button type="button" class="radio-chip radio-easter" aria-pressed="false">03.21</button></div>
       </div>
+      <div class="memory"><div class="radio-bank"><button>M1 <span>+</span></button><button>M2 <span>+</span></button><button>M3 <span>+</span></button></div><div class="instructions"><span class="radio-memo" role="status"></span><button class="radio-edit"></button></div></div>
     </div>
+    <aside class="radio-index">
+      <div class="index-head"><h2>Setlist</h2><output></output></div>
+      <input type="search" class="radio-query">
+      <div class="radio-years"></div>
+      <div class="radio-tracks"></div>
+    </aside></div>
   </section>`;
   const get = (name) => container.querySelector('.radio-' + name);
   const form = get('filters');
@@ -107,6 +115,151 @@ export function mountStageRadio(container, records, { youtubeId, pauseMusic, ton
   languageButton.hidden = Boolean(siteLanguage);
   let channelLabel;
 
+  const poster=item=>!item.cover?'https://i.ytimg.com/vi/'+youtubeId(item.url)+'/hqdefault.jpg':new URL('../stage/'+item.cover,import.meta.url).href;
+  let year='',autoplay=stored('continuous',false),touch,swiped=false;
+  const tracks=get('tracks'),query=get('query');
+  const cam=item=>!item.cam?(isEnglish()?'FanCam':'个人直拍'):isEnglish()?({'个人直拍':'FanCam','脸部特写':'FaceCam','最爱直拍':'Favorite Cam','入坑直拍':'Fan Pick','竖屏直拍':'Vertical'}[item.cam]||item.cam):item.cam;
+  function control(name,active,fn){
+    const b=document.createElement('button'); b.type='button';b.textContent=name;
+    b.setAttribute('aria-pressed',String(active));b.onclick=fn;return b;
+  }
+  function list(){
+    query.placeholder=isEnglish()?'Song, show or date':'搜索歌曲、节目或日期';
+    query.setAttribute('aria-label',query.placeholder);
+    get('years').replaceChildren(...['',...new Set(records.map(v=>v.date.slice(0,4)))].map(y=>control(y||(isEnglish()?'All':'全部'),year===y,()=>{year=y;list()})));
+    const term=query.value.toLowerCase().trim().replace(/[.\s/-]/g,'');
+    const results=stations.filter(v=>v.date.startsWith(year)&&[v.date,v.song,v.event,v.cam,v.source.author,v.originalTitle].join(' ').toLowerCase().replace(/[.\s/-]/g,'').includes(term));
+    get('index').querySelector('output').textContent=results.length+' / '+records.length;
+    tracks.replaceChildren(...results.map(v=>{
+      const b=document.createElement('button');
+      b.dataset.uid=v.id;
+      b.innerHTML='<img alt="" loading="lazy"><span><b></b><small></small><small></small></span><em></em>';
+      b.querySelector('img').src=poster(v);
+      b.querySelector('b').textContent=v.song;
+      b.querySelector('small').textContent=v.date.replaceAll('-','.')+'  ·  '+cam(v);
+      b.querySelector('small:last-child').textContent=(v.preDebut?(isEnglish()?'Pre-debut · ':'出道前 · '):'')+v.event;
+      b.onclick=()=>{lock(stations.indexOf(v));get('screen-frame').scrollIntoView({block:'nearest',behavior:reduce.matches?'instant':'smooth'})};
+      return b;
+    }));
+    if(!results.length)tracks.textContent=isEnglish()?'No matches. Clear the filters.':'没有匹配的直拍，试试清除筛选。';
+    tracks.scrollTop=0;sync();
+  }
+  function sync(){
+    paintBank();
+    for(const b of tracks.children){
+      b.setAttribute('aria-current',String(b.dataset.uid===shown?.id));
+      b.lastChild.textContent=favorites.has(b.dataset.uid)?'♥':seen.has(b.dataset.uid)?'✦':'';
+    }
+    get('expand').textContent=(isEnglish()?'Filters':'筛选')+'  ·  '+stations.length+'  '+(isEnglish()?'cams':'条直拍');
+    const angles=get('angles');angles.replaceChildren();
+    if(!shown||shown===special)return;
+    const group=stations.filter(v=>v.date===shown.date&&v.song===shown.song&&v.event===shown.event);
+    for(const v of group){
+      const b=control(cam(v),v===shown,()=>{if(v===shown)return;const resume=playing;lock(stations.indexOf(v));if(resume)get('preview')?.click()});
+      b.disabled=tuning||group.length===1;angles.append(b)
+    }
+    const next=control(isEnglish()?'Auto next':'连播',autoplay,()=>{autoplay=!autoplay;remember('continuous',autoplay);sync()});
+    next.className='auto';angles.append(next)
+  }
+  listen(get('expand'),'click',()=>get('expand').setAttribute('aria-expanded',String(form.classList.toggle('expanded'))));
+  listen(get('jump'),'click',()=>get('index').scrollIntoView({block:'start',behavior:reduce.matches?'instant':'smooth'}));
+  listen(query,'input',list);
+  const bank=get('bank'),edit=get('edit'),memo=get('memo');
+  const presets=stored('presets',[null,null,null]);
+  let editing=false,notice,pressTimer,held=false;
+  const tr=(zh,en)=>isEnglish()?en:zh;
+  function paintBank(){
+    edit.textContent=editing?tr('完成','Done'):tr('编辑','Edit');
+    edit.setAttribute('aria-pressed',String(editing));
+    memo.textContent=editing?tr('点按覆盖 · 再点同一首清除','Tap to replace · Same cam clears'):tr('轻点存台 · 长按替换','Tap to save · Hold to replace');
+    bank.querySelectorAll('button').forEach((b,i)=>{
+      const v=records.find(x=>x.id===presets[i]);
+      b.classList.toggle('stored',!!v);
+      b.setAttribute('aria-pressed',String(!!v&&shown===v));
+      b.querySelector('span').textContent=v?v.song:'+';
+      b.title=v?[v.song,v.date,cam(v)].join(' · '):tr('保存当前舞台','Save current stage');
+      b.setAttribute('aria-label','M'+(i+1)+' '+b.title);
+    });
+  }
+  function flash(msg){
+    clearTimeout(notice);memo.textContent=msg;notice=setTimeout(paintBank,2100)
+  }
+  function slot(i,replace){
+    if(tuning)return;
+    const v=records.find(x=>x.id===presets[i]);
+    if(v&&!replace){
+      if(!stations.includes(v)){form.reset();flash(tr('已清除筛选','Filters cleared'))}
+      lock(stations.indexOf(v));return;
+    }
+    if(!shown||shown===special)return flash(tr('请先选一条直拍','Select a cam first'));
+    presets[i]=shown===v?null:shown.id;
+    remember('presets',presets);paintBank();
+    flash('M'+(i+1)+'  ·  '+(presets[i]?tr('已保存','Saved'):tr('已清除','Cleared')));
+  }
+  listen(edit,'click',()=>{editing=!editing;paintBank()});
+  bank.querySelectorAll('button').forEach((b,i)=>{
+    const cancel=()=>{clearTimeout(pressTimer);b.classList.remove('hold')};
+    listen(b,'pointerdown',e=>{
+      if(e.button!==0||!e.isPrimary)return;
+      held=false;cancel();b.classList.add('hold');
+      pressTimer=setTimeout(()=>{held=true;cancel();slot(i,true)},650)
+    });
+    for(const ev of ['pointerup','pointerleave','pointercancel'])listen(b,ev,cancel);
+    listen(b,'contextmenu',e=>e.preventDefault());
+    listen(b,'click',e=>{if(!held||!e.detail)slot(i,editing);held=false});
+  });
+  let slide=null;
+  function clearSlide(){
+    if(!slide)return;
+    slide.img.style.transform='';slide.ghost.remove();slide=null;
+  }
+  listen(screen,'pointerdown',e=>{
+    swiped=false;
+    if(playing||tuning||!e.isPrimary||e.button!==0||!shown||shown===special)return;
+    clearSlide();
+    const img=screen.querySelector('img');
+    if(!img)return;
+    img.getAnimations().forEach(a=>a.cancel());
+    const ghost=document.createElement('div');ghost.className='radio-neighbour';ghost.hidden=true;
+    ghost.innerHTML='<img alt=""><b></b>';screen.append(ghost);
+    slide={x:e.clientX,y:e.clientY,img,id:e.pointerId,ghost,w:screen.clientWidth,start:performance.now(),dx:0};
+  });
+  listen(screen,'pointermove',e=>{
+    if(!slide||slide.id!==e.pointerId)return;
+    const a=slide,dx=e.clientX-a.x,dy=e.clientY-a.y;
+    if(!swiped){
+      if(Math.abs(dy)>Math.abs(dx)&&Math.abs(dy)>7)return clearSlide();
+      if(Math.abs(dx)<8)return;
+      swiped=true;screen.setPointerCapture(e.pointerId);
+    }
+    const dir=dx<0?1:-1,v=stations[position+dir];
+    a.dx=dx;
+    if(!reduce.matches)a.img.style.transform='translateX('+(v?dx:dx*.14)+'px)';
+    a.ghost.hidden=!v;
+    if(!v)return;
+    if(a.target!==v){a.target=v;a.ghost.firstChild.src=poster(v);a.ghost.lastChild.textContent=v.song+' · '+cam(v)}
+    a.ghost.style.transform='translateX('+(reduce.matches?0:dir*a.w+dx)+'px)';
+  });
+  function endSlide(e){
+    if(!slide||slide.id!==e.pointerId)return;
+    const {img,w,dx,start,ghost}=slide;
+    if(!swiped)return clearSlide();
+    const dir=dx<0?1:-1;
+    const commit=e.type==='pointerup'&&stations[position+dir]&&(Math.abs(dx)>w*.23||Math.abs(dx)>30&&performance.now()-start<260);
+    const transform=img.style.transform;
+    clearSlide();
+    if(commit){
+      lock(position+dir);
+      const next=screen.querySelector('img');
+      if(next&&!reduce.matches){
+        next.getAnimations().forEach(a=>a.cancel());
+        next.animate([{transform:ghost.style.transform},{transform:'translateX(0)'}],{duration:205,easing:'cubic-bezier(.2,.8,.2,1)'})
+      }
+    }else if(!reduce.matches)img.animate([{transform},{transform:'translateX(0)'}],{duration:210,easing:'ease-out'});
+  }
+  listen(screen,'pointerup',endSlide);listen(screen,'pointercancel',endSlide);
+  listen(screen,'lostpointercapture',endSlide);
+  listen(screen,'dragstart',e=>e.preventDefault());
   const angle = (value) => Math.round(value * 27) + rotationOffset;
   const setDial = (value) => { dial.style.transform = `rotate(${value}deg)`; };
   const updateDial = gsap?.quickTo(dial, 'rotation', { duration: .15, ease: 'power2.out' });
@@ -134,13 +287,13 @@ export function mountStageRadio(container, records, { youtubeId, pauseMusic, ton
         ...options.map(([value, label]) => new Option(label, value)));
       select.value = values.has(selected) ? selected : '';
     }
-    if (!playing) drawScreen();
+    list();if (!playing) drawScreen();
     renderDetails();
     drawScale();
   }
 
   function drawScreen() {
-    playing = false;
+    clearSlide();playing = false;
     screen.replaceChildren();
     screen.id = shown?.id || '';
     screen.dataset.mode = shown === special ? 'hidden' : shown ? 'cover' : 'empty';
@@ -165,7 +318,7 @@ export function mountStageRadio(container, records, { youtubeId, pauseMusic, ton
         cover.dataset.video = id;
         cover.setAttribute('aria-label', word('play') + ': ' + field(shown, 'song'));
         const image = document.createElement('img');
-        image.src = `https://i.ytimg.com/vi/${id}/mqdefault.jpg`;
+        image.src = shown.cover?poster(shown):'https://i.ytimg.com/vi/'+id+'/hqdefault.jpg';
         image.alt = '';
         image.decoding = 'async';
         image.onerror = () => {
@@ -194,13 +347,13 @@ export function mountStageRadio(container, records, { youtubeId, pauseMusic, ton
   }
 
   function renderDetails() {
-    const signal = get('signal');
+    sync();const signal = get('signal');
     signal.dataset.state = tuning ? 'tuning' : shown ? 'locked' : 'off';
     signal.querySelector('[role="status"]').textContent = word(signal.dataset.state === 'off' ? 'noSignal' : signal.dataset.state);
     const regular = Boolean(shown && shown !== special);
     get('title').textContent = regular ? field(shown, 'song') : shown ? word('hidden') : '0321 error';
     get('meta').textContent = regular
-      ? [shown.date.replaceAll('-', '.'), field(shown, 'event'), shown.source?.author, shown.source?.name].filter(Boolean).join(' · ')
+      ? [shown.date.replaceAll('-', '.'), field(shown, 'event'), shown.preDebut?(isEnglish()?'Pre-debut':'出道前'):''].filter(Boolean).join(' · ')
       : code(shown);
     const note = get('note');
     note.textContent = regular ? field(shown, 'note') || '' : '';
@@ -274,6 +427,9 @@ export function mountStageRadio(container, records, { youtubeId, pauseMusic, ton
     tuning = false;
     state.position = index;
     display(index);
+    const activeTrack=tracks.querySelector('[data-uid="'+shown?.id+'"]');
+    if(activeTrack){const delta=activeTrack.getBoundingClientRect().top-tracks.getBoundingClientRect().top;if(delta<0||delta+activeTrack.offsetHeight>tracks.clientHeight)tracks.scrollTop+=delta}
+    if(!reduce.matches&&shown&&!playing)screen.querySelector('img')?.animate([{opacity:.45,transform:'scale(1.045)'},{opacity:1,transform:'none'}],{duration:380,easing:'ease-out'});
     if (channelLabel) channelLabel.textContent = code(shown);
     renderDetails();
     drawScale();
@@ -288,7 +444,7 @@ export function mountStageRadio(container, records, { youtubeId, pauseMusic, ton
       container.classList.add('radio-tuning');
       let digit = 0;
       roll = window.setInterval(() => {
-        if (channelLabel && stations.length) channelLabel.textContent = code(stations[(Math.max(position, 0) + ++digit) % stations.length]);
+        if (channelLabel && stations.length && !drag) channelLabel.textContent = code(stations[(Math.max(position, 0) + ++digit) % stations.length]);
       }, 86);
     }
   }
@@ -339,7 +495,7 @@ export function mountStageRadio(container, records, { youtubeId, pauseMusic, ton
     const previous = preferred ?? shown?.id;
     stations = records.filter((item) => (!watchingOnly || favorites.has(item.id))
       && filterKeys.every((key) => !form.elements[key].value || form.elements[key].value === item[key]));
-    const found = stations.findIndex((item) => item.id === previous);
+    list();const found = stations.findIndex((item) => item.id === previous);
     lock(Math.max(0, found));
   }
 
@@ -374,15 +530,21 @@ export function mountStageRadio(container, records, { youtubeId, pauseMusic, ton
       drag.rotations += Math.atan2(Math.sin(currentAngle - drag.polar), Math.cos(currentAngle - drag.polar));
       drag.polar = currentAngle;
       const shift = drag.radial ? drag.rotations / .43 : (dx - (rotary ? dy * .35 : 0)) / (rotary ? 25 : 28);
-      const lower = rotary && !watchingOnly && filterKeys.every((key) => !form.elements[key].value) ? -1 : 0;
+      const lower = 0;
       state.position = clamp(drag.start + shift, lower, stations.length - 1);
       display(Math.round(state.position));
+      if(shown){
+        channelLabel.textContent=(position+1)+' / '+stations.length;
+        get('title').textContent=shown.song;
+        get('meta').textContent=shown.date+' · '+cam(shown);
+      }
     });
     const finish = (event) => {
       if (drag?.id !== event.pointerId || drag.element !== element) return;
       const prior = drag;
       drag = null;
       if (prior.moved) tune(Math.round(state.position));
+      else if(rotary&&event.type==='pointerup'&&stations.length>1)tune((position+1)%stations.length);
       else if (!rotary && event.type === 'pointerup') {
         tune(Math.round(clamp((event.clientX - prior.rect.left) / prior.rect.width, 0, 1) * (stations.length - 1)));
       }
@@ -394,13 +556,14 @@ export function mountStageRadio(container, records, { youtubeId, pauseMusic, ton
 
   listen(screen, 'click', (event) => {
     const video = event.target.closest('[data-video]');
-    if (!video || tuning) return;
+    if (!video || tuning || (swiped&&event.isTrusted&&event.detail)) return;
     pauseMusic();
     playing = true;
     seen.add(shown.id);
     remember('seen', [...seen]);
     const frame = document.createElement('iframe');
-    frame.src = `https://www.youtube-nocookie.com/embed/${video.dataset.video}?autoplay=1&playsinline=1`;
+    frame.src = `https://www.youtube-nocookie.com/embed/${video.dataset.video}?autoplay=1&playsinline=1&enablejsapi=1&origin=${encodeURIComponent(location.origin)}`;
+    frame.onload=()=>frame.contentWindow?.postMessage(JSON.stringify({event:'listening',id:'toncam'}),'https://www.youtube-nocookie.com');
     frame.title = field(shown, 'song') + ' · YouTube';
     frame.allow = 'autoplay; encrypted-media; picture-in-picture; web-share; fullscreen';
     frame.allowFullscreen = true;
@@ -411,11 +574,18 @@ export function mountStageRadio(container, records, { youtubeId, pauseMusic, ton
     renderDetails();
     drawScale();
   });
+  listen(window,'message',e=>{
+    if(!autoplay||!playing||e.origin!=='https://www.youtube-nocookie.com'||e.source!==screen.querySelector('iframe')?.contentWindow)return;
+    let msg;try{msg=JSON.parse(e.data)}catch{return}
+    if((msg.event==='onStateChange'&&msg.info===0||msg.info?.playerState===0)&&position+1<stations.length){
+      lock(position+1);get('preview')?.click()
+    }
+  });
   listen(source, 'click', () => { if (shown && shown !== special && youtubeId(shown.url)) pauseMusic(); });
   listen(form, 'change', () => applyFilters());
   listen(form, 'reset', (event) => {
     event.preventDefault();
-    filterKeys.forEach((key) => { form.elements[key].value = ''; });
+    year='';query.value='';watchingOnly=false;get('favorites').setAttribute('aria-pressed','false');filterKeys.forEach((key) => { form.elements[key].value = ''; });
     applyFilters();
   });
   listen(get('prev'), 'click', () => step(-1));
@@ -426,12 +596,18 @@ export function mountStageRadio(container, records, { youtubeId, pauseMusic, ton
     if (stations.length > 1 && target === position) target = (target + 1) % stations.length;
     tune(target, true);
   });
-  listen(get('easter'), 'click', () => tune(-1));
+  listen(get('easter'), 'click', () => {
+    if(!stations.length)return;
+    const pool=stations.filter(v=>!seen.has(v.id)&&v!==shown);
+    if(!pool.length)return get('random').click();
+    tune(stations.indexOf(pool[Math.floor(Math.random()*pool.length)]),true)
+  });
   listen(heart, 'click', () => {
     if (!shown || shown === special || tuning) return;
     if (favorites.has(shown.id)) favorites.delete(shown.id);
     else favorites.add(shown.id);
     remember('favorites', [...favorites]);
+    if(favorites.has(shown.id)&&!reduce.matches)heart.animate([{transform:'scale(1)'},{transform:'scale(1.24)'},{transform:'scale(1)'}],{duration:310});
     if (watchingOnly) applyFilters();
     else renderDetails();
   });
@@ -462,7 +638,7 @@ export function mountStageRadio(container, records, { youtubeId, pauseMusic, ton
   applyFilters(decodeURIComponent(location.hash.slice(1)));
 
   return () => {
-    lifetime.abort();
+    clearTimeout(pressTimer);clearTimeout(notice);clearSlide();lifetime.abort();
     cancelTween();
     unroll();
     updateDial?.tween.kill();

@@ -23,7 +23,7 @@ const categories = {
 };
 export const categoryEntries = (kind) => Object.entries(categories[kind] || {}).map(([key, labels]) => [key, say(...labels)]);
 export const categoryLabel = (kind, key) => categoryEntries(kind).find(([value]) => value === key)?.[1] || key || '';
-export const platforms = {instagram: 'Instagram', tiktok: 'TikTok', youtube: 'YouTube Shorts', weverse: 'Weverse'};
+export const platforms = {douyin: '抖音', instagram: 'Instagram', tiktok: 'TikTok', youtube: 'YouTube Shorts', weverse: 'Weverse'};
 
 export function externalUrl(value) {
   try {

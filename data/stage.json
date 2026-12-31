@@ -1,992 +1,4426 @@
 [
   {
+    "date": "2026-12-22",
+    "stageDate": null,
+    "publishedKST": "2026-12-22",
+    "type": "stage",
+    "title": "The Eve",
+    "song": "The Eve",
+    "event": "Music Bank Global Festival in Japan",
+    "cam": "个人直拍",
+    "tags": [
+      "The Eve",
+      "Music Bank Global Festival in Japan",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "KBS Kpop",
+      "channel": "https://www.youtube.com/@KBSKpop"
+    },
+    "url": "https://www.youtube.com/watch?v=uyw_qwWDrfs",
+    "rights": "official",
+    "id": "2026-12-22-uyw_qwWDrfs",
+    "youtubeId": "uyw_qwWDrfs",
+    "originalTitle": "[선공개] K-Fancam 라이즈 앤톤 직캠 '전야 (前夜) (The Eve)' (RIIZE ANTON Fancam) @2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN",
+    "cover": "covers/uyw_qwWDrfs.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/uyw_qwWDrfs/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2026-11-01",
+    "stageDate": "2026-11-01",
+    "publishedKST": "2026-11-03",
+    "type": "stage",
+    "title": "Insomnia",
+    "song": "Insomnia",
+    "event": "Inkigayo",
+    "cam": "个人直拍",
+    "tags": [
+      "Insomnia",
+      "Inkigayo",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "SBSKPOP ZOOM",
+      "channel": "https://www.youtube.com/@SBSKPOP_ZOOM"
+    },
+    "url": "https://www.youtube.com/watch?v=5duny7dMLhM",
+    "rights": "official",
+    "id": "2026-11-01-5duny7dMLhM",
+    "youtubeId": "5duny7dMLhM",
+    "originalTitle": "[안방1열 직캠4K] 라이즈 앤톤 'Insomnia' (RIIZE ANTON FanCam) @SBS Inkigayo 261101",
+    "cover": "covers/5duny7dMLhM.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/5duny7dMLhM/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
     "date": "2026-10-31",
+    "stageDate": "2026-10-31",
+    "publishedKST": "2026-11-02",
     "type": "stage",
     "title": "Insomnia",
     "song": "Insomnia",
     "event": "Show! Music Core",
+    "cam": "最爱直拍",
     "tags": [
       "Insomnia",
-      "Show! Music Core"
+      "Show! Music Core",
+      "最爱直拍"
     ],
     "source": {
       "name": "YouTube",
-      "author": "MBCkpop"
+      "author": "MBCkpop",
+      "channel": "https://www.youtube.com/@MBCkpop"
+    },
+    "url": "https://www.youtube.com/watch?v=GteuHQkRaN0",
+    "rights": "official",
+    "id": "2026-10-31-GteuHQkRaN0",
+    "youtubeId": "GteuHQkRaN0",
+    "originalTitle": "[#최애직캠] RIIZE ANTON (라이즈 앤톤) – Insomnia | 쇼! 음악중심 | MBC261031",
+    "cover": "covers/GteuHQkRaN0.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/GteuHQkRaN0/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2026-10-31",
+    "stageDate": "2026-10-31",
+    "publishedKST": "2026-10-31",
+    "type": "stage",
+    "title": "Insomnia",
+    "song": "Insomnia",
+    "event": "Show! Music Core",
+    "cam": "个人直拍",
+    "tags": [
+      "Insomnia",
+      "Show! Music Core",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "MBCkpop",
+      "channel": "https://www.youtube.com/@MBCkpop"
     },
     "url": "https://www.youtube.com/watch?v=eqeeu7IL4UM",
     "rights": "official",
-    "id": "2026-10-31-insomnia-eqeeu7IL4UM"
+    "id": "2026-10-31-insomnia-eqeeu7IL4UM",
+    "youtubeId": "eqeeu7IL4UM",
+    "originalTitle": "[#음중직캠] RIIZE ANTON (라이즈 앤톤) – Insomnia FanCam | 쇼! 음악중심 | MBC261031",
+    "cover": "covers/eqeeu7IL4UM.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/eqeeu7IL4UM/hqdefault.jpg",
+    "preDebut": false
   },
   {
     "date": "2026-10-30",
+    "stageDate": "2026-10-30",
+    "publishedKST": "2026-10-30",
     "type": "stage",
     "title": "Insomnia",
     "song": "Insomnia",
     "event": "Music Bank",
+    "cam": "脸部特写",
     "tags": [
       "Insomnia",
-      "Music Bank"
+      "Music Bank",
+      "脸部特写"
     ],
     "source": {
       "name": "YouTube",
-      "author": "KBS Kpop"
-    },
-    "url": "https://www.youtube.com/watch?v=deuxOncOv_Q",
-    "rights": "official",
-    "id": "2026-10-30-insomnia-deuxOncOv_Q"
-  },
-  {
-    "date": "2026-10-30",
-    "type": "stage",
-    "title": "Insomnia",
-    "song": "Insomnia",
-    "event": "Music Bank",
-    "tags": [
-      "Insomnia",
-      "Music Bank"
-    ],
-    "source": {
-      "name": "YouTube",
-      "author": "KBS Kpop"
+      "author": "KBS Kpop",
+      "channel": "https://www.youtube.com/@KBSKpop"
     },
     "url": "https://www.youtube.com/watch?v=lX-uAWb9GL4",
     "rights": "official",
-    "id": "2026-10-30-insomnia-lX-uAWb9GL4"
+    "id": "2026-10-30-insomnia-lX-uAWb9GL4",
+    "youtubeId": "lX-uAWb9GL4",
+    "originalTitle": "[얼빡직캠 4K] 라이즈 앤톤 'Insomnia' (RIIZE ANTON Facecam) @뮤직뱅크(Music Bank) 261030",
+    "cover": "covers/lX-uAWb9GL4.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/lX-uAWb9GL4/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2026-10-30",
+    "stageDate": "2026-10-30",
+    "publishedKST": "2026-10-30",
+    "type": "stage",
+    "title": "Insomnia",
+    "song": "Insomnia",
+    "event": "Music Bank",
+    "cam": "个人直拍",
+    "tags": [
+      "Insomnia",
+      "Music Bank",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "KBS Kpop",
+      "channel": "https://www.youtube.com/@KBSKpop"
+    },
+    "url": "https://www.youtube.com/watch?v=deuxOncOv_Q",
+    "rights": "official",
+    "id": "2026-10-30-insomnia-deuxOncOv_Q",
+    "youtubeId": "deuxOncOv_Q",
+    "originalTitle": "[K-Fancam] 라이즈 앤톤 'Insomnia' (RIIZE ANTON Fancam) @뮤직뱅크(Music Bank) 261030",
+    "cover": "covers/deuxOncOv_Q.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/deuxOncOv_Q/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2026-08-17",
+    "stageDate": "2026-08-17",
+    "publishedKST": "2026-08-18",
+    "type": "stage",
+    "title": "Like a Bomb + Do your dance",
+    "song": "Like a Bomb + Do your dance",
+    "event": "SBS Gayo Daejeon Summer",
+    "cam": "个人直拍",
+    "tags": [
+      "Like a Bomb + Do your dance",
+      "SBS Gayo Daejeon Summer",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "SBSKPOP ZOOM",
+      "channel": "https://www.youtube.com/@SBSKPOP_ZOOM"
+    },
+    "url": "https://www.youtube.com/watch?v=nKywgVf2_I8",
+    "rights": "official",
+    "id": "2026-08-17-nKywgVf2_I8",
+    "youtubeId": "nKywgVf2_I8",
+    "originalTitle": "[2026 가요대전 썸머 4K] 라이즈 앤톤 'Like a Bomb + Do your dance' (RIIZE ANTON FanCam) @SBS GayoDaejeon 260817",
+    "cover": "covers/nKywgVf2_I8.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/nKywgVf2_I8/hqdefault.jpg",
+    "preDebut": false
   },
   {
     "date": "2026-07-04",
+    "stageDate": "2026-07-04",
+    "publishedKST": "2026-07-04",
     "type": "stage",
     "title": "Do your dance",
     "song": "Do your dance",
     "event": "Show! Music Core",
+    "cam": "最爱直拍",
     "tags": [
       "Do your dance",
-      "Show! Music Core"
+      "Show! Music Core",
+      "最爱直拍"
     ],
     "source": {
       "name": "YouTube",
-      "author": "MBCkpop"
+      "author": "MBCkpop",
+      "channel": "https://www.youtube.com/@MBCkpop"
     },
     "url": "https://www.youtube.com/watch?v=I9OvLErYWPM",
     "rights": "official",
-    "id": "2026-07-04-do-your-dance-I9OvLErYWPM"
+    "id": "2026-07-04-do-your-dance-I9OvLErYWPM",
+    "youtubeId": "I9OvLErYWPM",
+    "originalTitle": "[#최애직캠] RIIZE ANTON (라이즈 앤톤) – Do your dance | 쇼! 음악중심 | MBC260704",
+    "cover": "covers/I9OvLErYWPM.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/I9OvLErYWPM/hqdefault.jpg",
+    "preDebut": false
   },
   {
     "date": "2026-07-03",
+    "stageDate": "2026-07-03",
+    "publishedKST": "2026-07-05",
     "type": "stage",
     "title": "Do your dance",
     "song": "Do your dance",
     "event": "Music Bank",
+    "cam": "脸部特写",
     "tags": [
       "Do your dance",
-      "Music Bank"
+      "Music Bank",
+      "脸部特写"
     ],
     "source": {
       "name": "YouTube",
-      "author": "KBS Kpop"
-    },
-    "url": "https://www.youtube.com/watch?v=aNxunOizGR4",
-    "rights": "official",
-    "id": "2026-07-03-do-your-dance-aNxunOizGR4"
-  },
-  {
-    "date": "2026-07-03",
-    "type": "stage",
-    "title": "Do your dance",
-    "song": "Do your dance",
-    "event": "Music Bank",
-    "tags": [
-      "Do your dance",
-      "Music Bank"
-    ],
-    "source": {
-      "name": "YouTube",
-      "author": "KBS Kpop"
+      "author": "KBS Kpop",
+      "channel": "https://www.youtube.com/@KBSKpop"
     },
     "url": "https://www.youtube.com/watch?v=xPzied8U1hU",
     "rights": "official",
-    "id": "2026-07-03-do-your-dance-xPzied8U1hU"
+    "id": "2026-07-03-do-your-dance-xPzied8U1hU",
+    "youtubeId": "xPzied8U1hU",
+    "originalTitle": "[얼빡직캠 4K] 라이즈 앤톤 'Do your dance' (RIIZE ANTON Facecam) @뮤직뱅크(Music Bank) 260703",
+    "cover": "covers/xPzied8U1hU.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/xPzied8U1hU/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2026-07-03",
+    "stageDate": "2026-07-03",
+    "publishedKST": "2026-07-04",
+    "type": "stage",
+    "title": "Do your dance",
+    "song": "Do your dance",
+    "event": "Music Bank",
+    "cam": "个人直拍",
+    "tags": [
+      "Do your dance",
+      "Music Bank",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "KBS Kpop",
+      "channel": "https://www.youtube.com/@KBSKpop"
+    },
+    "url": "https://www.youtube.com/watch?v=aNxunOizGR4",
+    "rights": "official",
+    "id": "2026-07-03-do-your-dance-aNxunOizGR4",
+    "youtubeId": "aNxunOizGR4",
+    "originalTitle": "[K-Fancam] 라이즈 앤톤 'Do your dance' (RIIZE ANTON Fancam) @뮤직뱅크(Music Bank) 260703",
+    "cover": "covers/aNxunOizGR4.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/aNxunOizGR4/hqdefault.jpg",
+    "preDebut": false
   },
   {
     "date": "2026-07-02",
+    "stageDate": "2026-07-02",
+    "publishedKST": "2026-07-02",
     "type": "stage",
     "title": "Do your dance",
     "song": "Do your dance",
     "event": "M COUNTDOWN",
+    "cam": "个人直拍",
     "tags": [
       "Do your dance",
-      "M COUNTDOWN"
+      "M COUNTDOWN",
+      "个人直拍"
     ],
     "source": {
       "name": "YouTube",
-      "author": "M2"
+      "author": "M2",
+      "channel": "https://www.youtube.com/@MnetM2"
     },
     "url": "https://www.youtube.com/watch?v=DoMmvhcwHjo",
     "rights": "official",
-    "id": "2026-07-02-do-your-dance-DoMmvhcwHjo"
+    "id": "2026-07-02-do-your-dance-DoMmvhcwHjo",
+    "youtubeId": "DoMmvhcwHjo",
+    "originalTitle": "[MPD직캠] 라이즈 앤톤 직캠 4K 'Do your dance' (RIIZE ANTON FanCam) | @MCOUNTDOWN_2026.7.2",
+    "cover": "covers/DoMmvhcwHjo.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/DoMmvhcwHjo/hqdefault.jpg",
+    "preDebut": false
   },
   {
     "date": "2026-06-27",
+    "stageDate": "2026-06-27",
+    "publishedKST": "2026-06-27",
     "type": "stage",
     "title": "Do your dance",
     "song": "Do your dance",
     "event": "Show! Music Core",
+    "cam": "个人直拍",
     "tags": [
       "Do your dance",
-      "Show! Music Core"
+      "Show! Music Core",
+      "个人直拍"
     ],
     "source": {
       "name": "YouTube",
-      "author": "MBCkpop"
-    },
-    "url": "https://www.youtube.com/watch?v=-LOV255pvRI",
-    "rights": "official",
-    "id": "2026-06-27-do-your-dance--LOV255pvRI"
-  },
-  {
-    "date": "2026-06-27",
-    "type": "stage",
-    "title": "Do your dance",
-    "song": "Do your dance",
-    "event": "Show! Music Core",
-    "tags": [
-      "Do your dance",
-      "Show! Music Core"
-    ],
-    "source": {
-      "name": "YouTube",
-      "author": "MBCkpop"
+      "author": "MBCkpop",
+      "channel": "https://www.youtube.com/@MBCkpop"
     },
     "url": "https://www.youtube.com/watch?v=moRbZ4V5LgA",
     "rights": "official",
-    "id": "2026-06-27-do-your-dance-moRbZ4V5LgA"
+    "id": "2026-06-27-do-your-dance-moRbZ4V5LgA",
+    "youtubeId": "moRbZ4V5LgA",
+    "originalTitle": "[#음중직캠] RIIZE ANTON (라이즈 앤톤) – Do your dance FanCam | 쇼! 음악중심 | MBC260627",
+    "cover": "covers/moRbZ4V5LgA.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/moRbZ4V5LgA/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2026-06-27",
+    "stageDate": "2026-06-27",
+    "publishedKST": "2026-06-27",
+    "type": "stage",
+    "title": "Do your dance",
+    "song": "Do your dance",
+    "event": "Show! Music Core",
+    "cam": "最爱直拍",
+    "tags": [
+      "Do your dance",
+      "Show! Music Core",
+      "最爱直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "MBCkpop",
+      "channel": "https://www.youtube.com/@MBCkpop"
+    },
+    "url": "https://www.youtube.com/watch?v=-LOV255pvRI",
+    "rights": "official",
+    "id": "2026-06-27-do-your-dance--LOV255pvRI",
+    "youtubeId": "-LOV255pvRI",
+    "originalTitle": "[#최애직캠] RIIZE ANTON (라이즈 앤톤) – Do your dance | 쇼! 음악중심 | MBC260627",
+    "cover": "covers/-LOV255pvRI.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/-LOV255pvRI/hqdefault.jpg",
+    "preDebut": false
   },
   {
     "date": "2026-06-25",
+    "stageDate": "2026-06-25",
+    "publishedKST": "2026-06-25",
     "type": "stage",
     "title": "Do your dance",
     "song": "Do your dance",
     "event": "M COUNTDOWN",
+    "cam": "个人直拍",
     "tags": [
       "Do your dance",
-      "M COUNTDOWN"
+      "M COUNTDOWN",
+      "个人直拍"
     ],
     "source": {
       "name": "YouTube",
-      "author": "M2"
+      "author": "M2",
+      "channel": "https://www.youtube.com/@MnetM2"
     },
     "url": "https://www.youtube.com/watch?v=EhPvYH4-2tk",
     "rights": "official",
-    "id": "2026-06-25-do-your-dance-EhPvYH4-2tk"
+    "id": "2026-06-25-do-your-dance-EhPvYH4-2tk",
+    "youtubeId": "EhPvYH4-2tk",
+    "originalTitle": "[MPD직캠] 라이즈 앤톤 직캠 4K 'Do your dance' (RIIZE ANTON FanCam) | @MCOUNTDOWN_2026.6.25",
+    "cover": "covers/EhPvYH4-2tk.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/EhPvYH4-2tk/hqdefault.jpg",
+    "preDebut": false
   },
   {
     "date": "2026-06-24",
+    "stageDate": "2026-06-24",
+    "publishedKST": "2026-06-25",
     "type": "stage",
     "title": "D-D-Done",
     "song": "D-D-Done",
     "event": "Show Champion",
+    "cam": "个人直拍",
     "tags": [
       "D-D-Done",
-      "Show Champion"
+      "Show Champion",
+      "个人直拍"
     ],
     "source": {
       "name": "YouTube",
-      "author": "ALL THE K-POP"
+      "author": "ALL THE K-POP",
+      "channel": "https://www.youtube.com/@ALLTHEKPOP"
     },
     "url": "https://www.youtube.com/watch?v=YuLRbXAV6qA",
     "rights": "official",
-    "id": "2026-06-24-d-d-done-YuLRbXAV6qA"
+    "id": "2026-06-24-d-d-done-YuLRbXAV6qA",
+    "youtubeId": "YuLRbXAV6qA",
+    "originalTitle": "[쇼챔직캠 4K] RIIZE ANTON (라이즈 앤톤) - D-D-Done | Show Champion | EP.601 | 260624",
+    "cover": "covers/YuLRbXAV6qA.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/YuLRbXAV6qA/hqdefault.jpg",
+    "preDebut": false
   },
   {
     "date": "2026-06-24",
+    "stageDate": "2026-06-24",
+    "publishedKST": "2026-06-24",
     "type": "stage",
     "title": "Do your dance",
     "song": "Do your dance",
     "event": "Show Champion",
+    "cam": "个人直拍",
     "tags": [
       "Do your dance",
-      "Show Champion"
+      "Show Champion",
+      "个人直拍"
     ],
     "source": {
       "name": "YouTube",
-      "author": "ALL THE K-POP"
+      "author": "ALL THE K-POP",
+      "channel": "https://www.youtube.com/@ALLTHEKPOP"
     },
     "url": "https://www.youtube.com/watch?v=lR-Gi85DyUw",
     "rights": "official",
-    "id": "2026-06-24-do-your-dance-lR-Gi85DyUw"
+    "id": "2026-06-24-do-your-dance-lR-Gi85DyUw",
+    "youtubeId": "lR-Gi85DyUw",
+    "originalTitle": "[쇼챔직캠 4K] RIIZE ANTON (라이즈 앤톤) - Do your dance | Show Champion | EP.601 | 260624",
+    "cover": "covers/lR-Gi85DyUw.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/lR-Gi85DyUw/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2026-06-21",
+    "stageDate": "2026-06-21",
+    "publishedKST": "2026-06-23",
+    "type": "stage",
+    "title": "Do your dance",
+    "song": "Do your dance",
+    "event": "Inkigayo",
+    "cam": "脸部特写",
+    "tags": [
+      "Do your dance",
+      "Inkigayo",
+      "脸部特写"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "SBSKPOP ZOOM",
+      "channel": "https://www.youtube.com/@SBSKPOP_ZOOM"
+    },
+    "url": "https://www.youtube.com/watch?v=D5pHITPmQrE",
+    "rights": "official",
+    "id": "2026-06-21-D5pHITPmQrE",
+    "youtubeId": "D5pHITPmQrE",
+    "originalTitle": "[페이스캠4K] 라이즈 앤톤 'Do your dance' (RIIZE ANTON FaceCam) @SBS Inkigayo 260621",
+    "cover": "covers/D5pHITPmQrE.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/D5pHITPmQrE/hqdefault.jpg",
+    "preDebut": false
   },
   {
     "date": "2026-06-19",
+    "stageDate": null,
+    "publishedKST": "2026-06-19",
     "type": "stage",
     "title": "Do your dance",
     "song": "Do your dance",
     "event": "STUDIO CHOOM",
+    "cam": "Unfiltered",
     "tags": [
       "Do your dance",
-      "STUDIO CHOOM"
+      "STUDIO CHOOM",
+      "Unfiltered"
     ],
     "source": {
       "name": "YouTube",
-      "author": "STUDIO CHOOM"
+      "author": "STUDIO CHOOM [스튜디오 춤]",
+      "channel": "https://www.youtube.com/@STUDIOCHOOM"
     },
     "url": "https://www.youtube.com/watch?v=jwUOCU0XcZ0",
     "rights": "official",
-    "id": "2026-06-19-do-your-dance-jwUOCU0XcZ0"
+    "id": "2026-06-19-do-your-dance-jwUOCU0XcZ0",
+    "youtubeId": "jwUOCU0XcZ0",
+    "originalTitle": "[UNFILTERED CAM] RIIZE ANTON(앤톤) 'Do your dance' 4K | STUDIO CHOOM ORIGINAL",
+    "cover": "covers/jwUOCU0XcZ0.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/jwUOCU0XcZ0/hqdefault.jpg",
+    "preDebut": false
   },
   {
     "date": "2026-06-18",
+    "stageDate": "2026-06-18",
+    "publishedKST": "2026-06-18",
     "type": "stage",
     "title": "Do your dance",
     "song": "Do your dance",
     "event": "M COUNTDOWN",
+    "cam": "个人直拍",
     "tags": [
       "Do your dance",
-      "M COUNTDOWN"
+      "M COUNTDOWN",
+      "个人直拍"
     ],
     "source": {
       "name": "YouTube",
-      "author": "M2"
+      "author": "M2",
+      "channel": "https://www.youtube.com/@MnetM2"
     },
     "url": "https://www.youtube.com/watch?v=Yzz8rnqPBBg",
     "rights": "official",
-    "id": "2026-06-18-do-your-dance-Yzz8rnqPBBg"
+    "id": "2026-06-18-do-your-dance-Yzz8rnqPBBg",
+    "youtubeId": "Yzz8rnqPBBg",
+    "originalTitle": "[MPD직캠] 라이즈 앤톤 직캠 4K 'Do your dance' (RIIZE ANTON FanCam) | @MCOUNTDOWN_2026.6.18",
+    "cover": "covers/Yzz8rnqPBBg.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/Yzz8rnqPBBg/hqdefault.jpg",
+    "preDebut": false
   },
   {
-    "date": "2025-12-30",
+    "date": "2025-12-31",
+    "stageDate": "2025-12-31",
+    "publishedKST": "2026-01-03",
     "type": "stage",
-    "title": "Fame",
-    "song": "Fame",
-    "event": "Music Bank Global Festival",
+    "title": "Sticky Like + Fame",
+    "song": "Sticky Like + Fame",
+    "event": "MBC Gayo Daejejeon 2025",
+    "cam": "最爱直拍",
     "tags": [
-      "Fame",
-      "Music Bank Global Festival"
+      "Sticky Like + Fame",
+      "MBC Gayo Daejejeon 2025",
+      "最爱直拍"
     ],
     "source": {
       "name": "YouTube",
-      "author": "KBS Kpop"
+      "author": "MBCkpop",
+      "channel": "https://www.youtube.com/@MBCkpop"
+    },
+    "url": "https://www.youtube.com/watch?v=oLf0-fXfil0",
+    "rights": "official",
+    "id": "2025-12-31-oLf0-fXfil0",
+    "youtubeId": "oLf0-fXfil0",
+    "originalTitle": "[가요대제전 #최애직캠] RIIZE ANTON (라이즈 앤톤) – Sticky Like+Fame | 2025 GayoDaejejeon | MBC251231",
+    "cover": "covers/oLf0-fXfil0.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/oLf0-fXfil0/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2025-12-30",
+    "stageDate": "2025-12-30",
+    "publishedKST": "2025-12-30",
+    "type": "stage",
+    "title": "Fame",
+    "song": "Fame",
+    "event": "Music Bank Global Festival in Japan",
+    "cam": "个人直拍",
+    "tags": [
+      "Fame",
+      "Music Bank Global Festival in Japan",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "KBS Kpop",
+      "channel": "https://www.youtube.com/@KBSKpop"
     },
     "url": "https://www.youtube.com/watch?v=ozaS899HJq0",
     "rights": "official",
-    "id": "2025-12-30-fame-ozaS899HJq0"
+    "id": "2025-12-30-fame-ozaS899HJq0",
+    "youtubeId": "ozaS899HJq0",
+    "originalTitle": "[K-Fancam] 라이즈 앤톤 직캠 'Fame' (RIIZE ANTON) @뮤직뱅크 글로벌 페스티벌 251230",
+    "cover": "covers/ozaS899HJq0.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/ozaS899HJq0/hqdefault.jpg",
+    "preDebut": false
   },
   {
     "date": "2025-12-30",
+    "stageDate": "2025-12-30",
+    "publishedKST": "2025-12-30",
     "type": "stage",
-    "title": "HUG",
-    "song": "HUG",
-    "event": "Music Bank Global Festival",
+    "title": "Hug",
+    "song": "Hug",
+    "event": "Music Bank Global Festival in Japan",
+    "cam": "个人直拍",
     "tags": [
-      "HUG",
-      "Music Bank Global Festival"
+      "Hug",
+      "Music Bank Global Festival in Japan",
+      "个人直拍"
     ],
     "source": {
       "name": "YouTube",
-      "author": "KBS Kpop"
+      "author": "KBS Kpop",
+      "channel": "https://www.youtube.com/@KBSKpop"
     },
     "url": "https://www.youtube.com/watch?v=0367-RG_Pcg",
     "rights": "official",
-    "id": "2025-12-30-hug-0367-RG_Pcg"
+    "id": "2025-12-30-hug-0367-RG_Pcg",
+    "youtubeId": "0367-RG_Pcg",
+    "originalTitle": "[K-Fancam] 라이즈 앤톤 직캠 'HUG' (RIIZE ANTON) @뮤직뱅크 글로벌 페스티벌 251230",
+    "cover": "covers/0367-RG_Pcg.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/0367-RG_Pcg/hqdefault.jpg",
+    "preDebut": false
   },
   {
-    "date": "2025-12-05",
-    "type": "stage",
-    "title": "Fame",
-    "song": "Fame",
-    "event": "Music Bank",
-    "tags": [
-      "Fame",
-      "Music Bank"
-    ],
-    "source": {
-      "name": "YouTube",
-      "author": "KBS Kpop"
-    },
-    "url": "https://www.youtube.com/watch?v=taxSO-oPHZE",
-    "rights": "official",
-    "id": "2025-12-05-fame-taxSO-oPHZE"
-  },
-  {
-    "date": "2025-11-30",
-    "type": "stage",
-    "title": "Fame",
-    "song": "Fame",
-    "event": "SBS Inkigayo",
-    "tags": [
-      "Fame",
-      "SBS Inkigayo"
-    ],
-    "source": {
-      "name": "YouTube",
-      "author": "SBSKPOP X INKIGAYO"
-    },
-    "url": "https://www.youtube.com/watch?v=2anQB4aciDc",
-    "rights": "official",
-    "id": "2025-11-30-fame-2anQB4aciDc"
-  },
-  {
-    "date": "2025-11-30",
-    "type": "stage",
-    "title": "Fame",
-    "song": "Fame",
-    "event": "SBS Inkigayo",
-    "tags": [
-      "Fame",
-      "SBS Inkigayo"
-    ],
-    "source": {
-      "name": "YouTube",
-      "author": "SBSKPOP X INKIGAYO"
-    },
-    "url": "https://www.youtube.com/watch?v=pNWkJqUnW9o",
-    "rights": "official",
-    "id": "2025-11-30-fame-pNWkJqUnW9o"
-  },
-  {
-    "date": "2025-06-01",
-    "type": "stage",
-    "title": "Fly Up",
-    "song": "Fly Up",
-    "event": "SBS Inkigayo",
-    "tags": [
-      "Fly Up",
-      "SBS Inkigayo"
-    ],
-    "source": {
-      "name": "YouTube",
-      "author": "SBSKPOP X INKIGAYO"
-    },
-    "url": "https://www.youtube.com/watch?v=Xye0uxXKSoE",
-    "rights": "official",
-    "id": "2025-06-01-fly-up-Xye0uxXKSoE"
-  },
-  {
-    "date": "2025-05-31",
-    "type": "stage",
-    "title": "Fly Up",
-    "song": "Fly Up",
-    "event": "Show! Music Core",
-    "tags": [
-      "Fly Up",
-      "Show! Music Core"
-    ],
-    "source": {
-      "name": "YouTube",
-      "author": "MBCkpop"
-    },
-    "url": "https://www.youtube.com/watch?v=15hJKivu5Kk",
-    "rights": "official",
-    "id": "2025-05-31-fly-up-15hJKivu5Kk"
-  },
-  {
-    "date": "2025-05-31",
-    "type": "stage",
-    "title": "Fly Up",
-    "song": "Fly Up",
-    "event": "Show! Music Core",
-    "tags": [
-      "Fly Up",
-      "Show! Music Core"
-    ],
-    "source": {
-      "name": "YouTube",
-      "author": "MBCkpop"
-    },
-    "url": "https://www.youtube.com/watch?v=3E0VjIqeVmM",
-    "rights": "official",
-    "id": "2025-05-31-fly-up-3E0VjIqeVmM"
-  },
-  {
-    "date": "2025-05-30",
-    "type": "stage",
-    "title": "Ember to Solar (잉걸)",
-    "song": "Ember to Solar (잉걸)",
-    "event": "Music Bank",
-    "tags": [
-      "Ember to Solar (잉걸)",
-      "Music Bank"
-    ],
-    "source": {
-      "name": "YouTube",
-      "author": "KBS Kpop"
-    },
-    "url": "https://www.youtube.com/watch?v=BmhbkfJIzMw",
-    "rights": "official",
-    "id": "2025-05-30-ember-to-solar-BmhbkfJIzMw"
-  },
-  {
-    "date": "2025-05-30",
-    "type": "stage",
-    "title": "Fly Up",
-    "song": "Fly Up",
-    "event": "Music Bank",
-    "tags": [
-      "Fly Up",
-      "Music Bank"
-    ],
-    "source": {
-      "name": "YouTube",
-      "author": "KBS Kpop"
-    },
-    "url": "https://www.youtube.com/watch?v=lEhuF4FKUkY",
-    "rights": "official",
-    "id": "2025-05-30-fly-up"
-  },
-  {
-    "date": "2025-05-25",
-    "type": "stage",
-    "title": "Fly Up",
-    "song": "Fly Up",
-    "event": "SBS Inkigayo",
-    "tags": [
-      "Fly Up",
-      "SBS Inkigayo"
-    ],
-    "source": {
-      "name": "YouTube",
-      "author": "SBSKPOP X INKIGAYO"
-    },
-    "url": "https://www.youtube.com/watch?v=1LkxwxE0vrU",
-    "rights": "official",
-    "id": "2025-05-25-fly-up-1LkxwxE0vrU"
-  },
-  {
-    "date": "2025-05-24",
-    "type": "stage",
-    "title": "Bag Bad Back",
-    "song": "Bag Bad Back",
-    "event": "Show! Music Core",
-    "tags": [
-      "Bag Bad Back",
-      "Show! Music Core"
-    ],
-    "source": {
-      "name": "YouTube",
-      "author": "MBCkpop"
-    },
-    "url": "https://www.youtube.com/watch?v=EGhnHLzA_g4",
-    "rights": "official",
-    "id": "2025-05-24-bag-bad-back-EGhnHLzA_g4"
-  },
-  {
-    "date": "2025-05-24",
-    "type": "stage",
-    "title": "Fly Up",
-    "song": "Fly Up",
-    "event": "Show! Music Core",
-    "tags": [
-      "Fly Up",
-      "Show! Music Core"
-    ],
-    "source": {
-      "name": "YouTube",
-      "author": "MBCkpop"
-    },
-    "url": "https://www.youtube.com/watch?v=_Cwkl_kbrZc",
-    "rights": "official",
-    "id": "2025-05-24-fly-up-_Cwkl_kbrZc"
-  },
-  {
-    "date": "2025-05-24",
-    "type": "stage",
-    "title": "Fly Up",
-    "song": "Fly Up",
-    "event": "Show! Music Core",
-    "tags": [
-      "Fly Up",
-      "Show! Music Core"
-    ],
-    "source": {
-      "name": "YouTube",
-      "author": "MBCkpop"
-    },
-    "url": "https://www.youtube.com/watch?v=D8s2zoQkVxo",
-    "rights": "official",
-    "id": "2025-05-24-fly-up-D8s2zoQkVxo"
-  },
-  {
-    "date": "2025-05-23",
-    "type": "stage",
-    "title": "Bag Bad Back",
-    "song": "Bag Bad Back",
-    "event": "Music Bank",
-    "tags": [
-      "Bag Bad Back",
-      "Music Bank"
-    ],
-    "source": {
-      "name": "YouTube",
-      "author": "KBS Kpop"
-    },
-    "url": "https://www.youtube.com/watch?v=7VBO75qf-PE",
-    "rights": "official",
-    "id": "2025-05-23-bag-bad-back-7VBO75qf-PE"
-  },
-  {
-    "date": "2025-05-23",
-    "type": "stage",
-    "title": "Fly Up",
-    "song": "Fly Up",
-    "event": "Music Bank",
-    "tags": [
-      "Fly Up",
-      "Music Bank"
-    ],
-    "source": {
-      "name": "YouTube",
-      "author": "KBS Kpop"
-    },
-    "url": "https://www.youtube.com/watch?v=3O89jyaiHW4",
-    "rights": "official",
-    "id": "2025-05-23-fly-up"
-  },
-  {
-    "date": "2025-05-22",
-    "type": "stage",
-    "title": "Ember to Solar (잉걸)",
-    "song": "Ember to Solar (잉걸)",
-    "event": "M COUNTDOWN",
-    "tags": [
-      "Ember to Solar (잉걸)",
-      "M COUNTDOWN"
-    ],
-    "source": {
-      "name": "YouTube",
-      "author": "M2"
-    },
-    "url": "https://www.youtube.com/watch?v=-l34wyOdJ_s",
-    "rights": "official",
-    "id": "2025-05-22-ember-to-solar--l34wyOdJ_s"
-  },
-  {
-    "date": "2025-05-22",
-    "type": "stage",
-    "title": "Fly Up",
-    "song": "Fly Up",
-    "event": "M COUNTDOWN",
-    "tags": [
-      "Fly Up",
-      "M COUNTDOWN"
-    ],
-    "source": {
-      "name": "YouTube",
-      "author": "M2"
-    },
-    "url": "https://www.youtube.com/watch?v=BANc8ucrzQE",
-    "rights": "official",
-    "id": "2025-05-22-fly-up-BANc8ucrzQE"
-  },
-  {
-    "date": "2025-05-06",
-    "type": "stage",
-    "title": "Bag Bad Back",
-    "song": "Bag Bad Back",
-    "event": "STUDIO CHOOM",
-    "tags": [
-      "Bag Bad Back",
-      "STUDIO CHOOM"
-    ],
-    "source": {
-      "name": "YouTube",
-      "author": "STUDIO CHOOM"
-    },
-    "url": "https://www.youtube.com/watch?v=_iK2rCBBnuU",
-    "rights": "official",
-    "id": "2025-05-06-bag-bad-back-_iK2rCBBnuU"
-  },
-  {
-    "date": "2024-12-19",
+    "date": "2025-12-30",
+    "stageDate": "2025-12-30",
+    "publishedKST": "2025-12-30",
     "type": "stage",
     "title": "Lucky",
     "song": "Lucky",
-    "event": "Music Bank Global Festival",
+    "event": "Music Bank Global Festival in Japan",
+    "cam": "个人直拍",
     "tags": [
       "Lucky",
-      "Music Bank Global Festival"
+      "Music Bank Global Festival in Japan",
+      "个人直拍"
     ],
     "source": {
       "name": "YouTube",
-      "author": "KBS Kpop"
+      "author": "KBS Kpop",
+      "channel": "https://www.youtube.com/@KBSKpop"
+    },
+    "url": "https://www.youtube.com/watch?v=0jbYfqJDoRs",
+    "rights": "official",
+    "id": "2025-12-30-0jbYfqJDoRs",
+    "youtubeId": "0jbYfqJDoRs",
+    "originalTitle": "[K-Fancam] 라이즈 앤톤 직캠 'Lucky' (RIIZE ANTON) @뮤직뱅크 글로벌 페스티벌 251230",
+    "cover": "covers/0jbYfqJDoRs.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/0jbYfqJDoRs/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2025-12-05",
+    "stageDate": "2025-12-05",
+    "publishedKST": "2025-12-05",
+    "type": "stage",
+    "title": "Fame",
+    "song": "Fame",
+    "event": "Music Bank",
+    "cam": "个人直拍",
+    "tags": [
+      "Fame",
+      "Music Bank",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "KBS Kpop",
+      "channel": "https://www.youtube.com/@KBSKpop"
+    },
+    "url": "https://www.youtube.com/watch?v=taxSO-oPHZE",
+    "rights": "official",
+    "id": "2025-12-05-fame-taxSO-oPHZE",
+    "youtubeId": "taxSO-oPHZE",
+    "originalTitle": "[K-Fancam] 라이즈 앤톤 직캠 'Fame' (RIIZE ANTON Fancam) @뮤직뱅크(Music Bank) 251205",
+    "cover": "covers/taxSO-oPHZE.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/taxSO-oPHZE/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2025-11-30",
+    "stageDate": "2025-11-30",
+    "publishedKST": "2025-12-02",
+    "type": "stage",
+    "title": "Fame",
+    "song": "Fame",
+    "event": "Inkigayo",
+    "cam": "脸部特写",
+    "tags": [
+      "Fame",
+      "Inkigayo",
+      "脸部特写"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "SBSKPOP ZOOM",
+      "channel": "https://www.youtube.com/@SBSKPOP_ZOOM"
+    },
+    "url": "https://www.youtube.com/watch?v=pNWkJqUnW9o",
+    "rights": "official",
+    "id": "2025-11-30-fame-pNWkJqUnW9o",
+    "youtubeId": "pNWkJqUnW9o",
+    "originalTitle": "[페이스캠4K] 라이즈 앤톤 'Fame' (RIIZE ANTON FaceCam) @SBS Inkigayo 251130",
+    "cover": "covers/pNWkJqUnW9o.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/pNWkJqUnW9o/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2025-11-30",
+    "stageDate": "2025-11-30",
+    "publishedKST": "2025-11-30",
+    "type": "stage",
+    "title": "Fame",
+    "song": "Fame",
+    "event": "Inkigayo",
+    "cam": "个人直拍",
+    "tags": [
+      "Fame",
+      "Inkigayo",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "SBSKPOP ZOOM",
+      "channel": "https://www.youtube.com/@SBSKPOP_ZOOM"
+    },
+    "url": "https://www.youtube.com/watch?v=2anQB4aciDc",
+    "rights": "official",
+    "id": "2025-11-30-fame-2anQB4aciDc",
+    "youtubeId": "2anQB4aciDc",
+    "originalTitle": "[안방1열 직캠4K] 라이즈 앤톤 'Fame' (RIIZE ANTON FanCam) @SBS Inkigayo 251130",
+    "cover": "covers/2anQB4aciDc.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/2anQB4aciDc/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2025-08-21",
+    "stageDate": null,
+    "publishedKST": "2025-08-21",
+    "type": "stage",
+    "title": "Bag Bad Back",
+    "song": "Bag Bad Back",
+    "event": "KCON LA",
+    "cam": "竖屏直拍",
+    "tags": [
+      "Bag Bad Back",
+      "KCON LA",
+      "竖屏直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "KCON official",
+      "channel": "https://www.youtube.com/@KCON"
+    },
+    "url": "https://www.youtube.com/watch?v=yo9TNA0Tm9w",
+    "rights": "official",
+    "id": "2025-08-21-yo9TNA0Tm9w",
+    "youtubeId": "yo9TNA0Tm9w",
+    "originalTitle": "ANTON (앤톤) | RIIZE (라이즈) - Bag Bad Back | SERO CAM 🎥 | KCON LA 2025",
+    "cover": "covers/yo9TNA0Tm9w.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/yo9TNA0Tm9w/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2025-06-01",
+    "stageDate": "2025-06-01",
+    "publishedKST": "2025-06-02",
+    "type": "stage",
+    "title": "Fly Up",
+    "song": "Fly Up",
+    "event": "Inkigayo",
+    "cam": "个人直拍",
+    "tags": [
+      "Fly Up",
+      "Inkigayo",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "SBSKPOP ZOOM",
+      "channel": "https://www.youtube.com/@SBSKPOP_ZOOM"
+    },
+    "url": "https://www.youtube.com/watch?v=Xye0uxXKSoE",
+    "rights": "official",
+    "id": "2025-06-01-fly-up-Xye0uxXKSoE",
+    "youtubeId": "Xye0uxXKSoE",
+    "originalTitle": "[안방1열 직캠4K] 라이즈 앤톤 'Fly Up' (RIIZE ANTON FanCam) @SBS Inkigayo 250601",
+    "cover": "covers/Xye0uxXKSoE.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/Xye0uxXKSoE/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2025-05-31",
+    "stageDate": "2025-05-31",
+    "publishedKST": "2025-06-02",
+    "type": "stage",
+    "title": "Fly Up",
+    "song": "Fly Up",
+    "event": "Show! Music Core",
+    "cam": "最爱直拍",
+    "tags": [
+      "Fly Up",
+      "Show! Music Core",
+      "最爱直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "MBCkpop",
+      "channel": "https://www.youtube.com/@MBCkpop"
+    },
+    "url": "https://www.youtube.com/watch?v=3E0VjIqeVmM",
+    "rights": "official",
+    "id": "2025-05-31-fly-up-3E0VjIqeVmM",
+    "youtubeId": "3E0VjIqeVmM",
+    "originalTitle": "[#최애직캠] RIIZE ANTON (라이즈 앤톤) – Fly Up | 쇼! 음악중심 | MBC250531",
+    "cover": "covers/3E0VjIqeVmM.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/3E0VjIqeVmM/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2025-05-31",
+    "stageDate": "2025-05-31",
+    "publishedKST": "2025-05-31",
+    "type": "stage",
+    "title": "Fly Up",
+    "song": "Fly Up",
+    "event": "Show! Music Core",
+    "cam": "个人直拍",
+    "tags": [
+      "Fly Up",
+      "Show! Music Core",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "MBCkpop",
+      "channel": "https://www.youtube.com/@MBCkpop"
+    },
+    "url": "https://www.youtube.com/watch?v=15hJKivu5Kk",
+    "rights": "official",
+    "id": "2025-05-31-fly-up-15hJKivu5Kk",
+    "youtubeId": "15hJKivu5Kk",
+    "originalTitle": "[#음중직캠] RIIZE ANTON (라이즈 앤톤) – Fly Up FanCam | 쇼! 음악중심 | MBC250531",
+    "cover": "covers/15hJKivu5Kk.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/15hJKivu5Kk/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2025-05-30",
+    "stageDate": "2025-05-30",
+    "publishedKST": "2025-05-30",
+    "type": "stage",
+    "title": "Fly Up",
+    "song": "Fly Up",
+    "event": "Music Bank",
+    "cam": "个人直拍",
+    "tags": [
+      "Fly Up",
+      "Music Bank",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "KBS Kpop",
+      "channel": "https://www.youtube.com/@KBSKpop"
+    },
+    "url": "https://www.youtube.com/watch?v=lEhuF4FKUkY",
+    "rights": "official",
+    "id": "2025-05-30-fly-up",
+    "youtubeId": "lEhuF4FKUkY",
+    "originalTitle": "[K-Fancam] 라이즈 앤톤 직캠 'Fly Up' (RIIZE ANTON Fancam) @뮤직뱅크(Music Bank) 250530",
+    "cover": "covers/lEhuF4FKUkY.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/lEhuF4FKUkY/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2025-05-30",
+    "stageDate": "2025-05-30",
+    "publishedKST": "2025-05-30",
+    "type": "stage",
+    "title": "Ember to Solar",
+    "song": "Ember to Solar",
+    "event": "Music Bank",
+    "cam": "个人直拍",
+    "tags": [
+      "Ember to Solar",
+      "Music Bank",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "KBS Kpop",
+      "channel": "https://www.youtube.com/@KBSKpop"
+    },
+    "url": "https://www.youtube.com/watch?v=BmhbkfJIzMw",
+    "rights": "official",
+    "id": "2025-05-30-ember-to-solar-BmhbkfJIzMw",
+    "youtubeId": "BmhbkfJIzMw",
+    "originalTitle": "[K-Fancam] 라이즈 앤톤 직캠 '잉걸 (Ember to Solar)' (RIIZE ANTON Fancam) @뮤직뱅크(Music Bank) 250530",
+    "cover": "covers/BmhbkfJIzMw.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/BmhbkfJIzMw/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2025-05-30",
+    "stageDate": "2025-05-30",
+    "publishedKST": "2025-05-30",
+    "type": "stage",
+    "title": "Ember to Solar",
+    "song": "Ember to Solar",
+    "event": "Music Bank",
+    "cam": "脸部特写",
+    "tags": [
+      "Ember to Solar",
+      "Music Bank",
+      "脸部特写"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "KBS Kpop",
+      "channel": "https://www.youtube.com/@KBSKpop"
+    },
+    "url": "https://www.youtube.com/watch?v=fMZATCFBxfs",
+    "rights": "official",
+    "id": "2025-05-30-fMZATCFBxfs",
+    "youtubeId": "fMZATCFBxfs",
+    "originalTitle": "[얼빡직캠 4K] 라이즈 앤톤 '잉걸 (Ember to Solar)' (RIIZE ANTON Facecam) @뮤직뱅크(Music Bank) 250530",
+    "cover": "covers/fMZATCFBxfs.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/fMZATCFBxfs/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2025-05-25",
+    "stageDate": "2025-05-25",
+    "publishedKST": "2025-05-26",
+    "type": "stage",
+    "title": "Fly Up",
+    "song": "Fly Up",
+    "event": "Inkigayo",
+    "cam": "脸部特写",
+    "tags": [
+      "Fly Up",
+      "Inkigayo",
+      "脸部特写"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "SBSKPOP ZOOM",
+      "channel": "https://www.youtube.com/@SBSKPOP_ZOOM"
+    },
+    "url": "https://www.youtube.com/watch?v=CMTZ0jOQIZQ",
+    "rights": "official",
+    "id": "2025-05-25-CMTZ0jOQIZQ",
+    "youtubeId": "CMTZ0jOQIZQ",
+    "originalTitle": "[페이스캠4K] 라이즈 앤톤 'Fly Up' (RIIZE ANTON FaceCam) @SBS Inkigayo 250525",
+    "cover": "covers/CMTZ0jOQIZQ.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/CMTZ0jOQIZQ/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2025-05-25",
+    "stageDate": "2025-05-25",
+    "publishedKST": "2025-05-26",
+    "type": "stage",
+    "title": "Ember to Solar",
+    "song": "Ember to Solar",
+    "event": "Inkigayo",
+    "cam": "个人直拍",
+    "tags": [
+      "Ember to Solar",
+      "Inkigayo",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "SBSKPOP ZOOM",
+      "channel": "https://www.youtube.com/@SBSKPOP_ZOOM"
+    },
+    "url": "https://www.youtube.com/watch?v=ITf-hGtlzKg",
+    "rights": "official",
+    "id": "2025-05-25-ITf-hGtlzKg",
+    "youtubeId": "ITf-hGtlzKg",
+    "originalTitle": "[안방1열 직캠4K] 라이즈 앤톤 '잉걸' (RIIZE ANTON 'Ember to Solar' FanCam) @SBS Inkigayo 250525",
+    "cover": "covers/ITf-hGtlzKg.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/ITf-hGtlzKg/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2025-05-25",
+    "stageDate": "2025-05-25",
+    "publishedKST": "2025-05-25",
+    "type": "stage",
+    "title": "Fly Up",
+    "song": "Fly Up",
+    "event": "Inkigayo",
+    "cam": "个人直拍",
+    "tags": [
+      "Fly Up",
+      "Inkigayo",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "SBSKPOP ZOOM",
+      "channel": "https://www.youtube.com/@SBSKPOP_ZOOM"
+    },
+    "url": "https://www.youtube.com/watch?v=1LkxwxE0vrU",
+    "rights": "official",
+    "id": "2025-05-25-fly-up-1LkxwxE0vrU",
+    "youtubeId": "1LkxwxE0vrU",
+    "originalTitle": "[안방1열 직캠4K] 라이즈 앤톤 'Fly Up' (RIIZE ANTON FanCam) @SBS Inkigayo 250525",
+    "cover": "covers/1LkxwxE0vrU.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/1LkxwxE0vrU/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2025-05-24",
+    "stageDate": "2025-05-24",
+    "publishedKST": "2025-05-26",
+    "type": "stage",
+    "title": "Fly Up",
+    "song": "Fly Up",
+    "event": "Show! Music Core",
+    "cam": "最爱直拍",
+    "tags": [
+      "Fly Up",
+      "Show! Music Core",
+      "最爱直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "MBCkpop",
+      "channel": "https://www.youtube.com/@MBCkpop"
+    },
+    "url": "https://www.youtube.com/watch?v=_Cwkl_kbrZc",
+    "rights": "official",
+    "id": "2025-05-24-fly-up-_Cwkl_kbrZc",
+    "youtubeId": "_Cwkl_kbrZc",
+    "originalTitle": "[#최애직캠] RIIZE ANTON (라이즈 앤톤) – Fly Up | 쇼! 음악중심 | MBC250524",
+    "cover": "covers/_Cwkl_kbrZc.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/_Cwkl_kbrZc/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2025-05-24",
+    "stageDate": "2025-05-24",
+    "publishedKST": "2025-05-26",
+    "type": "stage",
+    "title": "Bag Bad Back",
+    "song": "Bag Bad Back",
+    "event": "Show! Music Core",
+    "cam": "最爱直拍",
+    "tags": [
+      "Bag Bad Back",
+      "Show! Music Core",
+      "最爱直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "MBCkpop",
+      "channel": "https://www.youtube.com/@MBCkpop"
+    },
+    "url": "https://www.youtube.com/watch?v=EGhnHLzA_g4",
+    "rights": "official",
+    "id": "2025-05-24-bag-bad-back-EGhnHLzA_g4",
+    "youtubeId": "EGhnHLzA_g4",
+    "originalTitle": "[#최애직캠] RIIZE ANTON (라이즈 앤톤) – Bag Bad Back | 쇼! 음악중심 | MBC250524",
+    "cover": "covers/EGhnHLzA_g4.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/EGhnHLzA_g4/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2025-05-24",
+    "stageDate": "2025-05-24",
+    "publishedKST": "2025-05-24",
+    "type": "stage",
+    "title": "Fly Up",
+    "song": "Fly Up",
+    "event": "Show! Music Core",
+    "cam": "个人直拍",
+    "tags": [
+      "Fly Up",
+      "Show! Music Core",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "MBCkpop",
+      "channel": "https://www.youtube.com/@MBCkpop"
+    },
+    "url": "https://www.youtube.com/watch?v=D8s2zoQkVxo",
+    "rights": "official",
+    "id": "2025-05-24-fly-up-D8s2zoQkVxo",
+    "youtubeId": "D8s2zoQkVxo",
+    "originalTitle": "[#음중직캠] RIIZE ANTON (라이즈 앤톤) – Fly Up FanCam | 쇼! 음악중심 | MBC250524",
+    "cover": "covers/D8s2zoQkVxo.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/D8s2zoQkVxo/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2025-05-23",
+    "stageDate": "2025-05-23",
+    "publishedKST": "2025-05-23",
+    "type": "stage",
+    "title": "Fly Up",
+    "song": "Fly Up",
+    "event": "Music Bank",
+    "cam": "个人直拍",
+    "tags": [
+      "Fly Up",
+      "Music Bank",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "KBS Kpop",
+      "channel": "https://www.youtube.com/@KBSKpop"
+    },
+    "url": "https://www.youtube.com/watch?v=3O89jyaiHW4",
+    "rights": "official",
+    "id": "2025-05-23-fly-up",
+    "youtubeId": "3O89jyaiHW4",
+    "originalTitle": "[K-Fancam] 라이즈 앤톤직캠 'Fly Up' (RIIZE ANTON Fancam) @뮤직뱅크(Music Bank) 250523",
+    "cover": "covers/3O89jyaiHW4.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/3O89jyaiHW4/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2025-05-23",
+    "stageDate": "2025-05-23",
+    "publishedKST": "2025-05-23",
+    "type": "stage",
+    "title": "Fly Up",
+    "song": "Fly Up",
+    "event": "Music Bank",
+    "cam": "脸部特写",
+    "tags": [
+      "Fly Up",
+      "Music Bank",
+      "脸部特写"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "KBS Kpop",
+      "channel": "https://www.youtube.com/@KBSKpop"
+    },
+    "url": "https://www.youtube.com/watch?v=b7_IkDqy05U",
+    "rights": "official",
+    "id": "2025-05-23-b7_IkDqy05U",
+    "youtubeId": "b7_IkDqy05U",
+    "originalTitle": "[얼빡직캠 4K] 라이즈 앤톤 'Fly Up' (RIIZE ANTON Facecam) @뮤직뱅크(Music Bank) 250523",
+    "cover": "covers/b7_IkDqy05U.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/b7_IkDqy05U/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2025-05-23",
+    "stageDate": "2025-05-23",
+    "publishedKST": "2025-05-23",
+    "type": "stage",
+    "title": "Bag Bad Back",
+    "song": "Bag Bad Back",
+    "event": "Music Bank",
+    "cam": "个人直拍",
+    "tags": [
+      "Bag Bad Back",
+      "Music Bank",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "KBS Kpop",
+      "channel": "https://www.youtube.com/@KBSKpop"
+    },
+    "url": "https://www.youtube.com/watch?v=7VBO75qf-PE",
+    "rights": "official",
+    "id": "2025-05-23-bag-bad-back-7VBO75qf-PE",
+    "youtubeId": "7VBO75qf-PE",
+    "originalTitle": "[K-Fancam] 라이즈 앤톤 직캠 'Bag Bad Back' (RIIZE ANTON Fancam) @뮤직뱅크(Music Bank) 250523",
+    "cover": "covers/7VBO75qf-PE.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/7VBO75qf-PE/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2025-05-23",
+    "stageDate": "2025-05-23",
+    "publishedKST": "2025-05-23",
+    "type": "stage",
+    "title": "Bag Bad Back",
+    "song": "Bag Bad Back",
+    "event": "Music Bank",
+    "cam": "脸部特写",
+    "tags": [
+      "Bag Bad Back",
+      "Music Bank",
+      "脸部特写"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "KBS Kpop",
+      "channel": "https://www.youtube.com/@KBSKpop"
+    },
+    "url": "https://www.youtube.com/watch?v=IX0IK4ptqtQ",
+    "rights": "official",
+    "id": "2025-05-23-IX0IK4ptqtQ",
+    "youtubeId": "IX0IK4ptqtQ",
+    "originalTitle": "[얼빡직캠 4K] 라이즈 앤톤 'Bag Bad Back' (RIIZE ANTON Facecam) @뮤직뱅크(Music Bank) 250523",
+    "cover": "covers/IX0IK4ptqtQ.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/IX0IK4ptqtQ/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2025-05-22",
+    "stageDate": "2025-05-22",
+    "publishedKST": "2025-05-25",
+    "type": "stage",
+    "title": "Ember to Solar",
+    "song": "Ember to Solar",
+    "event": "M COUNTDOWN",
+    "cam": "入坑直拍",
+    "tags": [
+      "Ember to Solar",
+      "M COUNTDOWN",
+      "入坑直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "M2",
+      "channel": "https://www.youtube.com/@MnetM2"
+    },
+    "url": "https://www.youtube.com/watch?v=mIZVlVDD_ao",
+    "rights": "official",
+    "id": "2025-05-22-mIZVlVDD_ao",
+    "youtubeId": "mIZVlVDD_ao",
+    "originalTitle": "[입덕직캠] 라이즈 앤톤 직캠 4K '잉걸 (Ember to Solar)' (RIIZE ANTON FanCam) | @MCOUNTDOWN_2025.5.22",
+    "cover": "covers/mIZVlVDD_ao.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/mIZVlVDD_ao/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2025-05-22",
+    "stageDate": "2025-05-22",
+    "publishedKST": "2025-05-22",
+    "type": "stage",
+    "title": "Fly Up",
+    "song": "Fly Up",
+    "event": "M COUNTDOWN",
+    "cam": "个人直拍",
+    "tags": [
+      "Fly Up",
+      "M COUNTDOWN",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "M2",
+      "channel": "https://www.youtube.com/@MnetM2"
+    },
+    "url": "https://www.youtube.com/watch?v=BANc8ucrzQE",
+    "rights": "official",
+    "id": "2025-05-22-fly-up-BANc8ucrzQE",
+    "youtubeId": "BANc8ucrzQE",
+    "originalTitle": "[MPD직캠] 라이즈 앤톤 직캠 4K 'Fly Up' (RIIZE ANTON FanCam) | @MCOUNTDOWN_2025.5.22",
+    "cover": "covers/BANc8ucrzQE.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/BANc8ucrzQE/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2025-05-22",
+    "stageDate": "2025-05-22",
+    "publishedKST": "2025-05-22",
+    "type": "stage",
+    "title": "Ember to Solar",
+    "song": "Ember to Solar",
+    "event": "M COUNTDOWN",
+    "cam": "个人直拍",
+    "tags": [
+      "Ember to Solar",
+      "M COUNTDOWN",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "M2",
+      "channel": "https://www.youtube.com/@MnetM2"
+    },
+    "url": "https://www.youtube.com/watch?v=-l34wyOdJ_s",
+    "rights": "official",
+    "id": "2025-05-22-ember-to-solar--l34wyOdJ_s",
+    "youtubeId": "-l34wyOdJ_s",
+    "originalTitle": "[MPD직캠] 라이즈 앤톤 직캠 4K '잉걸 (Ember to Solar)' (RIIZE ANTON FanCam) | @MCOUNTDOWN_2025.5.22",
+    "cover": "covers/-l34wyOdJ_s.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/-l34wyOdJ_s/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2025-05-22",
+    "stageDate": null,
+    "publishedKST": "2025-05-22",
+    "type": "stage",
+    "title": "Fly Up",
+    "song": "Fly Up",
+    "event": "MOVE TO PERFORMANCE",
+    "cam": "脸部特写",
+    "tags": [
+      "Fly Up",
+      "MOVE TO PERFORMANCE",
+      "脸部特写"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "M2",
+      "channel": "https://www.youtube.com/@MnetM2"
+    },
+    "url": "https://www.youtube.com/watch?v=FueZO6pqNIc",
+    "rights": "official",
+    "id": "2025-05-22-FueZO6pqNIc",
+    "youtubeId": "FueZO6pqNIc",
+    "originalTitle": "[FOCUS ON FACE] RIIZE ANTON(앤톤) 'Fly Up' | MOVE TO PERFORMANCE (4K)",
+    "cover": "covers/FueZO6pqNIc.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/FueZO6pqNIc/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2025-05-06",
+    "stageDate": null,
+    "publishedKST": "2025-05-06",
+    "type": "stage",
+    "title": "Bag Bad Back",
+    "song": "Bag Bad Back",
+    "event": "STUDIO CHOOM",
+    "cam": "Unfiltered",
+    "tags": [
+      "Bag Bad Back",
+      "STUDIO CHOOM",
+      "Unfiltered"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "STUDIO CHOOM [스튜디오 춤]",
+      "channel": "https://www.youtube.com/@STUDIOCHOOM"
+    },
+    "url": "https://www.youtube.com/watch?v=_iK2rCBBnuU",
+    "rights": "official",
+    "id": "2025-05-06-bag-bad-back-_iK2rCBBnuU",
+    "youtubeId": "_iK2rCBBnuU",
+    "originalTitle": "[UNFILTERED CAM] RIIZE ANTON(앤톤) 'Bag Bad Back' 4K | STUDIO CHOOM ORIGINAL",
+    "cover": "covers/_iK2rCBBnuU.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/_iK2rCBBnuU/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2025-01-30",
+    "stageDate": "2025-01-30",
+    "publishedKST": "2025-01-31",
+    "type": "stage",
+    "title": "Impossible + Boom Boom Bass",
+    "song": "Impossible + Boom Boom Bass",
+    "event": "MBC Gayo Daejejeon 2024",
+    "cam": "最爱直拍",
+    "tags": [
+      "Impossible + Boom Boom Bass",
+      "MBC Gayo Daejejeon 2024",
+      "最爱直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "MBCkpop",
+      "channel": "https://www.youtube.com/@MBCkpop"
+    },
+    "url": "https://www.youtube.com/watch?v=Nsc9xmL5Ae8",
+    "rights": "official",
+    "id": "2025-01-30-Nsc9xmL5Ae8",
+    "youtubeId": "Nsc9xmL5Ae8",
+    "originalTitle": "[가요대제전 #최애직캠] 라이즈 앤톤 (RIIZE ANTON) – Impossible + Boom Boom Bass | GayoDaejejeon2024 | MBC250130",
+    "cover": "covers/Nsc9xmL5Ae8.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/Nsc9xmL5Ae8/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2025-01-30",
+    "stageDate": "2025-01-30",
+    "publishedKST": "2025-01-30",
+    "type": "stage",
+    "title": "Growl",
+    "song": "Growl",
+    "event": "MBC Gayo Daejejeon 2024",
+    "cam": "个人直拍",
+    "tags": [
+      "Growl",
+      "MBC Gayo Daejejeon 2024",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "MBCkpop",
+      "channel": "https://www.youtube.com/@MBCkpop"
+    },
+    "url": "https://www.youtube.com/watch?v=7OFIDqj5nt4",
+    "rights": "official",
+    "id": "2025-01-30-7OFIDqj5nt4",
+    "youtubeId": "7OFIDqj5nt4",
+    "originalTitle": "[가요대제전] 라이즈 앤톤 – 으르렁 (Growl) 직캠 (원곡: EXO) (RIIZE ANTON Fancam) | Gayo Daejejeon 2024 | MBC250130",
+    "cover": "covers/7OFIDqj5nt4.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/7OFIDqj5nt4/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2025-01-30",
+    "stageDate": "2025-01-30",
+    "publishedKST": "2025-01-30",
+    "type": "stage",
+    "title": "Impossible + Boom Boom Bass",
+    "song": "Impossible + Boom Boom Bass",
+    "event": "MBC Gayo Daejejeon 2024",
+    "cam": "个人直拍",
+    "tags": [
+      "Impossible + Boom Boom Bass",
+      "MBC Gayo Daejejeon 2024",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "MBCkpop",
+      "channel": "https://www.youtube.com/@MBCkpop"
+    },
+    "url": "https://www.youtube.com/watch?v=wgRlHb7oiLk",
+    "rights": "official",
+    "id": "2025-01-30-wgRlHb7oiLk",
+    "youtubeId": "wgRlHb7oiLk",
+    "originalTitle": "[가요대제전] 라이즈 앤톤 – Impossible + Boom Boom Bass 직캠 (RIIZE ANTON Fancam) | GayoDaejejeon2024 | MBC250130",
+    "cover": "covers/wgRlHb7oiLk.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/wgRlHb7oiLk/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2025-01-16",
+    "stageDate": "2025-01-16",
+    "publishedKST": "2025-01-18",
+    "type": "stage",
+    "title": "Hug",
+    "song": "Hug",
+    "event": "M COUNTDOWN",
+    "cam": "入坑直拍",
+    "tags": [
+      "Hug",
+      "M COUNTDOWN",
+      "入坑直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "M2",
+      "channel": "https://www.youtube.com/@MnetM2"
+    },
+    "url": "https://www.youtube.com/watch?v=gPo7RD4NqpY",
+    "rights": "official",
+    "id": "2025-01-16-gPo7RD4NqpY",
+    "youtubeId": "gPo7RD4NqpY",
+    "originalTitle": "[입덕직캠] 라이즈 앤톤 직캠 4K 'Hug' (RIIZE ANTON FanCam) | @MCOUNTDOWN_2025.1.16",
+    "cover": "covers/gPo7RD4NqpY.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/gPo7RD4NqpY/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2025-01-16",
+    "stageDate": "2025-01-16",
+    "publishedKST": "2025-01-16",
+    "type": "stage",
+    "title": "Hug",
+    "song": "Hug",
+    "event": "M COUNTDOWN",
+    "cam": "个人直拍",
+    "tags": [
+      "Hug",
+      "M COUNTDOWN",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "M2",
+      "channel": "https://www.youtube.com/@MnetM2"
+    },
+    "url": "https://www.youtube.com/watch?v=v2geE4kwtww",
+    "rights": "official",
+    "id": "2025-01-16-v2geE4kwtww",
+    "youtubeId": "v2geE4kwtww",
+    "originalTitle": "[MPD직캠] 라이즈 앤톤 직캠 4K 'Hug' (RIIZE ANTON FanCam) | @MCOUNTDOWN_2025.1.16",
+    "cover": "covers/v2geE4kwtww.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/v2geE4kwtww/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2024-12-25",
+    "stageDate": "2024-12-25",
+    "publishedKST": "2024-12-27",
+    "type": "stage",
+    "title": "Intro + Love 119 (Christmas Ver.)",
+    "song": "Intro + Love 119 (Christmas Ver.)",
+    "event": "SBS Gayo Daejeon",
+    "cam": "个人直拍",
+    "tags": [
+      "Intro + Love 119 (Christmas Ver.)",
+      "SBS Gayo Daejeon",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "SBSKPOP ZOOM",
+      "channel": "https://www.youtube.com/@SBSKPOP_ZOOM"
+    },
+    "url": "https://www.youtube.com/watch?v=ZEeOAypKlHY",
+    "rights": "official",
+    "id": "2024-12-25-ZEeOAypKlHY",
+    "youtubeId": "ZEeOAypKlHY",
+    "originalTitle": "[2024 가요대전 4K] 라이즈 앤톤 'INTRO + Love 119 (Christmas Ver.)' (RIIZE ANTON FanCam)│@SBS Gayo Daejeon",
+    "cover": "covers/ZEeOAypKlHY.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/ZEeOAypKlHY/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2024-12-25",
+    "stageDate": "2024-12-25",
+    "publishedKST": "2024-12-26",
+    "type": "stage",
+    "title": "Show Me Your Love",
+    "song": "Show Me Your Love",
+    "event": "SBS Gayo Daejeon",
+    "cam": "个人直拍",
+    "tags": [
+      "Show Me Your Love",
+      "SBS Gayo Daejeon",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "SBSKPOP ZOOM",
+      "channel": "https://www.youtube.com/@SBSKPOP_ZOOM"
+    },
+    "url": "https://www.youtube.com/watch?v=sYjD1gG4Fd4",
+    "rights": "official",
+    "id": "2024-12-25-sYjD1gG4Fd4",
+    "youtubeId": "sYjD1gG4Fd4",
+    "originalTitle": "[2024 가요대전 4K] 앤톤 'Show Me Your Love' (ANTON FanCam) │@SBS Gayo Daejeon 241225",
+    "cover": "covers/sYjD1gG4Fd4.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/sYjD1gG4Fd4/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2024-12-19",
+    "stageDate": "2024-12-19",
+    "publishedKST": "2024-12-19",
+    "type": "stage",
+    "title": "Intro + Impossible",
+    "song": "Intro + Impossible",
+    "event": "Music Bank Global Festival in Japan",
+    "cam": "个人直拍",
+    "tags": [
+      "Intro + Impossible",
+      "Music Bank Global Festival in Japan",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "KBS Kpop",
+      "channel": "https://www.youtube.com/@KBSKpop"
+    },
+    "url": "https://www.youtube.com/watch?v=7UE2psh6MlE",
+    "rights": "official",
+    "id": "2024-12-19-7UE2psh6MlE",
+    "youtubeId": "7UE2psh6MlE",
+    "originalTitle": "[K-Fancam] 라이즈 앤톤 직캠 'Intro + Impossible' (RIIZE ANTON Fancam) @뮤직뱅크 글로벌 페스티벌 241219",
+    "cover": "covers/7UE2psh6MlE.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/7UE2psh6MlE/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2024-12-19",
+    "stageDate": "2024-12-19",
+    "publishedKST": "2024-12-19",
+    "type": "stage",
+    "title": "Love 119",
+    "song": "Love 119",
+    "event": "Music Bank Global Festival in Japan",
+    "cam": "个人直拍",
+    "tags": [
+      "Love 119",
+      "Music Bank Global Festival in Japan",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "KBS Kpop",
+      "channel": "https://www.youtube.com/@KBSKpop"
+    },
+    "url": "https://www.youtube.com/watch?v=8fpP_QZgkio",
+    "rights": "official",
+    "id": "2024-12-19-8fpP_QZgkio",
+    "youtubeId": "8fpP_QZgkio",
+    "originalTitle": "[K-Fancam] 라이즈 앤톤 직캠 'Love 119'(RIIZE ANTON Fancam) @뮤직뱅크 글로벌 페스티벌 241219",
+    "cover": "covers/8fpP_QZgkio.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/8fpP_QZgkio/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2024-12-19",
+    "stageDate": "2024-12-19",
+    "publishedKST": "2024-12-19",
+    "type": "stage",
+    "title": "Lucky",
+    "song": "Lucky",
+    "event": "Music Bank Global Festival in Japan",
+    "cam": "个人直拍",
+    "tags": [
+      "Lucky",
+      "Music Bank Global Festival in Japan",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "KBS Kpop",
+      "channel": "https://www.youtube.com/@KBSKpop"
     },
     "url": "https://www.youtube.com/watch?v=5THhnQFNiaE",
     "rights": "official",
-    "id": "2024-12-19-lucky-5THhnQFNiaE"
+    "id": "2024-12-19-lucky-5THhnQFNiaE",
+    "youtubeId": "5THhnQFNiaE",
+    "originalTitle": "[K-Fancam] 라이즈 앤톤 직캠 'Lucky' (RIIZE ANTON Fancam) @뮤직뱅크 글로벌 페스티벌 241219",
+    "cover": "covers/5THhnQFNiaE.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/5THhnQFNiaE/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2024-12-19",
+    "stageDate": "2024-12-19",
+    "publishedKST": "2024-12-19",
+    "type": "stage",
+    "title": "Talk Saxy",
+    "song": "Talk Saxy",
+    "event": "Music Bank Global Festival in Japan",
+    "cam": "个人直拍",
+    "tags": [
+      "Talk Saxy",
+      "Music Bank Global Festival in Japan",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "KBS Kpop",
+      "channel": "https://www.youtube.com/@KBSKpop"
+    },
+    "url": "https://www.youtube.com/watch?v=t56H4yOELjU",
+    "rights": "official",
+    "id": "2024-12-19-t56H4yOELjU",
+    "youtubeId": "t56H4yOELjU",
+    "originalTitle": "[K-Fancam] 라이즈 앤톤 직캠 'Talk Saxy' (RIIZE ANTON Fancam) @뮤직뱅크 글로벌 페스티벌 241219",
+    "cover": "covers/t56H4yOELjU.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/t56H4yOELjU/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2024-12-19",
+    "stageDate": "2024-12-19",
+    "publishedKST": "2024-12-19",
+    "type": "stage",
+    "title": "Boom Boom Bass",
+    "song": "Boom Boom Bass",
+    "event": "Music Bank Global Festival in Japan",
+    "cam": "个人直拍",
+    "tags": [
+      "Boom Boom Bass",
+      "Music Bank Global Festival in Japan",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "KBS Kpop",
+      "channel": "https://www.youtube.com/@KBSKpop"
+    },
+    "url": "https://www.youtube.com/watch?v=5VN6jUxW9V0",
+    "rights": "official",
+    "id": "2024-12-19-5VN6jUxW9V0",
+    "youtubeId": "5VN6jUxW9V0",
+    "originalTitle": "[K-Fancam] 라이즈 앤톤 직캠 'Boom Boom Bass'(RIIZE ANTON Fancam) @뮤직뱅크 글로벌 페스티벌 241219",
+    "cover": "covers/5VN6jUxW9V0.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/5VN6jUxW9V0/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2024-10-18",
+    "stageDate": null,
+    "publishedKST": "2024-10-18",
+    "type": "stage",
+    "title": "Impossible",
+    "song": "Impossible",
+    "event": "KCON Germany",
+    "cam": "竖屏直拍",
+    "tags": [
+      "Impossible",
+      "KCON Germany",
+      "竖屏直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "KCON official",
+      "channel": "https://www.youtube.com/@KCON"
+    },
+    "url": "https://www.youtube.com/watch?v=7RUWEOepRjo",
+    "rights": "official",
+    "id": "2024-10-18-7RUWEOepRjo",
+    "youtubeId": "7RUWEOepRjo",
+    "originalTitle": "ANTON (앤톤) | RIIZE (라이즈) - Impossible | MCOUNTDOWN SERO CAM 🎥 | KCON GERMANY 2024",
+    "cover": "covers/7RUWEOepRjo.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/7RUWEOepRjo/hqdefault.jpg",
+    "preDebut": false
   },
   {
     "date": "2024-07-07",
+    "stageDate": "2024-07-07",
+    "publishedKST": "2024-07-09",
     "type": "stage",
     "title": "Boom Boom Bass",
     "song": "Boom Boom Bass",
-    "event": "SBS Inkigayo",
+    "event": "Inkigayo",
+    "cam": "个人直拍",
     "tags": [
       "Boom Boom Bass",
-      "SBS Inkigayo"
+      "Inkigayo",
+      "个人直拍"
     ],
     "source": {
       "name": "YouTube",
-      "author": "SBSKPOP X INKIGAYO"
+      "author": "SBSKPOP ZOOM",
+      "channel": "https://www.youtube.com/@SBSKPOP_ZOOM"
     },
     "url": "https://www.youtube.com/watch?v=BqrP8J3fEYw",
     "rights": "official",
-    "id": "2024-07-07-boom-boom-bass-BqrP8J3fEYw"
+    "id": "2024-07-07-boom-boom-bass-BqrP8J3fEYw",
+    "youtubeId": "BqrP8J3fEYw",
+    "originalTitle": "[안방1열 직캠4K] 라이즈 앤톤 'Boom Boom Bass' (RIIZE ANTON FanCam) @SBS Inkigayo 240707",
+    "cover": "covers/BqrP8J3fEYw.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/BqrP8J3fEYw/hqdefault.jpg",
+    "preDebut": false
   },
   {
     "date": "2024-07-06",
+    "stageDate": "2024-07-06",
+    "publishedKST": "2024-07-09",
     "type": "stage",
     "title": "Boom Boom Bass",
     "song": "Boom Boom Bass",
     "event": "Show! Music Core",
+    "cam": "最爱直拍",
     "tags": [
       "Boom Boom Bass",
-      "Show! Music Core"
+      "Show! Music Core",
+      "最爱直拍"
     ],
     "source": {
       "name": "YouTube",
-      "author": "MBCkpop"
+      "author": "MBCkpop",
+      "channel": "https://www.youtube.com/@MBCkpop"
     },
     "url": "https://www.youtube.com/watch?v=9Jtr779ZDNA",
     "rights": "official",
-    "id": "2024-07-06-boom-boom-bass-9Jtr779ZDNA"
+    "id": "2024-07-06-boom-boom-bass-9Jtr779ZDNA",
+    "youtubeId": "9Jtr779ZDNA",
+    "originalTitle": "[#최애직캠] RIIZE ANTON (라이즈 앤톤) – Boom Boom Bass | 쇼! 음악중심 | MBC240706방송",
+    "cover": "covers/9Jtr779ZDNA.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/9Jtr779ZDNA/hqdefault.jpg",
+    "preDebut": false
   },
   {
-    "date": "2024-06-30",
-    "type": "stage",
-    "title": "Boom Boom Bass",
-    "song": "Boom Boom Bass",
-    "event": "SBS Inkigayo",
-    "tags": [
-      "Boom Boom Bass",
-      "SBS Inkigayo"
-    ],
-    "source": {
-      "name": "YouTube",
-      "author": "SBSKPOP X INKIGAYO"
-    },
-    "url": "https://www.youtube.com/watch?v=cuOi--vl3U8",
-    "rights": "official",
-    "id": "2024-06-30-boom-boom-bass-cuOi--vl3U8"
-  },
-  {
-    "date": "2024-06-27",
-    "type": "stage",
-    "title": "Boom Boom Bass",
-    "song": "Boom Boom Bass",
-    "event": "M COUNTDOWN",
-    "tags": [
-      "Boom Boom Bass",
-      "M COUNTDOWN"
-    ],
-    "source": {
-      "name": "YouTube",
-      "author": "M2"
-    },
-    "url": "https://www.youtube.com/watch?v=40DJ2bFnDps",
-    "rights": "official",
-    "id": "2024-06-27-boom-boom-bass-40DJ2bFnDps"
-  },
-  {
-    "date": "2024-06-23",
-    "type": "stage",
-    "title": "Boom Boom Bass",
-    "song": "Boom Boom Bass",
-    "event": "SBS Inkigayo",
-    "tags": [
-      "Boom Boom Bass",
-      "SBS Inkigayo"
-    ],
-    "source": {
-      "name": "YouTube",
-      "author": "SBSKPOP X INKIGAYO"
-    },
-    "url": "https://www.youtube.com/watch?v=X29WnDqWVBI",
-    "rights": "official",
-    "id": "2024-06-23-boom-boom-bass-X29WnDqWVBI"
-  },
-  {
-    "date": "2024-06-22",
+    "date": "2024-07-06",
+    "stageDate": "2024-07-06",
+    "publishedKST": "2024-07-06",
     "type": "stage",
     "title": "Boom Boom Bass",
     "song": "Boom Boom Bass",
     "event": "Show! Music Core",
+    "cam": "个人直拍",
     "tags": [
       "Boom Boom Bass",
-      "Show! Music Core"
+      "Show! Music Core",
+      "个人直拍"
     ],
     "source": {
       "name": "YouTube",
-      "author": "MBCkpop"
+      "author": "MBCkpop",
+      "channel": "https://www.youtube.com/@MBCkpop"
+    },
+    "url": "https://www.youtube.com/watch?v=fXVf-l0QuiA",
+    "rights": "official",
+    "id": "2024-07-06-fXVf-l0QuiA",
+    "youtubeId": "fXVf-l0QuiA",
+    "originalTitle": "[#음중직캠] RIIZE ANTON (라이즈 앤톤) - Boom Boom Bass | 쇼! 음악중심 | MBC240706방송",
+    "cover": "covers/fXVf-l0QuiA.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/fXVf-l0QuiA/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2024-06-30",
+    "stageDate": "2024-06-30",
+    "publishedKST": "2024-07-01",
+    "type": "stage",
+    "title": "Boom Boom Bass",
+    "song": "Boom Boom Bass",
+    "event": "Inkigayo",
+    "cam": "个人直拍",
+    "tags": [
+      "Boom Boom Bass",
+      "Inkigayo",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "SBSKPOP ZOOM",
+      "channel": "https://www.youtube.com/@SBSKPOP_ZOOM"
+    },
+    "url": "https://www.youtube.com/watch?v=cuOi--vl3U8",
+    "rights": "official",
+    "id": "2024-06-30-boom-boom-bass-cuOi--vl3U8",
+    "youtubeId": "cuOi--vl3U8",
+    "originalTitle": "[안방1열 직캠4K] 라이즈 앤톤 'Boom Boom Bass' (RIIZE ANTON FanCam) @SBS Inkigayo 240630",
+    "cover": "covers/cuOi--vl3U8.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/cuOi--vl3U8/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2024-06-28",
+    "stageDate": "2024-06-28",
+    "publishedKST": "2024-06-28",
+    "type": "stage",
+    "title": "Boom Boom Bass",
+    "song": "Boom Boom Bass",
+    "event": "Music Bank",
+    "cam": "个人直拍",
+    "tags": [
+      "Boom Boom Bass",
+      "Music Bank",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "KBS Kpop",
+      "channel": "https://www.youtube.com/@KBSKpop"
+    },
+    "url": "https://www.youtube.com/watch?v=uOF2BRBGRPY",
+    "rights": "official",
+    "id": "2024-06-28-uOF2BRBGRPY",
+    "youtubeId": "uOF2BRBGRPY",
+    "originalTitle": "[K-Fancam] 라이즈 앤톤 직캠 'Boom Boom Bass'(RIIZE ANTON Fancam) @뮤직뱅크(Music Bank) 240628",
+    "cover": "covers/uOF2BRBGRPY.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/uOF2BRBGRPY/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2024-06-28",
+    "stageDate": "2024-06-28",
+    "publishedKST": "2024-06-28",
+    "type": "stage",
+    "title": "Boom Boom Bass",
+    "song": "Boom Boom Bass",
+    "event": "Music Bank",
+    "cam": "脸部特写",
+    "tags": [
+      "Boom Boom Bass",
+      "Music Bank",
+      "脸部特写"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "KBS Kpop",
+      "channel": "https://www.youtube.com/@KBSKpop"
+    },
+    "url": "https://www.youtube.com/watch?v=aOOkUNY3ugk",
+    "rights": "official",
+    "id": "2024-06-28-aOOkUNY3ugk",
+    "youtubeId": "aOOkUNY3ugk",
+    "originalTitle": "[얼빡직캠 4K] 라이즈 앤톤 'Boom Boom Bass'(RIIZE ANTON Facecam) @뮤직뱅크(Music Bank) 240628",
+    "cover": "covers/aOOkUNY3ugk.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/aOOkUNY3ugk/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2024-06-27",
+    "stageDate": "2024-06-27",
+    "publishedKST": "2024-06-27",
+    "type": "stage",
+    "title": "Boom Boom Bass",
+    "song": "Boom Boom Bass",
+    "event": "M COUNTDOWN",
+    "cam": "个人直拍",
+    "tags": [
+      "Boom Boom Bass",
+      "M COUNTDOWN",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "M2",
+      "channel": "https://www.youtube.com/@MnetM2"
+    },
+    "url": "https://www.youtube.com/watch?v=40DJ2bFnDps",
+    "rights": "official",
+    "id": "2024-06-27-boom-boom-bass-40DJ2bFnDps",
+    "youtubeId": "40DJ2bFnDps",
+    "originalTitle": "[MPD직캠] 라이즈 앤톤 직캠 4K 'Boom Boom Bass' (RIIZE ANTON FanCam) | @MCOUNTDOWN_2024.6.27",
+    "cover": "covers/40DJ2bFnDps.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/40DJ2bFnDps/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2024-06-26",
+    "stageDate": "2024-06-26",
+    "publishedKST": "2024-06-26",
+    "type": "stage",
+    "title": "Boom Boom Bass",
+    "song": "Boom Boom Bass",
+    "event": "Show Champion",
+    "cam": "个人直拍",
+    "tags": [
+      "Boom Boom Bass",
+      "Show Champion",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "ALL THE K-POP",
+      "channel": "https://www.youtube.com/@ALLTHEKPOP"
+    },
+    "url": "https://www.youtube.com/watch?v=_hGYtiX99g0",
+    "rights": "official",
+    "id": "2024-06-26-_hGYtiX99g0",
+    "youtubeId": "_hGYtiX99g0",
+    "originalTitle": "[쇼챔직캠 4K] RIIZE ANTON(라이즈 앤톤) - Boom Boom Bass | Show Champion | EP.523 | 240626",
+    "cover": "covers/_hGYtiX99g0.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/_hGYtiX99g0/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2024-06-23",
+    "stageDate": "2024-06-23",
+    "publishedKST": "2024-06-23",
+    "type": "stage",
+    "title": "Boom Boom Bass",
+    "song": "Boom Boom Bass",
+    "event": "Inkigayo",
+    "cam": "个人直拍",
+    "tags": [
+      "Boom Boom Bass",
+      "Inkigayo",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "SBSKPOP ZOOM",
+      "channel": "https://www.youtube.com/@SBSKPOP_ZOOM"
+    },
+    "url": "https://www.youtube.com/watch?v=X29WnDqWVBI",
+    "rights": "official",
+    "id": "2024-06-23-boom-boom-bass-X29WnDqWVBI",
+    "youtubeId": "X29WnDqWVBI",
+    "originalTitle": "[안방1열 직캠4K] 라이즈 앤톤 'Boom Boom Bass' (RIIZE ANTON FanCam) @SBS Inkigayo 240623",
+    "cover": "covers/X29WnDqWVBI.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/X29WnDqWVBI/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2024-06-22",
+    "stageDate": "2024-06-22",
+    "publishedKST": "2024-06-24",
+    "type": "stage",
+    "title": "Boom Boom Bass",
+    "song": "Boom Boom Bass",
+    "event": "Show! Music Core",
+    "cam": "最爱直拍",
+    "tags": [
+      "Boom Boom Bass",
+      "Show! Music Core",
+      "最爱直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "MBCkpop",
+      "channel": "https://www.youtube.com/@MBCkpop"
     },
     "url": "https://www.youtube.com/watch?v=QiRNwY_OO6Q",
     "rights": "official",
-    "id": "2024-06-22-boom-boom-bass-QiRNwY_OO6Q"
+    "id": "2024-06-22-boom-boom-bass-QiRNwY_OO6Q",
+    "youtubeId": "QiRNwY_OO6Q",
+    "originalTitle": "[#최애직캠] RIIZE ANTON (라이즈 앤톤) – Boom Boom Bass | 쇼! 음악중심 | MBC240622방송",
+    "cover": "covers/QiRNwY_OO6Q.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/QiRNwY_OO6Q/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2024-06-22",
+    "stageDate": "2024-06-22",
+    "publishedKST": "2024-06-22",
+    "type": "stage",
+    "title": "Boom Boom Bass",
+    "song": "Boom Boom Bass",
+    "event": "Show! Music Core",
+    "cam": "个人直拍",
+    "tags": [
+      "Boom Boom Bass",
+      "Show! Music Core",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "MBCkpop",
+      "channel": "https://www.youtube.com/@MBCkpop"
+    },
+    "url": "https://www.youtube.com/watch?v=JgzOaSqOH9M",
+    "rights": "official",
+    "id": "2024-06-22-JgzOaSqOH9M",
+    "youtubeId": "JgzOaSqOH9M",
+    "originalTitle": "[#음중직캠] RIIZE ANTON (라이즈 앤톤) - Boom Boom Bass | 쇼! 음악중심 | MBC240622방송",
+    "cover": "covers/JgzOaSqOH9M.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/JgzOaSqOH9M/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2024-06-21",
+    "stageDate": "2024-06-21",
+    "publishedKST": "2024-06-21",
+    "type": "stage",
+    "title": "Boom Boom Bass",
+    "song": "Boom Boom Bass",
+    "event": "Music Bank",
+    "cam": "个人直拍",
+    "tags": [
+      "Boom Boom Bass",
+      "Music Bank",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "KBS Kpop",
+      "channel": "https://www.youtube.com/@KBSKpop"
+    },
+    "url": "https://www.youtube.com/watch?v=KP6N6kW_j-I",
+    "rights": "official",
+    "id": "2024-06-21-KP6N6kW_j-I",
+    "youtubeId": "KP6N6kW_j-I",
+    "originalTitle": "[K-Fancam] 라이즈 앤톤 직캠 'Boom Boom Bass'(RIIZE ANTON Fancam) @뮤직뱅크(Music Bank) 240621",
+    "cover": "covers/KP6N6kW_j-I.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/KP6N6kW_j-I/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2024-06-21",
+    "stageDate": "2024-06-21",
+    "publishedKST": "2024-06-21",
+    "type": "stage",
+    "title": "Boom Boom Bass",
+    "song": "Boom Boom Bass",
+    "event": "Music Bank",
+    "cam": "脸部特写",
+    "tags": [
+      "Boom Boom Bass",
+      "Music Bank",
+      "脸部特写"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "KBS Kpop",
+      "channel": "https://www.youtube.com/@KBSKpop"
+    },
+    "url": "https://www.youtube.com/watch?v=s3XmHPkz0QY",
+    "rights": "official",
+    "id": "2024-06-21-s3XmHPkz0QY",
+    "youtubeId": "s3XmHPkz0QY",
+    "originalTitle": "[얼빡직캠 4K] 라이즈 앤톤 'Boom Boom Bass'(RIIZE ANTON Facecam) @뮤직뱅크(Music Bank) 240621",
+    "cover": "covers/s3XmHPkz0QY.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/s3XmHPkz0QY/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2024-06-21",
+    "stageDate": null,
+    "publishedKST": "2024-06-21",
+    "type": "stage",
+    "title": "Boom Boom Bass",
+    "song": "Boom Boom Bass",
+    "event": "Performance37",
+    "cam": "FanCam37",
+    "tags": [
+      "Boom Boom Bass",
+      "Performance37",
+      "FanCam37"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "M2",
+      "channel": "https://www.youtube.com/@MnetM2"
+    },
+    "url": "https://www.youtube.com/watch?v=iDgpXALU8Q4",
+    "rights": "official",
+    "id": "2024-06-21-iDgpXALU8Q4",
+    "youtubeId": "iDgpXALU8Q4",
+    "originalTitle": "[FanCam37] RIIZE ANTON(앤톤) 직캠 'Boom Boom Bass' | Performance37 (4K)",
+    "cover": "covers/iDgpXALU8Q4.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/iDgpXALU8Q4/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2024-06-20",
+    "stageDate": "2024-06-20",
+    "publishedKST": "2024-06-22",
+    "type": "stage",
+    "title": "Boom Boom Bass",
+    "song": "Boom Boom Bass",
+    "event": "M COUNTDOWN",
+    "cam": "入坑直拍",
+    "tags": [
+      "Boom Boom Bass",
+      "M COUNTDOWN",
+      "入坑直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "M2",
+      "channel": "https://www.youtube.com/@MnetM2"
+    },
+    "url": "https://www.youtube.com/watch?v=86Grzvfn1j4",
+    "rights": "official",
+    "id": "2024-06-20-86Grzvfn1j4",
+    "youtubeId": "86Grzvfn1j4",
+    "originalTitle": "[입덕직캠] 라이즈 앤톤 직캠 4K 'Boom Boom Bass' (RIIZE ANTON FanCam) | @MCOUNTDOWN_2024.6.20",
+    "cover": "covers/86Grzvfn1j4.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/86Grzvfn1j4/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2024-06-20",
+    "stageDate": "2024-06-20",
+    "publishedKST": "2024-06-20",
+    "type": "stage",
+    "title": "Boom Boom Bass",
+    "song": "Boom Boom Bass",
+    "event": "M COUNTDOWN",
+    "cam": "个人直拍",
+    "tags": [
+      "Boom Boom Bass",
+      "M COUNTDOWN",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "M2",
+      "channel": "https://www.youtube.com/@MnetM2"
+    },
+    "url": "https://www.youtube.com/watch?v=l1LSqmUZ1JM",
+    "rights": "official",
+    "id": "2024-06-20-l1LSqmUZ1JM",
+    "youtubeId": "l1LSqmUZ1JM",
+    "originalTitle": "[MPD직캠] 라이즈 앤톤 직캠 4K 'Boom Boom Bass' (RIIZE ANTON FanCam) | @MCOUNTDOWN_2024.6.20",
+    "cover": "covers/l1LSqmUZ1JM.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/l1LSqmUZ1JM/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2024-04-27",
+    "stageDate": "2024-04-27",
+    "publishedKST": "2024-04-30",
+    "type": "stage",
+    "title": "Impossible",
+    "song": "Impossible",
+    "event": "Show! Music Core",
+    "cam": "最爱直拍",
+    "tags": [
+      "Impossible",
+      "Show! Music Core",
+      "最爱直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "MBCkpop",
+      "channel": "https://www.youtube.com/@MBCkpop"
+    },
+    "url": "https://www.youtube.com/watch?v=NxA8eKURK_Y",
+    "rights": "official",
+    "id": "2024-04-27-NxA8eKURK_Y",
+    "youtubeId": "NxA8eKURK_Y",
+    "originalTitle": "[#최애직캠] RIIZE ANTON (라이즈 앤톤) – Impossible | Show! MusicCore | MBC240427방송",
+    "cover": "covers/NxA8eKURK_Y.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/NxA8eKURK_Y/hqdefault.jpg",
+    "preDebut": false
   },
   {
     "date": "2024-04-26",
+    "stageDate": "2024-04-26",
+    "publishedKST": "2024-04-26",
     "type": "stage",
     "title": "Impossible",
     "song": "Impossible",
     "event": "Music Bank",
+    "cam": "个人直拍",
     "tags": [
       "Impossible",
-      "Music Bank"
+      "Music Bank",
+      "个人直拍"
     ],
     "source": {
       "name": "YouTube",
-      "author": "KBS Kpop"
+      "author": "KBS Kpop",
+      "channel": "https://www.youtube.com/@KBSKpop"
     },
     "url": "https://www.youtube.com/watch?v=ZfhZWTEuDr4",
     "rights": "official",
-    "id": "2024-04-26-impossible-ZfhZWTEuDr4"
+    "id": "2024-04-26-impossible-ZfhZWTEuDr4",
+    "youtubeId": "ZfhZWTEuDr4",
+    "originalTitle": "[K-Fancam] 라이즈 앤톤 직캠 'Impossible'(RIIZE ANTON Fancam) @뮤직뱅크(Music Bank)) 240426",
+    "cover": "covers/ZfhZWTEuDr4.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/ZfhZWTEuDr4/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2024-04-26",
+    "stageDate": "2024-04-26",
+    "publishedKST": "2024-04-26",
+    "type": "stage",
+    "title": "Impossible",
+    "song": "Impossible",
+    "event": "Music Bank",
+    "cam": "脸部特写",
+    "tags": [
+      "Impossible",
+      "Music Bank",
+      "脸部特写"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "KBS Kpop",
+      "channel": "https://www.youtube.com/@KBSKpop"
+    },
+    "url": "https://www.youtube.com/watch?v=HEBf6qhe9dU",
+    "rights": "official",
+    "id": "2024-04-26-HEBf6qhe9dU",
+    "youtubeId": "HEBf6qhe9dU",
+    "originalTitle": "[얼빡직캠 4K] 라이즈 앤톤 'Impossible'(RIIZE ANTON Facecam) @뮤직뱅크(Music Bank) 240426",
+    "cover": "covers/HEBf6qhe9dU.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/HEBf6qhe9dU/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2024-04-25",
+    "stageDate": "2024-04-25",
+    "publishedKST": "2024-04-25",
+    "type": "stage",
+    "title": "Impossible",
+    "song": "Impossible",
+    "event": "M COUNTDOWN",
+    "cam": "个人直拍",
+    "tags": [
+      "Impossible",
+      "M COUNTDOWN",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "M2",
+      "channel": "https://www.youtube.com/@MnetM2"
+    },
+    "url": "https://www.youtube.com/watch?v=IYsnYqEXWv4",
+    "rights": "official",
+    "id": "2024-04-25-IYsnYqEXWv4",
+    "youtubeId": "IYsnYqEXWv4",
+    "originalTitle": "[MPD직캠] 라이즈 앤톤 직캠 4K 'Impossible' (RIIZE ANTON FanCam) | @MCOUNTDOWN_2024.4.25",
+    "cover": "covers/IYsnYqEXWv4.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/IYsnYqEXWv4/hqdefault.jpg",
+    "preDebut": false
   },
   {
     "date": "2024-04-22",
+    "stageDate": null,
+    "publishedKST": "2024-04-22",
     "type": "stage",
     "title": "Impossible",
     "song": "Impossible",
     "event": "STUDIO CHOOM",
+    "cam": "Unfiltered",
     "tags": [
       "Impossible",
-      "STUDIO CHOOM"
+      "STUDIO CHOOM",
+      "Unfiltered"
     ],
     "source": {
       "name": "YouTube",
-      "author": "STUDIO CHOOM"
+      "author": "STUDIO CHOOM [스튜디오 춤]",
+      "channel": "https://www.youtube.com/@STUDIOCHOOM"
     },
     "url": "https://www.youtube.com/watch?v=tBEcerxuXrA",
     "rights": "official",
-    "id": "2024-04-22-impossible-tBEcerxuXrA"
+    "id": "2024-04-22-impossible-tBEcerxuXrA",
+    "youtubeId": "tBEcerxuXrA",
+    "originalTitle": "[UNFILTERED CAM] RIIZE ANTON(앤톤) 'Impossible' 4K | BE ORIGINAL",
+    "cover": "covers/tBEcerxuXrA.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/tBEcerxuXrA/hqdefault.jpg",
+    "preDebut": false
   },
   {
     "date": "2024-04-21",
+    "stageDate": "2024-04-21",
+    "publishedKST": "2024-04-22",
     "type": "stage",
     "title": "Impossible",
     "song": "Impossible",
-    "event": "SBS Inkigayo",
+    "event": "Inkigayo",
+    "cam": "脸部特写",
     "tags": [
       "Impossible",
-      "SBS Inkigayo"
+      "Inkigayo",
+      "脸部特写"
     ],
     "source": {
       "name": "YouTube",
-      "author": "SBSKPOP X INKIGAYO"
+      "author": "SBSKPOP ZOOM",
+      "channel": "https://www.youtube.com/@SBSKPOP_ZOOM"
     },
     "url": "https://www.youtube.com/watch?v=Vy7zdEGfAjY",
     "rights": "official",
-    "id": "2024-04-21-impossible-Vy7zdEGfAjY"
+    "id": "2024-04-21-impossible-Vy7zdEGfAjY",
+    "youtubeId": "Vy7zdEGfAjY",
+    "originalTitle": "[페이스캠4K] 라이즈 앤톤 'Impossible' (RIIZE ANTON FaceCam) @SBS Inkigayo 240421",
+    "cover": "covers/Vy7zdEGfAjY.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/Vy7zdEGfAjY/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2024-04-21",
+    "stageDate": "2024-04-21",
+    "publishedKST": "2024-04-21",
+    "type": "stage",
+    "title": "Impossible",
+    "song": "Impossible",
+    "event": "Inkigayo",
+    "cam": "个人直拍",
+    "tags": [
+      "Impossible",
+      "Inkigayo",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "SBSKPOP ZOOM",
+      "channel": "https://www.youtube.com/@SBSKPOP_ZOOM"
+    },
+    "url": "https://www.youtube.com/watch?v=dGwcDcuFY1c",
+    "rights": "official",
+    "id": "2024-04-21-dGwcDcuFY1c",
+    "youtubeId": "dGwcDcuFY1c",
+    "originalTitle": "[안방1열 직캠4K] 라이즈 앤톤 'Impossible' (RIIZE ANTON FanCam) @SBS Inkigayo 240421",
+    "cover": "covers/dGwcDcuFY1c.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/dGwcDcuFY1c/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2024-04-20",
+    "stageDate": "2024-04-20",
+    "publishedKST": "2024-04-20",
+    "type": "stage",
+    "title": "Impossible",
+    "song": "Impossible",
+    "event": "Show! Music Core",
+    "cam": "最爱直拍",
+    "tags": [
+      "Impossible",
+      "Show! Music Core",
+      "最爱直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "MBCkpop",
+      "channel": "https://www.youtube.com/@MBCkpop"
+    },
+    "url": "https://www.youtube.com/watch?v=NcA9Rn9AAJo",
+    "rights": "official",
+    "id": "2024-04-20-NcA9Rn9AAJo",
+    "youtubeId": "NcA9Rn9AAJo",
+    "originalTitle": "[#최애직캠]  RIIZE ANTON (라이즈 앤톤) – Impossible | Show! MusicCore | MBC240420방송",
+    "cover": "covers/NcA9Rn9AAJo.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/NcA9Rn9AAJo/hqdefault.jpg",
+    "preDebut": false
   },
   {
     "date": "2024-04-18",
+    "stageDate": "2024-04-18",
+    "publishedKST": "2024-04-18",
     "type": "stage",
     "title": "Impossible",
     "song": "Impossible",
     "event": "M COUNTDOWN",
+    "cam": "个人直拍",
     "tags": [
       "Impossible",
-      "M COUNTDOWN"
+      "M COUNTDOWN",
+      "个人直拍"
     ],
     "source": {
       "name": "YouTube",
-      "author": "M2"
+      "author": "M2",
+      "channel": "https://www.youtube.com/@MnetM2"
     },
     "url": "https://www.youtube.com/watch?v=XNgW7sAAHgw",
     "rights": "official",
-    "id": "2024-04-18-impossible-XNgW7sAAHgw"
+    "id": "2024-04-18-impossible-XNgW7sAAHgw",
+    "youtubeId": "XNgW7sAAHgw",
+    "originalTitle": "[MPD직캠] 라이즈 앤톤 직캠 4K 'Impossible' (RIIZE ANTON FanCam) | @MCOUNTDOWN_2024.4.18",
+    "cover": "covers/XNgW7sAAHgw.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/XNgW7sAAHgw/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2024-01-20",
+    "stageDate": "2024-01-20",
+    "publishedKST": "2024-01-20",
+    "type": "stage",
+    "title": "Love 119",
+    "song": "Love 119",
+    "event": "Show! Music Core",
+    "cam": "个人直拍",
+    "tags": [
+      "Love 119",
+      "Show! Music Core",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "MBCkpop",
+      "channel": "https://www.youtube.com/@MBCkpop"
+    },
+    "url": "https://www.youtube.com/watch?v=ZcQPBWcTki8",
+    "rights": "official",
+    "id": "2024-01-20-ZcQPBWcTki8",
+    "youtubeId": "ZcQPBWcTki8",
+    "originalTitle": "[예능연구소] RIIZE ANTON – Love 119 (라이즈 앤톤 - 러브 119) FanCam | Show! MusicCore | MBC240120방송",
+    "cover": "covers/ZcQPBWcTki8.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/ZcQPBWcTki8/hqdefault.jpg",
+    "preDebut": false
   },
   {
     "date": "2024-01-18",
+    "stageDate": "2024-01-18",
+    "publishedKST": "2024-01-20",
     "type": "stage",
     "title": "Love 119",
     "song": "Love 119",
     "event": "M COUNTDOWN",
+    "cam": "入坑直拍",
     "tags": [
       "Love 119",
-      "M COUNTDOWN"
+      "M COUNTDOWN",
+      "入坑直拍"
     ],
     "source": {
       "name": "YouTube",
-      "author": "M2"
+      "author": "M2",
+      "channel": "https://www.youtube.com/@MnetM2"
+    },
+    "url": "https://www.youtube.com/watch?v=_j_x93bxwYE",
+    "rights": "official",
+    "id": "2024-01-18-_j_x93bxwYE",
+    "youtubeId": "_j_x93bxwYE",
+    "originalTitle": "[입덕직캠] 라이즈 앤톤 직캠 4K 'Love 119' (RIIZE ANTON FanCam) | @MCOUNTDOWN_2024.1.18",
+    "cover": "covers/_j_x93bxwYE.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/_j_x93bxwYE/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2024-01-18",
+    "stageDate": "2024-01-18",
+    "publishedKST": "2024-01-18",
+    "type": "stage",
+    "title": "Love 119",
+    "song": "Love 119",
+    "event": "M COUNTDOWN",
+    "cam": "个人直拍",
+    "tags": [
+      "Love 119",
+      "M COUNTDOWN",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "M2",
+      "channel": "https://www.youtube.com/@MnetM2"
     },
     "url": "https://www.youtube.com/watch?v=Q-MZ3Aju1gI",
     "rights": "official",
-    "id": "2024-01-18-love-119-Q-MZ3Aju1gI"
+    "id": "2024-01-18-love-119-Q-MZ3Aju1gI",
+    "youtubeId": "Q-MZ3Aju1gI",
+    "originalTitle": "[MPD직캠] 라이즈 앤톤 직캠 4K 'Love 119' (RIIZE ANTON FanCam) | @MCOUNTDOWN_2024.1.18",
+    "cover": "covers/Q-MZ3Aju1gI.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/Q-MZ3Aju1gI/hqdefault.jpg",
+    "preDebut": false
   },
   {
     "date": "2024-01-14",
+    "stageDate": "2024-01-14",
+    "publishedKST": "2024-01-16",
     "type": "stage",
     "title": "Love 119",
     "song": "Love 119",
-    "event": "SBS Inkigayo",
+    "event": "Inkigayo",
+    "cam": "脸部特写",
     "tags": [
       "Love 119",
-      "SBS Inkigayo"
+      "Inkigayo",
+      "脸部特写"
     ],
     "source": {
       "name": "YouTube",
-      "author": "SBSKPOP X INKIGAYO"
+      "author": "SBSKPOP ZOOM",
+      "channel": "https://www.youtube.com/@SBSKPOP_ZOOM"
+    },
+    "url": "https://www.youtube.com/watch?v=CO6PGuDNUtU",
+    "rights": "official",
+    "id": "2024-01-14-CO6PGuDNUtU",
+    "youtubeId": "CO6PGuDNUtU",
+    "originalTitle": "[페이스캠4K] 라이즈 앤톤 'Love 119' (RIIZE ANTON FaceCam) @SBS Inkigayo 240114",
+    "cover": "covers/CO6PGuDNUtU.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/CO6PGuDNUtU/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2024-01-14",
+    "stageDate": "2024-01-14",
+    "publishedKST": "2024-01-15",
+    "type": "stage",
+    "title": "Love 119",
+    "song": "Love 119",
+    "event": "Inkigayo",
+    "cam": "个人直拍",
+    "tags": [
+      "Love 119",
+      "Inkigayo",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "SBSKPOP ZOOM",
+      "channel": "https://www.youtube.com/@SBSKPOP_ZOOM"
     },
     "url": "https://www.youtube.com/watch?v=cdFAgUucaiI",
     "rights": "official",
-    "id": "2024-01-14-love-119-cdFAgUucaiI"
+    "id": "2024-01-14-love-119-cdFAgUucaiI",
+    "youtubeId": "cdFAgUucaiI",
+    "originalTitle": "[안방1열 직캠4K] 라이즈 앤톤 'Love 119' (RIIZE ANTON FanCam) @SBS Inkigayo 240114",
+    "cover": "covers/cdFAgUucaiI.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/cdFAgUucaiI/hqdefault.jpg",
+    "preDebut": false
   },
   {
-    "date": "2024-01-11",
+    "date": "2024-01-13",
+    "stageDate": "2024-01-13",
+    "publishedKST": "2024-01-15",
     "type": "stage",
     "title": "Love 119",
     "song": "Love 119",
-    "event": "M COUNTDOWN",
+    "event": "Show! Music Core",
+    "cam": "最爱直拍",
     "tags": [
       "Love 119",
-      "M COUNTDOWN"
+      "Show! Music Core",
+      "最爱直拍"
     ],
     "source": {
       "name": "YouTube",
-      "author": "M2"
+      "author": "MBCkpop",
+      "channel": "https://www.youtube.com/@MBCkpop"
     },
-    "url": "https://www.youtube.com/watch?v=v48LR8sn7bo",
+    "url": "https://www.youtube.com/watch?v=Xw6hsXwYPP4",
     "rights": "official",
-    "id": "2024-01-11-love-119-v48LR8sn7bo"
+    "id": "2024-01-13-Xw6hsXwYPP4",
+    "youtubeId": "Xw6hsXwYPP4",
+    "originalTitle": "[#최애직캠] RIIZE ANTON - Love 119(라이즈 앤톤 - 러브 119) Close-up Cam | Show! MusicCore | MBC240113방송",
+    "cover": "covers/Xw6hsXwYPP4.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/Xw6hsXwYPP4/hqdefault.jpg",
+    "preDebut": false
   },
   {
-    "date": "2024-01-05",
+    "date": "2024-01-13",
+    "stageDate": "2024-01-13",
+    "publishedKST": "2024-01-13",
+    "type": "stage",
+    "title": "Love 119",
+    "song": "Love 119",
+    "event": "Show! Music Core",
+    "cam": "个人直拍",
+    "tags": [
+      "Love 119",
+      "Show! Music Core",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "MBCkpop",
+      "channel": "https://www.youtube.com/@MBCkpop"
+    },
+    "url": "https://www.youtube.com/watch?v=teM677Ko2J4",
+    "rights": "official",
+    "id": "2024-01-13-teM677Ko2J4",
+    "youtubeId": "teM677Ko2J4",
+    "originalTitle": "[예능연구소] RIIZE ANTON – Love 119(라이즈 앤톤 - 러브 119) FanCam | Show! MusicCore | MBC240113방송",
+    "cover": "covers/teM677Ko2J4.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/teM677Ko2J4/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2024-01-12",
+    "stageDate": "2024-01-12",
+    "publishedKST": "2024-01-12",
     "type": "stage",
     "title": "Love 119",
     "song": "Love 119",
     "event": "Music Bank",
+    "cam": "个人直拍",
     "tags": [
       "Love 119",
-      "Music Bank"
+      "Music Bank",
+      "个人直拍"
     ],
     "source": {
       "name": "YouTube",
-      "author": "KBS Kpop"
+      "author": "KBS Kpop",
+      "channel": "https://www.youtube.com/@KBSKpop"
+    },
+    "url": "https://www.youtube.com/watch?v=HbJ94NBHse0",
+    "rights": "official",
+    "id": "2024-01-12-HbJ94NBHse0",
+    "youtubeId": "HbJ94NBHse0",
+    "originalTitle": "[K-Fancam] 라이즈 앤톤 직캠 'Love 119'(RIIZE ANTON Fancam) @뮤직뱅크(Music Bank) 240112",
+    "cover": "covers/HbJ94NBHse0.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/HbJ94NBHse0/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2024-01-12",
+    "stageDate": "2024-01-12",
+    "publishedKST": "2024-01-12",
+    "type": "stage",
+    "title": "Love 119",
+    "song": "Love 119",
+    "event": "Music Bank",
+    "cam": "脸部特写",
+    "tags": [
+      "Love 119",
+      "Music Bank",
+      "脸部特写"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "KBS Kpop",
+      "channel": "https://www.youtube.com/@KBSKpop"
+    },
+    "url": "https://www.youtube.com/watch?v=Xd2DmI0SgN8",
+    "rights": "official",
+    "id": "2024-01-12-Xd2DmI0SgN8",
+    "youtubeId": "Xd2DmI0SgN8",
+    "originalTitle": "[얼빡직캠 4K] 라이즈 앤톤 'Love 119'(RIIZE ANTON Facecam) @뮤직뱅크(Music Bank) 240112",
+    "cover": "covers/Xd2DmI0SgN8.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/Xd2DmI0SgN8/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2024-01-11",
+    "stageDate": "2024-01-11",
+    "publishedKST": "2024-01-13",
+    "type": "stage",
+    "title": "Love 119",
+    "song": "Love 119",
+    "event": "M COUNTDOWN",
+    "cam": "入坑直拍",
+    "tags": [
+      "Love 119",
+      "M COUNTDOWN",
+      "入坑直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "M2",
+      "channel": "https://www.youtube.com/@MnetM2"
+    },
+    "url": "https://www.youtube.com/watch?v=OTrXF2qguqU",
+    "rights": "official",
+    "id": "2024-01-11-OTrXF2qguqU",
+    "youtubeId": "OTrXF2qguqU",
+    "originalTitle": "[입덕직캠] 라이즈 앤톤 직캠 4K 'Love 119' (RIIZE ANTON FanCam) | @MCOUNTDOWN_2024.1.11",
+    "cover": "covers/OTrXF2qguqU.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/OTrXF2qguqU/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2024-01-11",
+    "stageDate": "2024-01-11",
+    "publishedKST": "2024-01-11",
+    "type": "stage",
+    "title": "Love 119",
+    "song": "Love 119",
+    "event": "M COUNTDOWN",
+    "cam": "个人直拍",
+    "tags": [
+      "Love 119",
+      "M COUNTDOWN",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "M2",
+      "channel": "https://www.youtube.com/@MnetM2"
+    },
+    "url": "https://www.youtube.com/watch?v=v48LR8sn7bo",
+    "rights": "official",
+    "id": "2024-01-11-love-119-v48LR8sn7bo",
+    "youtubeId": "v48LR8sn7bo",
+    "originalTitle": "[MPD직캠] 라이즈 앤톤 직캠 4K 'Love 119' (RIIZE ANTON FanCam) | @MCOUNTDOWN_2024.1.11",
+    "cover": "covers/v48LR8sn7bo.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/v48LR8sn7bo/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2024-01-07",
+    "stageDate": "2024-01-07",
+    "publishedKST": "2024-01-08",
+    "type": "stage",
+    "title": "Love 119",
+    "song": "Love 119",
+    "event": "Inkigayo",
+    "cam": "脸部特写",
+    "tags": [
+      "Love 119",
+      "Inkigayo",
+      "脸部特写"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "SBSKPOP ZOOM",
+      "channel": "https://www.youtube.com/@SBSKPOP_ZOOM"
+    },
+    "url": "https://www.youtube.com/watch?v=mnNiaLsdtbo",
+    "rights": "official",
+    "id": "2024-01-07-mnNiaLsdtbo",
+    "youtubeId": "mnNiaLsdtbo",
+    "originalTitle": "[페이스캠4K] 라이즈 앤톤 'Love 119' (RIIZE ANTON FaceCam) @SBS Inkigayo 240107",
+    "cover": "covers/mnNiaLsdtbo.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/mnNiaLsdtbo/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2024-01-07",
+    "stageDate": "2024-01-07",
+    "publishedKST": "2024-01-07",
+    "type": "stage",
+    "title": "Love 119",
+    "song": "Love 119",
+    "event": "Inkigayo",
+    "cam": "个人直拍",
+    "tags": [
+      "Love 119",
+      "Inkigayo",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "SBSKPOP ZOOM",
+      "channel": "https://www.youtube.com/@SBSKPOP_ZOOM"
+    },
+    "url": "https://www.youtube.com/watch?v=C1Z626byI3g",
+    "rights": "official",
+    "id": "2024-01-07-C1Z626byI3g",
+    "youtubeId": "C1Z626byI3g",
+    "originalTitle": "[안방1열 직캠4K] 라이즈 앤톤 'Love 119' (RIIZE ANTON FanCam)│@SBS Inkigayo 240107",
+    "cover": "covers/C1Z626byI3g.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/C1Z626byI3g/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2024-01-05",
+    "stageDate": "2024-01-05",
+    "publishedKST": "2024-01-05",
+    "type": "stage",
+    "title": "Love 119",
+    "song": "Love 119",
+    "event": "Music Bank",
+    "cam": "个人直拍",
+    "tags": [
+      "Love 119",
+      "Music Bank",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "KBS Kpop",
+      "channel": "https://www.youtube.com/@KBSKpop"
     },
     "url": "https://www.youtube.com/watch?v=FMWWDe3TZM8",
     "rights": "official",
-    "id": "2024-01-05-love-119"
+    "id": "2024-01-05-love-119",
+    "youtubeId": "FMWWDe3TZM8",
+    "originalTitle": "[K-Fancam] 라이즈 앤톤 직캠 'Love 119'(RIIZE ANTON Fancam) @뮤직뱅크(Music Bank) 240105",
+    "cover": "covers/FMWWDe3TZM8.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/FMWWDe3TZM8/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2024-01-05",
+    "stageDate": "2024-01-05",
+    "publishedKST": "2024-01-05",
+    "type": "stage",
+    "title": "Love 119",
+    "song": "Love 119",
+    "event": "Music Bank",
+    "cam": "脸部特写",
+    "tags": [
+      "Love 119",
+      "Music Bank",
+      "脸部特写"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "KBS Kpop",
+      "channel": "https://www.youtube.com/@KBSKpop"
+    },
+    "url": "https://www.youtube.com/watch?v=yhPmLsMmSqY",
+    "rights": "official",
+    "id": "2024-01-05-yhPmLsMmSqY",
+    "youtubeId": "yhPmLsMmSqY",
+    "originalTitle": "[얼빡직캠 4K] 라이즈 앤톤 'Love 119'(RIIZE ANTON Facecam) @뮤직뱅크(Music Bank) 240105",
+    "cover": "covers/yhPmLsMmSqY.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/yhPmLsMmSqY/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2023-12-31",
+    "stageDate": "2023-12-31",
+    "publishedKST": "2024-01-04",
+    "type": "stage",
+    "title": "Memories + Get A Guitar",
+    "song": "Memories + Get A Guitar",
+    "event": "MBC Gayo Daejejeon 2023",
+    "cam": "个人直拍",
+    "tags": [
+      "Memories + Get A Guitar",
+      "MBC Gayo Daejejeon 2023",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "MBCkpop",
+      "channel": "https://www.youtube.com/@MBCkpop"
+    },
+    "url": "https://www.youtube.com/watch?v=0wXCuafHObw",
+    "rights": "official",
+    "id": "2023-12-31-0wXCuafHObw",
+    "youtubeId": "0wXCuafHObw",
+    "originalTitle": "[가요대제전] RIIZE ANTON–Memories+Get A Guitar(라이즈 앤톤-메모리즈+겟어기타)FanCam | MBC Music Festival | MBC231231방송",
+    "cover": "covers/0wXCuafHObw.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/0wXCuafHObw/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2023-12-31",
+    "stageDate": "2023-12-31",
+    "publishedKST": "2024-01-02",
+    "type": "stage",
+    "title": "Running",
+    "song": "Running",
+    "event": "MBC Gayo Daejejeon 2023",
+    "cam": "个人直拍",
+    "tags": [
+      "Running",
+      "MBC Gayo Daejejeon 2023",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "MBCkpop",
+      "channel": "https://www.youtube.com/@MBCkpop"
+    },
+    "url": "https://www.youtube.com/watch?v=DM4JjyIjIho",
+    "rights": "official",
+    "id": "2023-12-31-DM4JjyIjIho",
+    "youtubeId": "DM4JjyIjIho",
+    "originalTitle": "[가요대제전] Yoonsang X RIIZE ANTON–Running(윤상 X 라이즈 앤톤-달리기) FanCam | MBC Music Festival | MBC231231방송",
+    "cover": "covers/DM4JjyIjIho.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/DM4JjyIjIho/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2023-12-25",
+    "stageDate": "2023-12-25",
+    "publishedKST": "2024-01-02",
+    "type": "stage",
+    "title": "Odd Imagination",
+    "song": "Odd Imagination",
+    "event": "SBS Gayo Daejeon",
+    "cam": "脸部特写",
+    "tags": [
+      "Odd Imagination",
+      "SBS Gayo Daejeon",
+      "脸部特写"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "SBSKPOP ZOOM",
+      "channel": "https://www.youtube.com/@SBSKPOP_ZOOM"
+    },
+    "url": "https://www.youtube.com/watch?v=VHOzrVdzbWo",
+    "rights": "official",
+    "id": "2023-12-25-VHOzrVdzbWo",
+    "youtubeId": "VHOzrVdzbWo",
+    "originalTitle": "[2023 가요대전 페이스캠4K] 라이즈 앤톤 '엉뚱한 상상 (지누)' (RIIZE ANTON'Odd Imagination'FaceCam)│@SBSGayoDaejeon231225",
+    "cover": "covers/VHOzrVdzbWo.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/VHOzrVdzbWo/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2023-12-25",
+    "stageDate": "2023-12-25",
+    "publishedKST": "2024-01-02",
+    "type": "stage",
+    "title": "Jingle Bell",
+    "song": "Jingle Bell",
+    "event": "SBS Gayo Daejeon",
+    "cam": "脸部特写",
+    "tags": [
+      "Jingle Bell",
+      "SBS Gayo Daejeon",
+      "脸部特写"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "SBSKPOP ZOOM",
+      "channel": "https://www.youtube.com/@SBSKPOP_ZOOM"
+    },
+    "url": "https://www.youtube.com/watch?v=SazULMBcUIo",
+    "rights": "official",
+    "id": "2023-12-25-SazULMBcUIo",
+    "youtubeId": "SazULMBcUIo",
+    "originalTitle": "[2023 가요대전 페이스캠4K] 앤톤 'Jingle Bell' (ANTON FaceCam)│@SBS Gayo Daejeon 231225",
+    "cover": "covers/SazULMBcUIo.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/SazULMBcUIo/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2023-12-25",
+    "stageDate": "2023-12-25",
+    "publishedKST": "2023-12-29",
+    "type": "stage",
+    "title": "Get A Guitar + Memories",
+    "song": "Get A Guitar + Memories",
+    "event": "SBS Gayo Daejeon",
+    "cam": "个人直拍",
+    "tags": [
+      "Get A Guitar + Memories",
+      "SBS Gayo Daejeon",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "SBSKPOP ZOOM",
+      "channel": "https://www.youtube.com/@SBSKPOP_ZOOM"
+    },
+    "url": "https://www.youtube.com/watch?v=lJSt1Z9ZGAg",
+    "rights": "official",
+    "id": "2023-12-25-lJSt1Z9ZGAg",
+    "youtubeId": "lJSt1Z9ZGAg",
+    "originalTitle": "[2023 가요대전 4K] 라이즈 앤톤 'Get A Guitar + Memories' (RIIZE ANTON FanCam)│@SBS Gayo Daejeon 231225",
+    "cover": "covers/lJSt1Z9ZGAg.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/lJSt1Z9ZGAg/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2023-12-25",
+    "stageDate": "2023-12-25",
+    "publishedKST": "2023-12-27",
+    "type": "stage",
+    "title": "Miracle",
+    "song": "Miracle",
+    "event": "SBS Gayo Daejeon",
+    "cam": "个人直拍",
+    "tags": [
+      "Miracle",
+      "SBS Gayo Daejeon",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "SBSKPOP ZOOM",
+      "channel": "https://www.youtube.com/@SBSKPOP_ZOOM"
+    },
+    "url": "https://www.youtube.com/watch?v=LtUGOXMjUmw",
+    "rights": "official",
+    "id": "2023-12-25-LtUGOXMjUmw",
+    "youtubeId": "LtUGOXMjUmw",
+    "originalTitle": "[2023 가요대전 4K] 라이즈 앤톤 'Miracle (슈퍼주니어)' (RIIZE ANTON FanCam)│@SBS Gayo Daejeon 231225",
+    "cover": "covers/LtUGOXMjUmw.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/LtUGOXMjUmw/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2023-12-25",
+    "stageDate": "2023-12-25",
+    "publishedKST": "2023-12-26",
+    "type": "stage",
+    "title": "Odd Imagination",
+    "song": "Odd Imagination",
+    "event": "SBS Gayo Daejeon",
+    "cam": "个人直拍",
+    "tags": [
+      "Odd Imagination",
+      "SBS Gayo Daejeon",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "SBSKPOP ZOOM",
+      "channel": "https://www.youtube.com/@SBSKPOP_ZOOM"
+    },
+    "url": "https://www.youtube.com/watch?v=hKFq8I-zA_4",
+    "rights": "official",
+    "id": "2023-12-25-hKFq8I-zA_4",
+    "youtubeId": "hKFq8I-zA_4",
+    "originalTitle": "[2023 가요대전 4K] 라이즈 앤톤 '엉뚱한 상상 (지누)' (RIIZE ANTON 'Odd Imagination' FanCam)│@SBS Gayo Daejeon 231225",
+    "cover": "covers/hKFq8I-zA_4.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/hKFq8I-zA_4/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2023-12-25",
+    "stageDate": "2023-12-25",
+    "publishedKST": "2023-12-26",
+    "type": "stage",
+    "title": "Jingle Bell",
+    "song": "Jingle Bell",
+    "event": "SBS Gayo Daejeon",
+    "cam": "个人直拍",
+    "tags": [
+      "Jingle Bell",
+      "SBS Gayo Daejeon",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "SBSKPOP ZOOM",
+      "channel": "https://www.youtube.com/@SBSKPOP_ZOOM"
+    },
+    "url": "https://www.youtube.com/watch?v=BOLw_wFI268",
+    "rights": "official",
+    "id": "2023-12-25-BOLw_wFI268",
+    "youtubeId": "BOLw_wFI268",
+    "originalTitle": "[2023 가요대전 4K] 앤톤 'Jingle Bell' (ANTON FanCam)│@SBS Gayo Daejeon 231225",
+    "cover": "covers/BOLw_wFI268.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/BOLw_wFI268/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2023-11-29",
+    "stageDate": "2023-11-29",
+    "publishedKST": "2023-12-15",
+    "type": "stage",
+    "title": "Talk Saxy",
+    "song": "Talk Saxy",
+    "event": "2023 MAMA Awards",
+    "cam": "个人直拍",
+    "tags": [
+      "Talk Saxy",
+      "2023 MAMA Awards",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "Mnet K-POP",
+      "channel": "https://www.youtube.com/@Mnet"
+    },
+    "url": "https://www.youtube.com/watch?v=JuyfPxvSzFk",
+    "rights": "official",
+    "id": "2023-11-29-JuyfPxvSzFk",
+    "youtubeId": "JuyfPxvSzFk",
+    "originalTitle": "[#2023MAMA] FANCAM | RIIZE ANTON (앤톤) 'Talk Saxy'",
+    "cover": "covers/JuyfPxvSzFk.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/JuyfPxvSzFk/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2023-11-29",
+    "stageDate": "2023-11-29",
+    "publishedKST": "2023-12-15",
+    "type": "stage",
+    "title": "Siren",
+    "song": "Siren",
+    "event": "2023 MAMA Awards",
+    "cam": "个人直拍",
+    "tags": [
+      "Siren",
+      "2023 MAMA Awards",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "Mnet K-POP",
+      "channel": "https://www.youtube.com/@Mnet"
+    },
+    "url": "https://www.youtube.com/watch?v=KgzXf4RVEI8",
+    "rights": "official",
+    "id": "2023-11-29-KgzXf4RVEI8",
+    "youtubeId": "KgzXf4RVEI8",
+    "originalTitle": "[#2023MAMA] FANCAM | RIIZE ANTON (앤톤) 'Siren'",
+    "cover": "covers/KgzXf4RVEI8.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/KgzXf4RVEI8/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2023-11-28",
+    "stageDate": "2023-11-28",
+    "publishedKST": "2023-12-22",
+    "type": "stage",
+    "title": "Endless Rain",
+    "song": "Endless Rain",
+    "event": "2023 MAMA Awards",
+    "cam": "个人直拍",
+    "tags": [
+      "Endless Rain",
+      "2023 MAMA Awards",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "Mnet K-POP",
+      "channel": "https://www.youtube.com/@Mnet"
+    },
+    "url": "https://www.youtube.com/watch?v=eaCfLb465EU",
+    "rights": "official",
+    "id": "2023-11-28-eaCfLb465EU",
+    "youtubeId": "eaCfLb465EU",
+    "originalTitle": "[#2023MAMA] FANCAM | RIIZE ANTON (앤톤) 'Endless Rain'",
+    "cover": "covers/eaCfLb465EU.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/eaCfLb465EU/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2023-11-28",
+    "stageDate": "2023-11-28",
+    "publishedKST": "2023-12-22",
+    "type": "stage",
+    "title": "Rising Sun",
+    "song": "Rising Sun",
+    "event": "2023 MAMA Awards",
+    "cam": "个人直拍",
+    "tags": [
+      "Rising Sun",
+      "2023 MAMA Awards",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "Mnet K-POP",
+      "channel": "https://www.youtube.com/@Mnet"
+    },
+    "url": "https://www.youtube.com/watch?v=6zHtWscid_o",
+    "rights": "official",
+    "id": "2023-11-28-6zHtWscid_o",
+    "youtubeId": "6zHtWscid_o",
+    "originalTitle": "[#2023MAMA] FANCAM | RIIZE ANTON (앤톤) 'Rising Sun'",
+    "cover": "covers/6zHtWscid_o.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/6zHtWscid_o/hqdefault.jpg",
+    "preDebut": false
   },
   {
     "date": "2023-11-09",
+    "stageDate": "2023-11-09",
+    "publishedKST": "2023-11-12",
     "type": "stage",
     "title": "Talk Saxy",
     "song": "Talk Saxy",
     "event": "M COUNTDOWN",
+    "cam": "入坑直拍",
     "tags": [
       "Talk Saxy",
-      "M COUNTDOWN"
+      "M COUNTDOWN",
+      "入坑直拍"
     ],
     "source": {
       "name": "YouTube",
-      "author": "M2"
+      "author": "M2",
+      "channel": "https://www.youtube.com/@MnetM2"
     },
-    "url": "https://www.youtube.com/watch?v=Imv57LLRy_w",
+    "url": "https://www.youtube.com/watch?v=hwB-Wy4CGc0",
     "rights": "official",
-    "id": "2023-11-09-talk-saxy-Imv57LLRy_w"
+    "id": "2023-11-09-hwB-Wy4CGc0",
+    "youtubeId": "hwB-Wy4CGc0",
+    "originalTitle": "[입덕직캠] 라이즈 앤톤 직캠 4K 'Talk Saxy' (RIIZE ANTON FanCam) | @MCOUNTDOWN_2023.11.9",
+    "cover": "covers/hwB-Wy4CGc0.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/hwB-Wy4CGc0/hqdefault.jpg",
+    "preDebut": false
   },
   {
-    "date": "2023-10-29",
+    "date": "2023-11-09",
+    "stageDate": "2023-11-09",
+    "publishedKST": "2023-11-09",
     "type": "stage",
     "title": "Talk Saxy",
     "song": "Talk Saxy",
-    "event": "SBS Inkigayo",
+    "event": "M COUNTDOWN",
+    "cam": "个人直拍",
     "tags": [
       "Talk Saxy",
-      "SBS Inkigayo"
+      "M COUNTDOWN",
+      "个人直拍"
     ],
     "source": {
       "name": "YouTube",
-      "author": "SBSKPOP X INKIGAYO"
+      "author": "M2",
+      "channel": "https://www.youtube.com/@MnetM2"
+    },
+    "url": "https://www.youtube.com/watch?v=Imv57LLRy_w",
+    "rights": "official",
+    "id": "2023-11-09-talk-saxy-Imv57LLRy_w",
+    "youtubeId": "Imv57LLRy_w",
+    "originalTitle": "[MPD직캠] 라이즈 앤톤 직캠 4K 'Talk Saxy' (RIIZE ANTON FanCam) | @MCOUNTDOWN_2023.11.9",
+    "cover": "covers/Imv57LLRy_w.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/Imv57LLRy_w/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2023-11-05",
+    "stageDate": "2023-11-05",
+    "publishedKST": "2023-11-07",
+    "type": "stage",
+    "title": "Talk Saxy",
+    "song": "Talk Saxy",
+    "event": "Inkigayo",
+    "cam": "脸部特写",
+    "tags": [
+      "Talk Saxy",
+      "Inkigayo",
+      "脸部特写"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "SBSKPOP ZOOM",
+      "channel": "https://www.youtube.com/@SBSKPOP_ZOOM"
+    },
+    "url": "https://www.youtube.com/watch?v=9DlNUoUqYXU",
+    "rights": "official",
+    "id": "2023-11-05-9DlNUoUqYXU",
+    "youtubeId": "9DlNUoUqYXU",
+    "originalTitle": "[페이스캠4K] 라이즈 앤톤 'Talk Saxy' (RIIZE ANTON FaceCam) @SBS Inkigayo 231105",
+    "cover": "covers/9DlNUoUqYXU.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/9DlNUoUqYXU/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2023-11-05",
+    "stageDate": "2023-11-05",
+    "publishedKST": "2023-11-06",
+    "type": "stage",
+    "title": "Talk Saxy",
+    "song": "Talk Saxy",
+    "event": "Inkigayo",
+    "cam": "个人直拍",
+    "tags": [
+      "Talk Saxy",
+      "Inkigayo",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "SBSKPOP ZOOM",
+      "channel": "https://www.youtube.com/@SBSKPOP_ZOOM"
+    },
+    "url": "https://www.youtube.com/watch?v=K0wamxT9bxQ",
+    "rights": "official",
+    "id": "2023-11-05-K0wamxT9bxQ",
+    "youtubeId": "K0wamxT9bxQ",
+    "originalTitle": "[안방1열 직캠4K] 라이즈 앤톤 'Talk Saxy' (RIIZE ANTON FanCam) @SBS Inkigayo 231105",
+    "cover": "covers/K0wamxT9bxQ.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/K0wamxT9bxQ/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2023-11-04",
+    "stageDate": "2023-11-04",
+    "publishedKST": "2023-11-07",
+    "type": "stage",
+    "title": "Talk Saxy",
+    "song": "Talk Saxy",
+    "event": "Show! Music Core",
+    "cam": "最爱直拍",
+    "tags": [
+      "Talk Saxy",
+      "Show! Music Core",
+      "最爱直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "MBCkpop",
+      "channel": "https://www.youtube.com/@MBCkpop"
+    },
+    "url": "https://www.youtube.com/watch?v=U8MpJGibXKs",
+    "rights": "official",
+    "id": "2023-11-04-U8MpJGibXKs",
+    "youtubeId": "U8MpJGibXKs",
+    "originalTitle": "[#최애직캠] RIIZE ANTON - Talk Saxy(라이즈 앤톤 - 토크 색시) Close-up Cam | Show! MusicCore | MBC231104방송",
+    "cover": "covers/U8MpJGibXKs.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/U8MpJGibXKs/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2023-11-04",
+    "stageDate": "2023-11-04",
+    "publishedKST": "2023-11-04",
+    "type": "stage",
+    "title": "Talk Saxy",
+    "song": "Talk Saxy",
+    "event": "Show! Music Core",
+    "cam": "个人直拍",
+    "tags": [
+      "Talk Saxy",
+      "Show! Music Core",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "MBCkpop",
+      "channel": "https://www.youtube.com/@MBCkpop"
+    },
+    "url": "https://www.youtube.com/watch?v=xxQ09IM4lMA",
+    "rights": "official",
+    "id": "2023-11-04-xxQ09IM4lMA",
+    "youtubeId": "xxQ09IM4lMA",
+    "originalTitle": "[예능연구소] RIIZE ANTON – Talk Saxy(라이즈 앤톤 - 토크 색시) FanCam | Show! MusicCore | MBC231104방송",
+    "cover": "covers/xxQ09IM4lMA.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/xxQ09IM4lMA/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2023-11-03",
+    "stageDate": "2023-11-03",
+    "publishedKST": "2023-11-03",
+    "type": "stage",
+    "title": "Talk Saxy",
+    "song": "Talk Saxy",
+    "event": "Music Bank",
+    "cam": "个人直拍",
+    "tags": [
+      "Talk Saxy",
+      "Music Bank",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "KBS Kpop",
+      "channel": "https://www.youtube.com/@KBSKpop"
+    },
+    "url": "https://www.youtube.com/watch?v=quOJjXxUyOw",
+    "rights": "official",
+    "id": "2023-11-03-quOJjXxUyOw",
+    "youtubeId": "quOJjXxUyOw",
+    "originalTitle": "[K-Fancam] 라이즈 앤톤 직캠 'Talk Saxy'(RIIZE ANTON Fancam) @뮤직뱅크(Music Bank) 231103",
+    "cover": "covers/quOJjXxUyOw.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/quOJjXxUyOw/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2023-11-03",
+    "stageDate": "2023-11-03",
+    "publishedKST": "2023-11-03",
+    "type": "stage",
+    "title": "Talk Saxy",
+    "song": "Talk Saxy",
+    "event": "Music Bank",
+    "cam": "脸部特写",
+    "tags": [
+      "Talk Saxy",
+      "Music Bank",
+      "脸部特写"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "KBS Kpop",
+      "channel": "https://www.youtube.com/@KBSKpop"
+    },
+    "url": "https://www.youtube.com/watch?v=ijiYxWSG_ck",
+    "rights": "official",
+    "id": "2023-11-03-ijiYxWSG_ck",
+    "youtubeId": "ijiYxWSG_ck",
+    "originalTitle": "[얼빡직캠 4K] 라이즈 앤톤 'Talk Saxy'(RIIZE ANTON Facecam) @뮤직뱅크(Music Bank) 231103",
+    "cover": "covers/ijiYxWSG_ck.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/ijiYxWSG_ck/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2023-11-01",
+    "stageDate": null,
+    "publishedKST": "2023-11-01",
+    "type": "stage",
+    "title": "Get A Guitar",
+    "song": "Get A Guitar",
+    "event": "KCON Saudi Arabia",
+    "cam": "竖屏直拍",
+    "tags": [
+      "Get A Guitar",
+      "KCON Saudi Arabia",
+      "竖屏直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "KCON official",
+      "channel": "https://www.youtube.com/@KCON"
+    },
+    "url": "https://www.youtube.com/watch?v=oimQmVdIs2A",
+    "rights": "official",
+    "id": "2023-11-01-oimQmVdIs2A",
+    "youtubeId": "oimQmVdIs2A",
+    "originalTitle": "ANTON (앤톤) | RIIZE (라이즈) - Get A Guitar | SERO CAM 🎥 | KCON SAUDI ARABIA 2023",
+    "cover": "covers/oimQmVdIs2A.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/oimQmVdIs2A/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2023-10-30",
+    "stageDate": null,
+    "publishedKST": "2023-10-30",
+    "type": "stage",
+    "title": "Talk Saxy",
+    "song": "Talk Saxy",
+    "event": "Performance37",
+    "cam": "FanCam37",
+    "tags": [
+      "Talk Saxy",
+      "Performance37",
+      "FanCam37"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "M2",
+      "channel": "https://www.youtube.com/@MnetM2"
+    },
+    "url": "https://www.youtube.com/watch?v=RwdGyoKC_aA",
+    "rights": "official",
+    "id": "2023-10-30-RwdGyoKC_aA",
+    "youtubeId": "RwdGyoKC_aA",
+    "originalTitle": "[FanCam37] RIIZE ANTON(앤톤) 직캠 'Talk Saxy' | Performance37 One Shot Ver. (4K)",
+    "cover": "covers/RwdGyoKC_aA.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/RwdGyoKC_aA/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2023-10-29",
+    "stageDate": "2023-10-29",
+    "publishedKST": "2023-10-31",
+    "type": "stage",
+    "title": "Talk Saxy",
+    "song": "Talk Saxy",
+    "event": "Inkigayo",
+    "cam": "脸部特写",
+    "tags": [
+      "Talk Saxy",
+      "Inkigayo",
+      "脸部特写"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "SBSKPOP ZOOM",
+      "channel": "https://www.youtube.com/@SBSKPOP_ZOOM"
+    },
+    "url": "https://www.youtube.com/watch?v=oo1YRhkazmI",
+    "rights": "official",
+    "id": "2023-10-29-oo1YRhkazmI",
+    "youtubeId": "oo1YRhkazmI",
+    "originalTitle": "[페이스캠4K] 라이즈 앤톤 'Talk Saxy' (RIIZE ANTON FaceCam) @SBS Inkigayo 231029",
+    "cover": "covers/oo1YRhkazmI.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/oo1YRhkazmI/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2023-10-29",
+    "stageDate": "2023-10-29",
+    "publishedKST": "2023-10-30",
+    "type": "stage",
+    "title": "Talk Saxy",
+    "song": "Talk Saxy",
+    "event": "Inkigayo",
+    "cam": "个人直拍",
+    "tags": [
+      "Talk Saxy",
+      "Inkigayo",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "SBSKPOP ZOOM",
+      "channel": "https://www.youtube.com/@SBSKPOP_ZOOM"
     },
     "url": "https://www.youtube.com/watch?v=KyNidwjqcqU",
     "rights": "official",
-    "id": "2023-10-29-talk-saxy-KyNidwjqcqU"
+    "id": "2023-10-29-talk-saxy-KyNidwjqcqU",
+    "youtubeId": "KyNidwjqcqU",
+    "originalTitle": "[안방1열 직캠4K] 라이즈 앤톤 'Talk Saxy' (RIIZE ANTON FanCam) @SBS Inkigayo 231029",
+    "cover": "covers/KyNidwjqcqU.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/KyNidwjqcqU/hqdefault.jpg",
+    "preDebut": false
   },
   {
-    "date": "2023-09-10",
+    "date": "2023-10-28",
+    "stageDate": "2023-10-28",
+    "publishedKST": "2023-10-30",
     "type": "stage",
-    "title": "Get A Guitar",
-    "song": "Get A Guitar",
-    "event": "SBS Inkigayo",
+    "title": "Talk Saxy",
+    "song": "Talk Saxy",
+    "event": "Show! Music Core",
+    "cam": "最爱直拍",
     "tags": [
-      "Get A Guitar",
-      "SBS Inkigayo"
+      "Talk Saxy",
+      "Show! Music Core",
+      "最爱直拍"
     ],
     "source": {
       "name": "YouTube",
-      "author": "SBSKPOP X INKIGAYO"
+      "author": "MBCkpop",
+      "channel": "https://www.youtube.com/@MBCkpop"
+    },
+    "url": "https://www.youtube.com/watch?v=O0yAlBv54B4",
+    "rights": "official",
+    "id": "2023-10-28-O0yAlBv54B4",
+    "youtubeId": "O0yAlBv54B4",
+    "originalTitle": "[#최애직캠] RIIZE ANTON - Talk Saxy(라이즈 앤톤 - 토크 색시) Close-up Cam | Show! MusicCore | MBC231028방송",
+    "cover": "covers/O0yAlBv54B4.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/O0yAlBv54B4/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2023-10-28",
+    "stageDate": "2023-10-28",
+    "publishedKST": "2023-10-28",
+    "type": "stage",
+    "title": "Talk Saxy",
+    "song": "Talk Saxy",
+    "event": "Show! Music Core",
+    "cam": "个人直拍",
+    "tags": [
+      "Talk Saxy",
+      "Show! Music Core",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "MBCkpop",
+      "channel": "https://www.youtube.com/@MBCkpop"
+    },
+    "url": "https://www.youtube.com/watch?v=1htsLvLHOqg",
+    "rights": "official",
+    "id": "2023-10-28-1htsLvLHOqg",
+    "youtubeId": "1htsLvLHOqg",
+    "originalTitle": "[예능연구소] RIIZE ANTON – Talk Saxy(라이즈 앤톤 - 토크 색시) FanCam | Show! MusicCore | MBC231028방송",
+    "cover": "covers/1htsLvLHOqg.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/1htsLvLHOqg/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2023-10-27",
+    "stageDate": "2023-10-27",
+    "publishedKST": "2023-10-27",
+    "type": "stage",
+    "title": "Talk Saxy",
+    "song": "Talk Saxy",
+    "event": "Music Bank",
+    "cam": "个人直拍",
+    "tags": [
+      "Talk Saxy",
+      "Music Bank",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "KBS Kpop",
+      "channel": "https://www.youtube.com/@KBSKpop"
+    },
+    "url": "https://www.youtube.com/watch?v=RZ7Mxk9GYHU",
+    "rights": "official",
+    "id": "2023-10-27-RZ7Mxk9GYHU",
+    "youtubeId": "RZ7Mxk9GYHU",
+    "originalTitle": "[K-Fancam] 라이즈 앤톤 직캠 'Talk Saxy'(RIIZE ANTON Fancam) @뮤직뱅크(Music Bank) 231027",
+    "cover": "covers/RZ7Mxk9GYHU.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/RZ7Mxk9GYHU/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2023-10-27",
+    "stageDate": "2023-10-27",
+    "publishedKST": "2023-10-27",
+    "type": "stage",
+    "title": "Talk Saxy",
+    "song": "Talk Saxy",
+    "event": "Music Bank",
+    "cam": "脸部特写",
+    "tags": [
+      "Talk Saxy",
+      "Music Bank",
+      "脸部特写"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "KBS Kpop",
+      "channel": "https://www.youtube.com/@KBSKpop"
+    },
+    "url": "https://www.youtube.com/watch?v=mrQl1cUtjA0",
+    "rights": "official",
+    "id": "2023-10-27-mrQl1cUtjA0",
+    "youtubeId": "mrQl1cUtjA0",
+    "originalTitle": "[얼빡직캠 4K] 라이즈 앤톤 'Talk Saxy'(RIIZE ANTON Facecam) @뮤직뱅크(Music Bank) 231027",
+    "cover": "covers/mrQl1cUtjA0.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/mrQl1cUtjA0/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2023-09-23",
+    "stageDate": "2023-09-23",
+    "publishedKST": "2023-09-25",
+    "type": "stage",
+    "title": "Get A Guitar",
+    "song": "Get A Guitar",
+    "event": "Show! Music Core",
+    "cam": "个人直拍",
+    "tags": [
+      "Get A Guitar",
+      "Show! Music Core",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "MBCkpop",
+      "channel": "https://www.youtube.com/@MBCkpop"
+    },
+    "url": "https://www.youtube.com/watch?v=AOwDnmQC2ZM",
+    "rights": "official",
+    "id": "2023-09-23-AOwDnmQC2ZM",
+    "youtubeId": "AOwDnmQC2ZM",
+    "originalTitle": "[예능연구소] RIIZE ANTON – Get A Guitar(라이즈 앤톤 - 겟 어 기타) FanCam | Show! MusicCore | MBC230923방송",
+    "cover": "covers/AOwDnmQC2ZM.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/AOwDnmQC2ZM/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2023-09-22",
+    "stageDate": "2023-09-22",
+    "publishedKST": "2023-09-22",
+    "type": "stage",
+    "title": "Get A Guitar",
+    "song": "Get A Guitar",
+    "event": "Music Bank",
+    "cam": "个人直拍",
+    "tags": [
+      "Get A Guitar",
+      "Music Bank",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "KBS Kpop",
+      "channel": "https://www.youtube.com/@KBSKpop"
+    },
+    "url": "https://www.youtube.com/watch?v=a2AraeJ_39k",
+    "rights": "official",
+    "id": "2023-09-22-a2AraeJ_39k",
+    "youtubeId": "a2AraeJ_39k",
+    "originalTitle": "[K-Fancam] 라이즈 앤톤 직캠 'Get A Guitar'(RIIZE ANTON Fancam) @뮤직뱅크(Music Bank) 230922",
+    "cover": "covers/a2AraeJ_39k.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/a2AraeJ_39k/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2023-09-22",
+    "stageDate": "2023-09-22",
+    "publishedKST": "2023-09-22",
+    "type": "stage",
+    "title": "Get A Guitar",
+    "song": "Get A Guitar",
+    "event": "Music Bank",
+    "cam": "脸部特写",
+    "tags": [
+      "Get A Guitar",
+      "Music Bank",
+      "脸部特写"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "KBS Kpop",
+      "channel": "https://www.youtube.com/@KBSKpop"
+    },
+    "url": "https://www.youtube.com/watch?v=fnlxmJl-DNk",
+    "rights": "official",
+    "id": "2023-09-22-fnlxmJl-DNk",
+    "youtubeId": "fnlxmJl-DNk",
+    "originalTitle": "[얼빡직캠 4K] 라이즈 앤톤 'Get A Guitar'(RIIZE ANTON Facecam) @뮤직뱅크(Music Bank) 230922",
+    "cover": "covers/fnlxmJl-DNk.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/fnlxmJl-DNk/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2023-09-21",
+    "stageDate": "2023-09-21",
+    "publishedKST": "2023-09-21",
+    "type": "stage",
+    "title": "Get A Guitar",
+    "song": "Get A Guitar",
+    "event": "M COUNTDOWN",
+    "cam": "个人直拍",
+    "tags": [
+      "Get A Guitar",
+      "M COUNTDOWN",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "M2",
+      "channel": "https://www.youtube.com/@MnetM2"
+    },
+    "url": "https://www.youtube.com/watch?v=RfDitCJp8Do",
+    "rights": "official",
+    "id": "2023-09-21-RfDitCJp8Do",
+    "youtubeId": "RfDitCJp8Do",
+    "originalTitle": "[MPD직캠] 라이즈 앤톤 직캠 4K 'Get A Guitar' (RIIZE ANTON FanCam) | @MCOUNTDOWN_2023.9.21",
+    "cover": "covers/RfDitCJp8Do.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/RfDitCJp8Do/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2023-09-20",
+    "stageDate": "2023-09-20",
+    "publishedKST": "2023-09-20",
+    "type": "stage",
+    "title": "Get A Guitar",
+    "song": "Get A Guitar",
+    "event": "Show Champion",
+    "cam": "个人直拍",
+    "tags": [
+      "Get A Guitar",
+      "Show Champion",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "ALL THE K-POP",
+      "channel": "https://www.youtube.com/@ALLTHEKPOP"
+    },
+    "url": "https://www.youtube.com/watch?v=wNGSVxGbtaA",
+    "rights": "official",
+    "id": "2023-09-20-wNGSVxGbtaA",
+    "youtubeId": "wNGSVxGbtaA",
+    "originalTitle": "[쇼챔직캠 4K] RIIZE ANTON - Get A Guitar (라이즈 앤톤 - 겟 어 기타) | Show Champion | EP.492 | 230920",
+    "cover": "covers/wNGSVxGbtaA.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/wNGSVxGbtaA/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2023-09-20",
+    "stageDate": "2023-09-20",
+    "publishedKST": "2023-09-20",
+    "type": "stage",
+    "title": "Get A Guitar",
+    "song": "Get A Guitar",
+    "event": "Show Champion",
+    "cam": "One Pick",
+    "tags": [
+      "Get A Guitar",
+      "Show Champion",
+      "One Pick"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "ALL THE K-POP",
+      "channel": "https://www.youtube.com/@ALLTHEKPOP"
+    },
+    "url": "https://www.youtube.com/watch?v=7CjtDC9mo98",
+    "rights": "official",
+    "id": "2023-09-20-7CjtDC9mo98",
+    "youtubeId": "7CjtDC9mo98",
+    "originalTitle": "[쇼챔 원픽캠 4K] RIIZE ANTON - Get A Guitar (라이즈 앤톤 - 겟 어 기타) | Show Champion | EP.492 | 230920",
+    "cover": "covers/7CjtDC9mo98.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/7CjtDC9mo98/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2023-09-17",
+    "stageDate": "2023-09-17",
+    "publishedKST": "2023-09-19",
+    "type": "stage",
+    "title": "Get A Guitar",
+    "song": "Get A Guitar",
+    "event": "Inkigayo",
+    "cam": "脸部特写",
+    "tags": [
+      "Get A Guitar",
+      "Inkigayo",
+      "脸部特写"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "SBSKPOP ZOOM",
+      "channel": "https://www.youtube.com/@SBSKPOP_ZOOM"
+    },
+    "url": "https://www.youtube.com/watch?v=6i3EvIy19t4",
+    "rights": "official",
+    "id": "2023-09-17-6i3EvIy19t4",
+    "youtubeId": "6i3EvIy19t4",
+    "originalTitle": "[페이스캠4K] 라이즈 앤톤 'Get A Guitar' (RIIZE ANTON FaceCam) @SBS Inkigayo 230917",
+    "cover": "covers/6i3EvIy19t4.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/6i3EvIy19t4/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2023-09-17",
+    "stageDate": "2023-09-17",
+    "publishedKST": "2023-09-18",
+    "type": "stage",
+    "title": "Get A Guitar",
+    "song": "Get A Guitar",
+    "event": "Inkigayo",
+    "cam": "个人直拍",
+    "tags": [
+      "Get A Guitar",
+      "Inkigayo",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "SBSKPOP ZOOM",
+      "channel": "https://www.youtube.com/@SBSKPOP_ZOOM"
+    },
+    "url": "https://www.youtube.com/watch?v=ZafNCmxEK78",
+    "rights": "official",
+    "id": "2023-09-17-ZafNCmxEK78",
+    "youtubeId": "ZafNCmxEK78",
+    "originalTitle": "[안방1열 직캠4K] 라이즈 앤톤 'Get A Guitar' (RIIZE ANTON FanCam) @SBS Inkigayo 230917",
+    "cover": "covers/ZafNCmxEK78.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/ZafNCmxEK78/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2023-09-16",
+    "stageDate": "2023-09-16",
+    "publishedKST": "2023-09-19",
+    "type": "stage",
+    "title": "Get A Guitar",
+    "song": "Get A Guitar",
+    "event": "Show! Music Core",
+    "cam": "最爱直拍",
+    "tags": [
+      "Get A Guitar",
+      "Show! Music Core",
+      "最爱直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "MBCkpop",
+      "channel": "https://www.youtube.com/@MBCkpop"
+    },
+    "url": "https://www.youtube.com/watch?v=5_WlgZIWvv4",
+    "rights": "official",
+    "id": "2023-09-16-5_WlgZIWvv4",
+    "youtubeId": "5_WlgZIWvv4",
+    "originalTitle": "[#최애직캠] RIIZE ANTON - Get A Guitar(라이즈 앤톤 - 겟 어 기타) Close-up Cam | Show! MusicCore | MBC230916방송",
+    "cover": "covers/5_WlgZIWvv4.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/5_WlgZIWvv4/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2023-09-15",
+    "stageDate": "2023-09-15",
+    "publishedKST": "2023-09-15",
+    "type": "stage",
+    "title": "Get A Guitar",
+    "song": "Get A Guitar",
+    "event": "Music Bank",
+    "cam": "个人直拍",
+    "tags": [
+      "Get A Guitar",
+      "Music Bank",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "KBS Kpop",
+      "channel": "https://www.youtube.com/@KBSKpop"
+    },
+    "url": "https://www.youtube.com/watch?v=te9gJ_Igxmw",
+    "rights": "official",
+    "id": "2023-09-15-te9gJ_Igxmw",
+    "youtubeId": "te9gJ_Igxmw",
+    "originalTitle": "[K-Fancam] 라이즈 앤톤 직캠 'Get A Guitar'(RIIZE ANTON Fancam) @뮤직뱅크(Music Bank) 230915",
+    "cover": "covers/te9gJ_Igxmw.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/te9gJ_Igxmw/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2023-09-14",
+    "stageDate": "2023-09-14",
+    "publishedKST": "2023-09-14",
+    "type": "stage",
+    "title": "Get A Guitar",
+    "song": "Get A Guitar",
+    "event": "M COUNTDOWN",
+    "cam": "个人直拍",
+    "tags": [
+      "Get A Guitar",
+      "M COUNTDOWN",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "M2",
+      "channel": "https://www.youtube.com/@MnetM2"
+    },
+    "url": "https://www.youtube.com/watch?v=n7K_pw5exmY",
+    "rights": "official",
+    "id": "2023-09-14-n7K_pw5exmY",
+    "youtubeId": "n7K_pw5exmY",
+    "originalTitle": "[MPD직캠] 라이즈 앤톤 직캠 4K 'Get A Guitar' (RIIZE ANTON FanCam) | @MCOUNTDOWN_2023.9.14",
+    "cover": "covers/n7K_pw5exmY.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/n7K_pw5exmY/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2023-09-10",
+    "stageDate": "2023-09-10",
+    "publishedKST": "2023-09-11",
+    "type": "stage",
+    "title": "Get A Guitar",
+    "song": "Get A Guitar",
+    "event": "Inkigayo",
+    "cam": "脸部特写",
+    "tags": [
+      "Get A Guitar",
+      "Inkigayo",
+      "脸部特写"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "SBSKPOP ZOOM",
+      "channel": "https://www.youtube.com/@SBSKPOP_ZOOM"
     },
     "url": "https://www.youtube.com/watch?v=rbBoObcQO9s",
     "rights": "official",
-    "id": "2023-09-10-get-a-guitar"
+    "id": "2023-09-10-get-a-guitar",
+    "youtubeId": "rbBoObcQO9s",
+    "originalTitle": "[페이스캠4K] 라이즈 앤톤 'Get A Guitar' (RIIZE ANTON FaceCam) @SBS Inkigayo 230910",
+    "cover": "covers/rbBoObcQO9s.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/rbBoObcQO9s/hqdefault.jpg",
+    "preDebut": false
   },
   {
     "date": "2023-09-10",
+    "stageDate": "2023-09-10",
+    "publishedKST": "2023-09-10",
     "type": "stage",
     "title": "Get A Guitar",
     "song": "Get A Guitar",
-    "event": "SBS Inkigayo",
+    "event": "Inkigayo",
+    "cam": "个人直拍",
     "tags": [
       "Get A Guitar",
-      "SBS Inkigayo"
+      "Inkigayo",
+      "个人直拍"
     ],
     "source": {
       "name": "YouTube",
-      "author": "SBSKPOP X INKIGAYO"
+      "author": "SBSKPOP ZOOM",
+      "channel": "https://www.youtube.com/@SBSKPOP_ZOOM"
     },
     "url": "https://www.youtube.com/watch?v=ATftSe9HeGk",
     "rights": "official",
-    "id": "2023-09-10-get-a-guitar-ATftSe9HeGk"
+    "id": "2023-09-10-get-a-guitar-ATftSe9HeGk",
+    "youtubeId": "ATftSe9HeGk",
+    "originalTitle": "[안방1열 직캠4K] 라이즈 앤톤 'Get A Guitar' (RIIZE  ANTON FanCam) @SBS Inkigayo 230910",
+    "cover": "covers/ATftSe9HeGk.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/ATftSe9HeGk/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2023-09-09",
+    "stageDate": "2023-09-09",
+    "publishedKST": "2023-09-11",
+    "type": "stage",
+    "title": "Get A Guitar",
+    "song": "Get A Guitar",
+    "event": "Show! Music Core",
+    "cam": "最爱直拍",
+    "tags": [
+      "Get A Guitar",
+      "Show! Music Core",
+      "最爱直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "MBCkpop",
+      "channel": "https://www.youtube.com/@MBCkpop"
+    },
+    "url": "https://www.youtube.com/watch?v=dgAR2EKA_rY",
+    "rights": "official",
+    "id": "2023-09-09-dgAR2EKA_rY",
+    "youtubeId": "dgAR2EKA_rY",
+    "originalTitle": "[#최애직캠] RIIZE ANTON - Get A Guitar(라이즈 앤톤 - 겟 어 기타) Close-up Cam | Show! MusicCore | MBC230909방송",
+    "cover": "covers/dgAR2EKA_rY.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/dgAR2EKA_rY/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2023-09-09",
+    "stageDate": "2023-09-09",
+    "publishedKST": "2023-09-10",
+    "type": "stage",
+    "title": "Memories",
+    "song": "Memories",
+    "event": "Show! Music Core",
+    "cam": "最爱直拍",
+    "tags": [
+      "Memories",
+      "Show! Music Core",
+      "最爱直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "MBCkpop",
+      "channel": "https://www.youtube.com/@MBCkpop"
+    },
+    "url": "https://www.youtube.com/watch?v=Z__MPbfMlv4",
+    "rights": "official",
+    "id": "2023-09-09-Z__MPbfMlv4",
+    "youtubeId": "Z__MPbfMlv4",
+    "originalTitle": "[#최애직캠] RIIZE ANTON - Memories(라이즈 앤톤 - 메모리즈) Close-up Cam | Show! MusicCore | MBC230909방송",
+    "cover": "covers/Z__MPbfMlv4.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/Z__MPbfMlv4/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2023-09-09",
+    "stageDate": "2023-09-09",
+    "publishedKST": "2023-09-09",
+    "type": "stage",
+    "title": "Get A Guitar",
+    "song": "Get A Guitar",
+    "event": "Show! Music Core",
+    "cam": "个人直拍",
+    "tags": [
+      "Get A Guitar",
+      "Show! Music Core",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "MBCkpop",
+      "channel": "https://www.youtube.com/@MBCkpop"
+    },
+    "url": "https://www.youtube.com/watch?v=oIruOSN_2cM",
+    "rights": "official",
+    "id": "2023-09-09-oIruOSN_2cM",
+    "youtubeId": "oIruOSN_2cM",
+    "originalTitle": "[예능연구소] RIIZE ANTON – Get A Guitar(라이즈 앤톤 - 겟 어 기타) FanCam | Show! MusicCore | MBC230909방송",
+    "cover": "covers/oIruOSN_2cM.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/oIruOSN_2cM/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2023-09-09",
+    "stageDate": "2023-09-09",
+    "publishedKST": "2023-09-09",
+    "type": "stage",
+    "title": "Memories",
+    "song": "Memories",
+    "event": "Show! Music Core",
+    "cam": "个人直拍",
+    "tags": [
+      "Memories",
+      "Show! Music Core",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "MBCkpop",
+      "channel": "https://www.youtube.com/@MBCkpop"
+    },
+    "url": "https://www.youtube.com/watch?v=JNAoIbtZrDc",
+    "rights": "official",
+    "id": "2023-09-09-JNAoIbtZrDc",
+    "youtubeId": "JNAoIbtZrDc",
+    "originalTitle": "[예능연구소] RIIZE ANTON – Memories(라이즈 앤톤 - 메모리즈) FanCam | Show! MusicCore | MBC230909방송",
+    "cover": "covers/JNAoIbtZrDc.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/JNAoIbtZrDc/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2023-09-09",
+    "stageDate": "2023-09-09",
+    "publishedKST": "2023-09-09",
+    "type": "stage",
+    "title": "Siren",
+    "song": "Siren",
+    "event": "Show! Music Core",
+    "cam": "个人直拍",
+    "tags": [
+      "Siren",
+      "Show! Music Core",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "MBCkpop",
+      "channel": "https://www.youtube.com/@MBCkpop"
+    },
+    "url": "https://www.youtube.com/watch?v=jhM-EF1gbgQ",
+    "rights": "official",
+    "id": "2023-09-09-jhM-EF1gbgQ",
+    "youtubeId": "jhM-EF1gbgQ",
+    "originalTitle": "[예능연구소] RIIZE ANTON – Siren(라이즈 앤톤 - 사이렌) FanCam | Show! MusicCore | MBC230909방송",
+    "cover": "covers/jhM-EF1gbgQ.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/jhM-EF1gbgQ/hqdefault.jpg",
+    "preDebut": false
   },
   {
     "date": "2023-09-08",
+    "stageDate": "2023-09-08",
+    "publishedKST": "2023-09-09",
+    "type": "stage",
+    "title": "Memories",
+    "song": "Memories",
+    "event": "Music Bank",
+    "cam": "个人直拍",
+    "tags": [
+      "Memories",
+      "Music Bank",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "KBS Kpop",
+      "channel": "https://www.youtube.com/@KBSKpop"
+    },
+    "url": "https://www.youtube.com/watch?v=4BUoX_eJWLA",
+    "rights": "official",
+    "id": "2023-09-08-4BUoX_eJWLA",
+    "youtubeId": "4BUoX_eJWLA",
+    "originalTitle": "[K-Fancam] 라이즈 앤톤 직캠 'Memories'(RIIZE ANTON Fancam) @뮤직뱅크(Music Bank) 230908",
+    "cover": "covers/4BUoX_eJWLA.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/4BUoX_eJWLA/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2023-09-08",
+    "stageDate": "2023-09-08",
+    "publishedKST": "2023-09-08",
+    "type": "stage",
+    "title": "Get A Guitar",
+    "song": "Get A Guitar",
+    "event": "Music Bank",
+    "cam": "个人直拍",
+    "tags": [
+      "Get A Guitar",
+      "Music Bank",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "KBS Kpop",
+      "channel": "https://www.youtube.com/@KBSKpop"
+    },
+    "url": "https://www.youtube.com/watch?v=J6-WmfUpqUw",
+    "rights": "official",
+    "id": "2023-09-08-J6-WmfUpqUw",
+    "youtubeId": "J6-WmfUpqUw",
+    "originalTitle": "[K-Fancam] 라이즈 앤톤 직캠 'Get A Guitar'(RIIZE ANTON Fancam) @뮤직뱅크(Music Bank) 230908",
+    "cover": "covers/J6-WmfUpqUw.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/J6-WmfUpqUw/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2023-09-08",
+    "stageDate": "2023-09-08",
+    "publishedKST": "2023-09-08",
+    "type": "stage",
+    "title": "Get A Guitar",
+    "song": "Get A Guitar",
+    "event": "Music Bank",
+    "cam": "脸部特写",
+    "tags": [
+      "Get A Guitar",
+      "Music Bank",
+      "脸部特写"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "KBS Kpop",
+      "channel": "https://www.youtube.com/@KBSKpop"
+    },
+    "url": "https://www.youtube.com/watch?v=hAJGh9wnNuk",
+    "rights": "official",
+    "id": "2023-09-08-hAJGh9wnNuk",
+    "youtubeId": "hAJGh9wnNuk",
+    "originalTitle": "[얼빡직캠 4K] 라이즈 앤톤 'Get A Guitar'(RIIZE ANTON Facecam) @뮤직뱅크(Music Bank) 230908",
+    "cover": "covers/hAJGh9wnNuk.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/hAJGh9wnNuk/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2023-09-08",
+    "stageDate": null,
+    "publishedKST": "2023-09-08",
     "type": "stage",
     "title": "Get A Guitar",
     "song": "Get A Guitar",
     "event": "STUDIO CHOOM",
+    "cam": "Unfiltered",
     "tags": [
       "Get A Guitar",
-      "STUDIO CHOOM"
+      "STUDIO CHOOM",
+      "Unfiltered"
     ],
     "source": {
       "name": "YouTube",
-      "author": "STUDIO CHOOM"
+      "author": "STUDIO CHOOM [스튜디오 춤]",
+      "channel": "https://www.youtube.com/@STUDIOCHOOM"
     },
     "url": "https://www.youtube.com/watch?v=ccgQz0BOt1k",
     "rights": "official",
-    "id": "2023-09-08-get-a-guitar-ccgQz0BOt1k"
+    "id": "2023-09-08-get-a-guitar-ccgQz0BOt1k",
+    "youtubeId": "ccgQz0BOt1k",
+    "originalTitle": "[UNFILTERED CAM] RIIZE ANTON(앤톤) 'Get A Guitar' 4K | BE ORIGINAL",
+    "cover": "covers/ccgQz0BOt1k.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/ccgQz0BOt1k/hqdefault.jpg",
+    "preDebut": false
   },
   {
     "date": "2023-09-07",
+    "stageDate": "2023-09-07",
+    "publishedKST": "2023-09-08",
+    "type": "stage",
+    "title": "Get A Guitar",
+    "song": "Get A Guitar",
+    "event": "M COUNTDOWN",
+    "cam": "入坑直拍",
+    "tags": [
+      "Get A Guitar",
+      "M COUNTDOWN",
+      "入坑直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "M2",
+      "channel": "https://www.youtube.com/@MnetM2"
+    },
+    "url": "https://www.youtube.com/watch?v=ts0Wzjncwoo",
+    "rights": "official",
+    "id": "2023-09-07-ts0Wzjncwoo",
+    "youtubeId": "ts0Wzjncwoo",
+    "originalTitle": "[입덕직캠] 라이즈 앤톤 직캠 4K 'Get A Guitar' (RIIZE ANTON FanCam) | @MCOUNTDOWN_2023.9.7",
+    "cover": "covers/ts0Wzjncwoo.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/ts0Wzjncwoo/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2023-09-07",
+    "stageDate": "2023-09-07",
+    "publishedKST": "2023-09-08",
+    "type": "stage",
+    "title": "Memories",
+    "song": "Memories",
+    "event": "M COUNTDOWN",
+    "cam": "入坑直拍",
+    "tags": [
+      "Memories",
+      "M COUNTDOWN",
+      "入坑直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "M2",
+      "channel": "https://www.youtube.com/@MnetM2"
+    },
+    "url": "https://www.youtube.com/watch?v=JCInM4j74qY",
+    "rights": "official",
+    "id": "2023-09-07-JCInM4j74qY",
+    "youtubeId": "JCInM4j74qY",
+    "originalTitle": "[입덕직캠] 라이즈 앤톤 직캠 4K 'Memories' (RIIZE ANTON FanCam) | @MCOUNTDOWN_2023.9.7",
+    "cover": "covers/JCInM4j74qY.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/JCInM4j74qY/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2023-09-07",
+    "stageDate": "2023-09-07",
+    "publishedKST": "2023-09-07",
+    "type": "stage",
+    "title": "Get A Guitar",
+    "song": "Get A Guitar",
+    "event": "M COUNTDOWN",
+    "cam": "个人直拍",
+    "tags": [
+      "Get A Guitar",
+      "M COUNTDOWN",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "M2",
+      "channel": "https://www.youtube.com/@MnetM2"
+    },
+    "url": "https://www.youtube.com/watch?v=KiXMOdumcIg",
+    "rights": "official",
+    "id": "2023-09-07-KiXMOdumcIg",
+    "youtubeId": "KiXMOdumcIg",
+    "originalTitle": "[MPD직캠] 라이즈 앤톤 직캠 4K 'Get A Guitar' (RIIZE ANTON FanCam) | @MCOUNTDOWN_2023.9.7",
+    "cover": "covers/KiXMOdumcIg.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/KiXMOdumcIg/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2023-09-07",
+    "stageDate": "2023-09-07",
+    "publishedKST": "2023-09-07",
+    "type": "stage",
+    "title": "Memories",
+    "song": "Memories",
+    "event": "M COUNTDOWN",
+    "cam": "个人直拍",
+    "tags": [
+      "Memories",
+      "M COUNTDOWN",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "M2",
+      "channel": "https://www.youtube.com/@MnetM2"
+    },
+    "url": "https://www.youtube.com/watch?v=KUpcHTVvHJ8",
+    "rights": "official",
+    "id": "2023-09-07-KUpcHTVvHJ8",
+    "youtubeId": "KUpcHTVvHJ8",
+    "originalTitle": "[MPD직캠] 라이즈 앤톤 직캠 4K 'Memories' (RIIZE ANTON FanCam) | @MCOUNTDOWN_2023.9.7",
+    "cover": "covers/KUpcHTVvHJ8.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/KUpcHTVvHJ8/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2023-09-07",
+    "stageDate": "2023-09-07",
+    "publishedKST": "2023-09-07",
     "type": "stage",
     "title": "Siren",
     "song": "Siren",
     "event": "M COUNTDOWN",
+    "cam": "个人直拍",
     "tags": [
       "Siren",
-      "M COUNTDOWN"
+      "M COUNTDOWN",
+      "个人直拍"
     ],
     "source": {
       "name": "YouTube",
-      "author": "M2"
+      "author": "M2",
+      "channel": "https://www.youtube.com/@MnetM2"
     },
     "url": "https://www.youtube.com/watch?v=v-_TCVKPSWI",
     "rights": "official",
-    "id": "2023-09-07-siren-v-_TCVKPSWI"
+    "id": "2023-09-07-siren-v-_TCVKPSWI",
+    "youtubeId": "v-_TCVKPSWI",
+    "originalTitle": "[MPD직캠] 라이즈 앤톤 직캠 4K 'Siren' (RIIZE ANTON FanCam) | @MCOUNTDOWN_2023.9.7",
+    "cover": "covers/v-_TCVKPSWI.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/v-_TCVKPSWI/hqdefault.jpg",
+    "preDebut": false
   },
   {
     "date": "2023-08-27",
+    "stageDate": "2023-08-27",
+    "publishedKST": "2023-08-28",
     "type": "stage",
     "title": "Memories",
     "song": "Memories",
-    "event": "SBS Inkigayo",
+    "event": "Inkigayo",
+    "cam": "脸部特写",
     "tags": [
       "Memories",
-      "SBS Inkigayo"
+      "Inkigayo",
+      "脸部特写"
     ],
     "source": {
       "name": "YouTube",
-      "author": "SBSKPOP X INKIGAYO"
+      "author": "SBSKPOP ZOOM",
+      "channel": "https://www.youtube.com/@SBSKPOP_ZOOM"
+    },
+    "url": "https://www.youtube.com/watch?v=32nyPJJH3QU",
+    "rights": "official",
+    "id": "2023-08-27-32nyPJJH3QU",
+    "youtubeId": "32nyPJJH3QU",
+    "originalTitle": "[페이스캠4K] 라이즈 앤톤 'Memories' (RIIZE ANTON FaceCam) @SBS Inkigayo 230827",
+    "cover": "covers/32nyPJJH3QU.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/32nyPJJH3QU/hqdefault.jpg",
+    "preDebut": true
+  },
+  {
+    "date": "2023-08-27",
+    "stageDate": "2023-08-27",
+    "publishedKST": "2023-08-27",
+    "type": "stage",
+    "title": "Memories",
+    "song": "Memories",
+    "event": "Inkigayo",
+    "cam": "个人直拍",
+    "tags": [
+      "Memories",
+      "Inkigayo",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "SBSKPOP ZOOM",
+      "channel": "https://www.youtube.com/@SBSKPOP_ZOOM"
     },
     "url": "https://www.youtube.com/watch?v=LpzwJgMlBsA",
     "rights": "official",
-    "id": "2023-08-27-memories-LpzwJgMlBsA"
+    "id": "2023-08-27-memories-LpzwJgMlBsA",
+    "youtubeId": "LpzwJgMlBsA",
+    "originalTitle": "[안방1열 직캠4K] 라이즈 앤톤 'Memories' (RIIZE ANTON FanCam) @SBS Inkigayo 230827",
+    "cover": "covers/LpzwJgMlBsA.jpg",
+    "thumbnailUrl": "https://i.ytimg.com/vi/LpzwJgMlBsA/hqdefault.jpg",
+    "preDebut": true
   }
 ]

@@ -22,7 +22,7 @@ function setPhoto(el,row,j,large=false){
 }
 function listing(row){
  const n=pictures(row).length
- return (n?'<img loading="lazy" class="noteMini" alt="" referrerpolicy="no-referrer" src="'+E(wLocal.has(postId(row)+'_0')?photoPath(row,0):pictures(row)[0])+'">':'')+'<b>'+row[0]+' · '+row[2]+'</b>'+E(row[3].slice(0,44)||tr('照片','Photo'))
+ return (n?'<img loading="lazy" class="noteMini" alt="" referrerpolicy="no-referrer" src="'+E(wLocal.has(postId(row)+'_0')?photoPath(row,0):pictures(row)[0])+'">':'')+'<b>'+row[0]+' · '+row[2]+'</b>'+E((translationFor(row)||row[3]).slice(0,44)||tr('照片','Photo'))
 }
 function mountPhoto(row){
  const pics=pictures(row),count=pics.length
@@ -32,7 +32,7 @@ function mountPhoto(row){
  const block=document.createElement('div')
  block.className='mounted'
  block.innerHTML='<button class="takePhoto" aria-label="'+tr('查看大图','Expand photo')+'"><img alt=""></button><div class="photoSteps"></div>'
- paper.querySelector('.stamp').after(block)
+ ;(paper.querySelector('.noteOriginal')||paper.querySelector('.stamp')).after(block)
  let j=0
  const full=document.querySelector('#noteLight')
  function advance(n){

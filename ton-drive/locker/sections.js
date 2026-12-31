@@ -35,8 +35,6 @@ function wireTools(){
  toggle('#filterToggle','searching');toggle('#indexToggle','indexed')
 }
 function startSection(k){
- if(k==='pov')return openTonPhone('pov')
- if(k==='mp4')return openTonPhone()
  page=entry=slide=0;unlockedPhone=false
  A.className='edition '+k+'Book'
  A.innerHTML=exitBtn()+'<div id="inside"></div>'
@@ -45,7 +43,7 @@ function startSection(k){
  if(spot){let box=spot.getBoundingClientRect();A.style.transformOrigin=(box.x+box.width/2-A.getBoundingClientRect().left)+'px '+(box.y+box.height/2-A.getBoundingClientRect().top)+'px'}
  if(k==='mp4')return phoneLock()
  if(k==='jpg')$('#inside').innerHTML='<div class="albumHead"><h2>TON.JPG</h2><small>'+tr('个人视频封面试排','Video stills · Preview')+'</small>'+toolsRow()+'</div>'+filters()+tabs(['ALBUM','GRID','CALENDAR'],[tr('翻相册','Album'),tr('平铺','Grid'),tr('日历','Calendar')])+'<div id="pages"></div><div class="turns"></div><div class="bookCover"><div><i></i><b>TON.JPG</b><em>Anton’s photo album</em></div></div>'
- if(k==='text')$('#inside').innerHTML='<div class="noteHead"><div><small>TON.TEXT</small><b>Field Notes</b></div>'+toolsRow()+'</div>'+filters()+tabs(['','Post','Moment'],['Weverse','Post','Moment'])+'<div id="journal"></div><div class="bookCover"><div><b>FIELD NOTES</b><em>Anton Lee</em></div></div>'
+ if(k==='text')$('#inside').innerHTML='<div class="noteHead"><div><small>TON.TEXT</small><b>Field Notes</b></div>'+toolsRow()+'</div>'+filters()+tabs(['Post','Moment'],['Post','Moment'])+'<div id="journal"></div><div class="bookCover"><div><b>FIELD NOTES</b><em>Anton Lee</em></div></div>'
  if(k==='pov')$('#inside').innerHTML='<div class="deckHead"><small>TON.POV　 /　 TAPES</small><h2>Through Anton’s Eyes</h2>'+toolsRow()+'</div>'+filters()+'<div id="deck"></div>'
  initFilter();paint()
 }
@@ -87,7 +85,7 @@ function album(){
  all('[data-picture]').forEach(b=>b.onclick=()=>view(+b.dataset.picture))
 }
 function journal(){
- activeRows=notes.filter(x=>match(x[0],x[3]+' '+x[2])&&(!kind||kind===x[2]))
+ activeRows=notes.filter(x=>match(x[0],x[3]+' '+x[2]+' '+translationFor(x))&&(!kind||kind===x[2]))
  if(!activeRows.length){$('#journal').innerHTML=blank();return}
  $('#journal').innerHTML='<div class="indexList"></div><div class="coil"></div><div id="writing"></div>'
  selectNote(0,true)
@@ -107,7 +105,8 @@ function selectNote(i,init=false){
  directory(i)
  let dir=i>=entry?1:-1;entry=i
  let [date,t,type,body,flag,url]=activeRows[i],w=$('#writing')
- w.innerHTML='<div class="ruled"><small class="stamp">'+date+' '+(t?E(t)+' KST':'')+'　/　'+type+'</small><p>'+E(body)+'</p><small class="postSource">'+flag+' · <a href="'+E(url)+'" target="_blank" rel="noopener">'+tr('查看原帖','Weverse')+'</a></small></div><div class="turns">'+pagers(i,activeRows.length)+'</div>'
+ const zh=translationFor(activeRows[i]), copy=zh?'<div class="zhTranslation"><small class="translationLabel">中文翻译 · 原文节选</small>'+E(zh)+'</div><details class="noteOriginal" open><summary>原文</summary><p lang="'+(/[가-힣]/.test(body)?'ko':'en')+'">'+E(body)+'</p></details>':'<p>'+E(body)+'</p>'
+ w.innerHTML='<div class="ruled"><small class="stamp">'+date+' '+(t?E(t)+' KST':'')+'　/　'+type+'</small>'+copy+'<small class="postSource">'+E(flag)+' · <a href="'+E(url)+'" target="_blank" rel="noopener">'+tr('查看原帖','Weverse')+'</a></small></div><div class="turns">'+pagers(i,activeRows.length)+'</div>'
  mountPhoto(activeRows[i])
  let l=$('.indexList'),b=$('[data-note="'+i+'"]');l.querySelector('.selected')?.classList.remove('selected');b.classList.add('selected')
  if(b.offsetTop<l.scrollTop||b.offsetTop+b.offsetHeight>l.scrollTop+l.clientHeight)l.scrollTop=Math.max(0,b.offsetTop-35)
@@ -201,35 +200,48 @@ function videoPlayer(i){
  swipe($('.track'),d=>view(i+d),true)
 }
 
-function openTonPhone(kind='phone'){
- const popup=document.createElement('dialog')
- popup.style.cssText='position:fixed;inset:0;margin:0;padding:0;border:0;border-radius:0;width:100%;height:100%;max-width:none;max-height:none;overflow:hidden;background:#e4eff9'
- const frame=document.createElement('iframe')
- frame.title=kind==='pov'?'TON.POV':"ANTON’s Phone"
- frame.style.cssText='display:block;width:100%;height:100%;border:none'
- frame.allow='autoplay; fullscreen; encrypted-media; picture-in-picture'
- frame.src='../'+kind+'/'+(kind==='phone'?'?v=321b':'')
- popup.append(frame)
- document.body.append(popup)
- let pushed=false,fromBack=false
- function back(){fromBack=true;if(popup.open)popup.close()}
- function receive(e){
-  if(e.origin!==location.origin||e.source!==frame.contentWindow||!['locker','jpg','text','pov'].includes(e.data))return
-  popup.close(e.data)
- }
- window.addEventListener('message',receive)
- popup.onclose=()=>{
-  window.removeEventListener('message',receive);window.removeEventListener('popstate',back)
-  const dest=popup.returnValue
-  popup.remove()
-  const done=()=>{if(dest&&dest!=='locker')launch(dest)}
-  if(pushed&&!fromBack&&history.state?.tonPanel===kind){
-   window.addEventListener('popstate',done,{once:true});history.back()
-  }else done()
- }
- try{history.pushState({tonPanel:kind},'',location.href);pushed=true;window.addEventListener('popstate',back)}catch{}
- popup.showModal()
- frame.focus()
+// Nested section navigation: do not destroy the phone when an app opens.
+// A native dialog sits above the previous one, preserving the previous screen and scroll.
+const sectionStack=[];
+let historyClose=false;
+function currentFrame(){return sectionStack.at(-1)}
+function trackSection(dialog,key,frame=null){
+ const entry={dialog,key,frame};sectionStack.push(entry)
+ try{history.pushState({...history.state,tonSectionDepth:sectionStack.length},'',location.href)}catch{}
+ dialog.addEventListener('close',()=>{
+  const i=sectionStack.indexOf(entry);if(i<0)return
+  sectionStack.splice(i,1)
+  if(frame)dialog.remove()
+  if(!historyClose&&history.state?.tonSectionDepth>sectionStack.length)history.back()
+ },{once:true})
+ return entry
 }
-
-
+window.addEventListener('popstate',e=>{
+ const depth=Number(e.state?.tonSectionDepth)||0
+ if(depth>=sectionStack.length)return
+ historyClose=true
+ while(sectionStack.length>depth){
+  const entry=sectionStack.pop()
+  if(entry.dialog.open)entry.dialog.close()
+  if(entry.frame)entry.dialog.remove()
+ }
+ historyClose=false
+})
+function openSectionFrame(key){
+ const parentKey=currentFrame()?.key;
+ const names={jpg:'album',mp4:'phone',pov:'pov'};
+ const dialog=document.createElement('dialog'),frame=document.createElement('iframe');
+ dialog.className='ton-section-frame';frame.className='ton-section-content';
+ frame.title={jpg:'TON.JPG',mp4:'TON.MP4',pov:'TON.POV'}[key];
+ frame.allow='autoplay; fullscreen; encrypted-media; picture-in-picture';frame.allowFullscreen=true;
+ frame.src='../'+names[key]+'/?locker'+(parentKey==='mp4'?'&from=phone':'');
+ dialog.append(frame);document.body.append(dialog);dialog.showModal();
+ trackSection(dialog,key,frame)
+}
+window.addEventListener('message',e=>{
+ const active=currentFrame()
+ if(e.origin!==location.origin||!active?.frame||e.source!==active.frame.contentWindow)return
+ const command=e.data
+ if(command==='ton-album-close'||command==='locker'){active.dialog.close();return}
+ if(active.key==='mp4'&&['jpg','text','pov'].includes(command))launch(command)
+})

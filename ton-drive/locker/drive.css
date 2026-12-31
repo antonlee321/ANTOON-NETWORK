@@ -203,3 +203,24 @@
 .takePhoto{width:100%;display:grid;place-items:center}
 .mounted .takePhoto img{height:clamp(140px,30svh,286px);width:auto;object-fit:contain}
 @media(max-width:680px){.mounted .takePhoto img{height:clamp(132px,32svh,285px)}}
+
+/* User-selected prints: follow the original door surfaces and retain their paper frames. */
+.locker-photo-mask{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.locker-photo-plane{position:absolute;pointer-events:none}
+.rightwing .locker-photo-plane{left:-153.165%;top:0;width:253.165%;height:100%}
+.exterior .locker-photo-plane{left:-186.676%;top:-2.928%;width:472.83%;height:107.11%}
+.bay .locker-photo-plane{left:-152.856%;top:-2.928%;width:387%;height:107.11%}
+.liner .locker-photo-plane{left:-388.797%;top:-5.984%;width:588.5%;height:113.6%}
+.locker-print{position:absolute;display:block;overflow:hidden}
+.locker-print img{display:block;width:100%;height:100%;object-fit:cover}
+.bay:before{z-index:1;pointer-events:none}
+.bay .panel{z-index:2}
+#stage:not(.open):not(.busy) .liner,#stage.open:not(.busy) .exterior{visibility:hidden}
+#archive.jpgBook .bookCover i{background:url('./locker-photos/sunset.webp') center 58%/cover no-repeat;border:5px solid #fffaf1}
+
+/* Full-size, same-origin panels retain the previous phone screen underneath. */
+.ton-section-frame{position:fixed;inset:0;margin:0;padding:0;border:none;border-radius:0;width:100vw;max-width:none;height:100dvh;max-height:none;overflow:hidden;background:#e4eff9;animation:none!important}
+.ton-section-content{display:block;width:100%;height:100%;border:0}
+
+#go{gap:8px}#enter{font:600 14px/1.3 system-ui;padding:10px 23px;background:#214a78;color:#fff;border-radius:32px}#enter:hover{background:#365d83;color:white}#lockerHint{font:12px/1.5 system-ui;color:#53708c;text-align:center}#small .primary{background:#214a78}#small input{border-color:#9ab7d2}#small input:focus{outline:2px solid #214a78;outline-offset:3px}
+.ruled .zhTranslation,.ruled.illustrated .zhTranslation{font:16px/1.9 -apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif;white-space:pre-wrap;margin:12px 0 16px;color:#16344f;background:#fffef9e8;padding:12px 14px;border-left:2px solid #7da5c7}.noteOriginal{background:#fffef9df;padding:8px 12px;border-top:1px solid #adc4d6;margin-bottom:12px}.noteOriginal summary{cursor:pointer;font:13px/1.7 system-ui;color:#5d7892}.ruled .noteOriginal p,.ruled.illustrated .noteOriginal p{font:14px/1.8 system-ui;margin:6px 0;color:#465c72;white-space:pre-wrap}.translationLabel{display:block;font:11px/1.5 system-ui;letter-spacing:.09em;color:#5d7892;margin-bottom:6px}

@@ -83,9 +83,12 @@ export function source(value, text = say('查看原帖','Open original')) {
   return url ? `<a class="td-button" href="${e(url)}" target="_blank" rel="noopener noreferrer">${e(text)}</a>` : '';
 }
 export function links(row) {
-  return Object.entries(platforms).map(([key, name]) => source(row.links?.[key], name)).join('');
+  return Object.entries(platforms).map(([key, name]) => source(row.links?.[key], key === 'douyin' ? say(name,'Douyin') : name)).join('')
+    + source(row.sourceLink, say('资料出处','Reference'));
 }
-export const verification = row => row.status && row.status !== 'verified' ? `<small class="td-tag">${
+export const verification = row => row.shortLinkPending
+  ? `<small class="td-tag">${say('TikTok 短链待核','TikTok link pending')}</small>`
+  : row.status && row.status !== 'verified' ? `<small class="td-tag">${
   row.status === 'source-only' ? say('仅有资料出处','Source only') : say('待核验','Pending verification')}</small>` : '';
 
 export function photoAlbum(key, photos) {

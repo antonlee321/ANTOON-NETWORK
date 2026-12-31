@@ -59,7 +59,7 @@ function controls(kind, rows, state) {
           select('collaborator', say('合作对象','Collaborator'), options(rows.flatMap(row =>
             (row.collaborators || []).map((person,i) => ({person, person_en:row.collaborators_en?.[i]}))), 'person')),
           select('account', say('发布账号','Publishing account'), options(rows,'account')),
-          select('platform', say('发布平台','Platform'), Object.entries(platforms).filter(([key]) => key !== 'weverse'))
+          select('platform', say('发布平台','Platform'), Object.entries(platforms).filter(([key]) => key !== 'weverse').map(([key,name]) => [key,key === 'douyin' ? say(name,'Douyin') : name]))
         ].join('') : ''}
         <label>${say('日期排序','Date order')}<select name="sort">
           <option value="">${say('最新优先','Newest first')}</option><option value="old"${state.sort === 'old' ? ' selected' : ''}>${say('最早优先','Oldest first')}</option></select></label>
@@ -200,15 +200,23 @@ export function mountDrive(main, { music }) {
   }
 
   function player(row, dv = false) {
-    const platformLinks = Object.entries(row.links || {});
-    const embeds = row.status === 'pending' || row.status === 'source-only' ? [] :
-      platformLinks.filter(([,url]) => embedUrl(url));
+    const sources = row.links || {};
+    const url = row.status === 'verified'
+      ? [sources.tiktok, sources.youtube, sources.instagram].map(embedUrl).find(Boolean)
+      : '';
+    const cover = image(row.thumbnail || row.cover, field(row,'alt') || title(row), dv ? 'pov' : 'videos', true);
+    const play = say('站内播放','Play here');
+    const screen = url
+      ? `<button type="button" class="td-play-cover" data-action="embed" data-value="${e(url)}"
+          aria-label="${play} · ${e(title(row))}">${cover}<span aria-hidden="true">▶</span></button>`
+      : cover;
     return `<div class="td-player${dv ? ' td-player-dv' : ''}">
-      <div class="td-player-screen">${image(row.thumbnail || row.cover, field(row,'alt') || title(row), dv ? 'pov' : 'videos', true)}</div>
-      <div class="td-player-bar"><span>${dv ? '<i aria-hidden="true"></i> DV / STANDBY' : 'MEDIA / STANDBY'}</span><span>--:--</span></div>
-      <div class="td-actions">${embeds.map(([platform,url]) => action('embed', `▶ ${e(platforms[platform] || platform)}`, `data-value="${e(embedUrl(url))}"`)).join('')}
-        ${source(row.url)} ${links(row)}</div>
-      ${embeds.length ? `<small>${say('如无法站内播放，请打开原平台。','If playback is unavailable here, open the original platform.')}</small>` : ''}
+      <div class="td-player-screen">${screen}</div>
+      <div class="td-player-bar"><span>${dv ? '<i aria-hidden="true"></i> DV' : 'MEDIA'} / <span data-player-state>STANDBY</span></span>
+        ${url ? `<span data-play-label>${say('点击封面播放','Tap cover to play')}</span>
+          <button type="button" data-action="stop-embed" hidden>${say('返回封面','Back to cover')}</button>` : ''}
+      </div>
+      <div class="td-actions">${links(row)}${source(row.url)}</div>
     </div>`;
   }
 
@@ -414,25 +422,36 @@ export function mountDrive(main, { music }) {
   function startPlayer(button) {
     const playerNode = button.closest('.td-player');
     const screen = playerNode.querySelector('.td-player-screen');
-    screen.replaceChildren();
+    if (screen.querySelector('iframe')) return;
     mediaRelease ||= music.suspend();
     const frame = document.createElement('iframe');
-    frame.src = button.dataset.value;
-    frame.title = button.textContent.trim();
-    frame.allow = 'encrypted-media; fullscreen; picture-in-picture';
+    const url = new URL(button.dataset.value);
+    if (url.hostname !== 'www.instagram.com') url.searchParams.set('autoplay', '1');
+    frame.src = url.href;
+    frame.title = button.getAttribute('aria-label');
+    frame.allow = 'autoplay; encrypted-media; fullscreen; picture-in-picture';
     frame.allowFullscreen = true;
     frame.referrerPolicy = 'strict-origin-when-cross-origin';
+    button.hidden = true;
     screen.append(frame);
     playerNode.classList.add('td-player-active');
-    const stop = document.createElement('button');
-    stop.type = 'button';
-    stop.className = 'td-button';
-    stop.dataset.action = 'stop-embed';
-    stop.textContent = say('卸载播放器','Unload player');
-    screen.after(stop);
-    playerNode.querySelectorAll('[data-action="stop-embed"]').forEach(node => {
-      if (node !== stop) node.remove();
-    });
+    playerNode.querySelector('[data-player-state]').textContent = 'PLAYER';
+    playerNode.querySelector('[data-play-label]').hidden = true;
+    playerNode.querySelector('[data-action="stop-embed"]').hidden = false;
+    frame.focus({preventScroll:true});
+  }
+
+  function stopPlayer(button) {
+    const node = button.closest('.td-player');
+    node.querySelector('iframe')?.remove();
+    node.classList.remove('td-player-active');
+    node.querySelector('[data-player-state]').textContent = 'STANDBY';
+    node.querySelector('[data-play-label]').hidden = false;
+    button.hidden = true;
+    const cover = node.querySelector('.td-play-cover');
+    cover.hidden = false;
+    cover.focus({preventScroll:true});
+    releaseMedia();
   }
 
   function reset() {
@@ -507,11 +526,7 @@ export function mountDrive(main, { music }) {
     },
     attachment:button => attachment(Number(button.dataset.value)),
     embed:startPlayer,
-    'stop-embed':() => {
-      releaseMedia();
-      if (activeDialog === 'video') showHashDetail();
-      else redrawResults();
-    }
+    'stop-embed':stopPlayer
   };
 
   main.addEventListener('click', event => {

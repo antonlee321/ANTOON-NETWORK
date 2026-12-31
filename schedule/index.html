@@ -1,0 +1,182 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>anton's schedule</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eff4fc;color:#293b60;font:15px "Microsoft YaHei UI","PingFang SC","Noto Sans SC",sans-serif;--red:#b54469;--ink:#293b60;--paper:#ffffff}body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:10;opacity:.045;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath filter='url(%23n)' opacity='.9' d='M0 0h160v160H0z'/%3E%3C/svg%3E")}
+main{max-width:1440px;margin:auto;padding:28px 5%}header,nav,.row,footer,.meta{display:flex;align-items:center;justify-content:space-between;gap:10px}.meta,footer{font: bold 12px 'Courier New',monospace;letter-spacing:1.5px}.meta{border-bottom:1px solid;padding-bottom:8px}header{border-bottom:5px double;padding:16px 0}h1,h2,h3{margin:0;font-family:"Segoe UI","Microsoft YaHei UI","PingFang SC","Noto Sans SC",sans-serif}h1{font-style:italic;white-space:nowrap;font-size:clamp(36px,5vw,76px);letter-spacing:-.05em;font-weight:800;-webkit-text-stroke:0}i{font:italic bold 24px/ .84 Arial;transform:rotate(-6deg);display:block}button,input,select{font:inherit;color:inherit}button{background:none;border:0;cursor:pointer;padding:7px 13px}button:hover{background:#0001}.add,.active,.save{background:#395991;color:white}.add{padding:12px 20px;font-weight:bold}.add:hover,.save:hover,.active:hover{background:var(--red)}nav{padding:24px 0 20px}h2{font-size:34px}h2 small{font-size:19px;margin-left:8px}.switch,.today,.arrow{border:1px solid}.switch{display:flex}.switch button{padding:8px 20px}.arrow{font:22px Arial;padding:3px 11px}.layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:32px;align-items:start}
+#calendar{background:var(--paper);border:1px solid #a9beda;box-shadow:3px 4px #45649814}.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr))}.dow{text-align:center;background:#dce9ff;color:#293b60;padding:10px 0;font:bold 14px "Microsoft YaHei UI","PingFang SC","Noto Sans SC",sans-serif}.dow small{font:11px monospace;margin-left:7px}.cell{min-height:clamp(86px,7.4vw,117px);border-right:1px solid #cad5e8;border-top:1px solid #cad5e8;padding:7px;cursor:pointer;overflow:hidden}.cell:nth-child(7n){border-right:none}.cell:hover,.selected{background:#fff0f4}.out{background:#f3f6fb;color:#8490a8}.num{display:inline-block;font:bold 21px Arial;position:relative;min-width:30px;text-align:center}.weekend,.red{color:var(--red)}.selected .num:after{content:"";position:absolute;inset:-3px -5px;border:2px solid var(--red);border-radius:49% 45% 50% 40%;transform:rotate(-13deg);box-shadow:1px 1px var(--red)}.now .num:before{content:"";position:absolute;right:-7px;top:0;background:var(--red);width:6px;height:6px;border-radius:50%}
+.tag{font-size:13px;padding:3px 5px;white-space:nowrap;text-overflow:ellipsis;overflow:hidden;margin-top:6px;background:var(--color);border-radius:4px;border-left:3px solid var(--line)}.legend{display:flex;gap:20px;padding:18px 0;font-size:13px}.dot{display:inline-block;width:10px;height:10px;background:var(--line);border-radius:50%;margin-right:6px}
+aside{position:relative;padding-top:38px}.note{background:#ffffff;padding:28px 22px 38px;position:relative;transform:rotate(1.6deg);box-shadow:2px 5px 9px #42558022;min-height:355px}.note:before{content:"";position:absolute;width:112px;height:32px;top:-13px;left:20px;transform:rotate(-9deg);background:repeating-linear-gradient(90deg,#95b9f088 0 2px,#c4d8ff99 2px 4px)}.brachio{position:absolute;width:146px;right:0;top:-69px;z-index:2;pointer-events:none}.note h3{font-size:26px;border-bottom:3px double;padding-bottom:12px;margin:8px 0}.note small{font:bold 12px monospace;letter-spacing:2px}.entry{display:block;width:100%;text-align:left;padding:13px 2px;border-bottom:1px dashed #aaa}.entry b{font: bold 15px monospace;margin-right:10px}.entry span{display:block;margin:5px 0 0 68px;font-size:12px;color:#566583}.lines{height:73px;background:repeating-linear-gradient(transparent 0 35px,#d8def1 35px 36px)}.stamp{width:210px;transform:rotate(-10deg);margin:15px 0 0 38px}footer{border-top:1px solid;padding:12px 0;font-size:11px}.agenda{padding:16px 24px;min-height:500px}.agenda section{display:grid;grid-template-columns:110px 1fr;border-bottom:1px solid #aaa;min-height:68px;align-items:center}.agenda .entry{border:0}.agenda h3{font-size:26px;padding:15px 0;border-bottom:3px double}dialog{width:min(400px,94vw);background:var(--paper);border:2px solid;padding:25px}dialog::backdrop{background:#211e1855}input,select{width:100%;padding:9px;margin:5px 0 15px;border:1px solid;background:transparent}form h3{font-size:24px;margin-bottom:20px}
+@media(max-width:930px){.layout{grid-template-columns:100%}aside{margin-top:20px}.note{transform:none;min-height:0}.stamp{position:absolute;right:0;bottom:-15px;width:145px}main{padding:20px 3%}.brachio{top:-69px}aside{margin-top:53px}}
+@media(max-width:620px){.meta,footer{font-size:9px;letter-spacing:0}h1{font-size:clamp(23px,7.8vw,36px);-webkit-text-stroke:0}.brand i,.dow small,.meta span:nth-child(2){display:none}.brand svg{width:32px}.add{padding:9px;font-size:13px}nav{flex-wrap:wrap;padding:14px 0}h2{font-size:27px}.switch{width:100%}.switch button{flex:1}.cell{padding:5px 2px;min-height:73px}.num{font-size:16px;min-width:22px}.tag{font-size:10px;padding:2px;border:0}.legend{gap:12px}.agenda{padding:10px}.agenda section{grid-template-columns:80px 1fr}.selected .num:after{inset:-2px}.row{gap:6px}}
+.switch,.today,.arrow,.add,.save{border-radius:7px}.switch{overflow:hidden}.switch,.today,.arrow{border-color:#93abd0}.today,.arrow,.switch{background:#ffffffaa}.arrow:hover,.today:hover{background:#dce9ff}header{border-bottom-color:#758ebc}.meta,footer{border-color:#afbeda}.note h3{border-color:#acc0e0}.entry{border-color:#c2cfe6}.selected .num:after{border-color:#db6387}.weekend{color:#446bb0}
+@media(min-width:931px){nav{padding-right:332px}}@media(min-width:931px) and (max-width:1150px){nav{flex-wrap:wrap}.switch button{padding:7px 10px}h2{font-size:26px}}
+body{background:#eaf1fc;color:#142f58;--ink:#142f58;--red:#cc382e;--paper:#fffefa}
+.meta{background:#142f58;color:white;border:0;padding:8px 14px;font:bold 12px Arial,sans-serif;letter-spacing:1.6px}
+header{border-bottom:0;padding:19px 0 24px;position:relative}
+header:after{content:"";position:absolute;bottom:0;width:100%;height:10px;background:linear-gradient(#142f58 0 45%,transparent 45% 65%,#d43c32 65%)}
+h1{font-family:"Arial Black",Arial,sans-serif;font-size:clamp(44px,6.6vw,98px);line-height:1;letter-spacing:-.075em;font-weight:1000;color:#173d79;text-shadow:2px 2px white,4px 4px #e04a3a;transform:skew(-4deg)}
+.brand{gap:18px}.brand svg{transform:rotate(-10deg)}
+.add,.save,.active{background:#ca372c;font-weight:bold}.add,.switch,.today,.arrow,.save,#calendar{border-radius:0;border:2px solid #142f58;box-shadow:3px 3px #142f58}.add{transform:rotate(-2deg)}.switch button{font-weight:bold}.switch button+button{border-left:2px solid #142f58}.switch,.today,.arrow{background:white}
+h2{font-weight:900;font-family:"Arial Black","Microsoft YaHei UI",sans-serif;font-style:italic}
+.dow{background:#18396d;color:white;font-weight:bold}.dow small{font:bold 12px Arial;letter-spacing:1px}.dow:first-child,.dow:nth-child(7){background:#c3362e}
+.cell{border-color:#a5b6cf}.num{font-weight:900}.weekend{color:#bf3128}.selected{background:#fff1e7}.selected .num:after{border-color:#cc382e}.tag{border-radius:0;font-weight:600}
+.note{background:#fffefa;border:2px solid #18396d;box-shadow:5px 6px #aec6eb;padding:30px 18px 22px}.note:before{background:repeating-linear-gradient(-45deg,#db4539 0 7px,#fff 7px 14px,#234e97 14px 21px,#fff 21px 28px);opacity:.86;width:95px;height:25px}
+.note small{font:italic 900 15px Arial;letter-spacing:.5px}.note h3{border-bottom:2px dashed #18396d;font-weight:900}.note:after{content:"ADMIT ONE   ★   0 1 2 4 8 6";display:block;border-top:2px dashed #18396d;padding-top:12px;font:bold 12px monospace;letter-spacing:2px;text-align:center}.lines{height:40px}
+.stamp{margin-top:24px}footer{border-top:3px solid #142f58}
+@media(max-width:620px){.meta{font-size:9px;letter-spacing:.4px}.brand{gap:7px}h1{font-size:7.6vw;text-shadow:1px 1px white,2px 2px #df4938}.add{padding:7px 5px;font-size:12px}.brand svg{width:8vw}.tag{font-weight:400}.note:after{text-align:left;font-size:10px;letter-spacing:0}.stamp{width:105px}.switch{box-shadow:2px 2px #142f58}}
+
+body{background:#fff5ed;--red:#c62859}h1{color:#14346a;text-shadow:2px 2px #fff,5px 5px #ff92b7}
+.meta{color:#ffe16a}.add,.add:hover{background:#ffda44;color:#142f58}.add:hover{background:#ffe988}.active,.active:hover{background:#ffa8c7;color:#142f58}.dow:first-child,.dow:nth-child(7){background:#ffaccb;color:#142f58}.selected,.selected:hover{background:#fff1a7}.selected .num:after{border-color:#db3169}.note{background:#ffe2ed;box-shadow:5px 6px #ffcf38}.note:before{background:repeating-linear-gradient(-45deg,#ffce22 0 8px,#fff 8px 14px,#ef558b 14px 22px,#fff 22px 28px)}.note small,.weekend{color:#ad2051}.actions{display:flex;gap:14px;align-items:center;flex-wrap:wrap;justify-content:flex-end}#share{font-weight:bold;text-decoration:underline;text-underline-offset:4px}.entry{overflow-wrap:anywhere}
+@media(max-width:800px){.actions{flex-direction:column-reverse;gap:6px}#share{font-size:12px;padding:3px}h1{text-shadow:1px 1px white,3px 3px #ff92b7}}
+
+.stickers{position:relative;height:167px;margin-top:20px;pointer-events:none}.stickers .stamp{position:absolute;width:164px;left:0;top:30px;margin:0;transform:rotate(-14deg)}.swim,.phones{position:absolute;filter:drop-shadow(2px 3px 0 #172d5433)}.swim{width:148px;top:0;right:0;transform:rotate(9deg)}.phones{width:132px;right:29px;top:76px;transform:rotate(-9deg)}
+@media(max-width:930px){.stickers{max-width:310px;margin:14px auto 0}}
+nav>.row{flex-wrap:wrap}nav{flex-wrap:wrap}.switch button{padding:8px 13px}.note h3{font-size:23px}@media(max-width:620px){.switch button{padding:8px 6px}h2{font-size:22px}}
+.arrow,.today{height:32px;padding:0 10px;box-shadow:2px 2px #142f58}.arrow{font-size:19px;width:31px;padding:0}.today{font-size:14px}
+#calendar{position:relative;margin-top:16px}
+#calendar:before{content:"";display:block;background:#ffda44;height:29px;border-bottom:2px solid #142f58}
+#calendar:after{content:"";position:absolute;left:0;right:0;top:-15px;height:44px;pointer-events:none;background:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1OCIgaGVpZ2h0PSI0NCIgdmlld0JveD0iMCAwIDU4IDQ0Ij48Y2lyY2xlIGN4PSIyOSIgY3k9IjI5IiByPSI4IiBmaWxsPSIjZmZmMWFlIi8+PGNpcmNsZSBjeD0iMjkiIGN5PSIyOSIgcj0iNi40IiBmaWxsPSIjMTUxZTMxIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj48cGF0aCBkPSJNMzkgMTJDMzggLTMgMjUgMiAyOSAyOSIgc3Ryb2tlPSIjOTU2YzIxIiBvcGFjaXR5PSIuNDUiIHN0cm9rZS13aWR0aD0iNyIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMiAyKSIvPjxwYXRoIGQ9Ik0zOSAxMkMzOCAtMyAyNSAyIDI5IDI5IiBzdHJva2U9IiMxNzIyMzgiIHN0cm9rZS13aWR0aD0iNyIvPjxwYXRoIGQ9Ik0zNyA5QzM1IDEgMjYgNCAyOCAyNiIgc3Ryb2tlPSIjNzE4MDk2IiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNMzIgNVEyOCA3IDI4IDE1IiBzdHJva2U9IiNkNmUwZWQiIHN0cm9rZS13aWR0aD0iMS4yIi8+PC9nPjwvc3ZnPg==") repeat-x;background-repeat:round no-repeat;background-size:58px 44px}
+@media(max-width:620px){#calendar:after{background-size:42px 44px}}
+
+main{padding-top:15px}header{padding:12px 0 17px}nav{padding:15px 332px 11px 0}aside{padding-top:17px}
+.brachio{width:96px;top:-56px;right:5px;filter:none}
+@media(max-width:930px){nav{padding-right:0}aside{margin-top:40px}}
+@media(max-width:620px){main{padding-top:10px}nav{padding:11px 0 9px}.brachio{width:85px;top:-47px}aside{margin-top:32px}}
+
+.stickers{container-type:inline-size;width:100%;max-width:300px;height:auto;aspect-ratio:300/235;margin:21px auto 10px}
+.stickers .stamp{width:38%;top:3cqw;left:0;bottom:auto;transform:rotate(-12deg)}
+.stickers .swim{width:39%;top:1cqw;left:37%;transform:rotate(8deg)}
+.stickers .phones{width:32%;top:23cqw;left:23%;transform:rotate(-9deg)}
+.mini{position:absolute;overflow:visible;filter:drop-shadow(2px 0 white) drop-shadow(-2px 0 white) drop-shadow(0 2px white) drop-shadow(0 -2px white) drop-shadow(1px 2px 0 #30244333)}
+
+.brachio{display:none}
+aside{padding-top:0}
+.stickers{margin:15px auto 4px;max-width:360px}
+.stickers .stamp{left:-2%;top:2cqw}
+.stickers .phones{left:25%;top:25cqw;width:30%}
+.stickers .swim{left:38%}
+@media(min-width:931px){aside{margin-top:-26px}.stickers{width:calc(100% + 24px);margin-left:-12px}nav{padding-top:12px;padding-bottom:8px}}
+@media(max-width:930px){aside{margin-top:0}.layout{gap:22px}}
+@media(max-width:420px){.stickers{width:96%}}
+
+nav{row-gap:16px}
+nav>.row{width:100%;flex-wrap:nowrap}
+#heading{margin-right:auto;min-width:0}
+nav .arrow{flex:0 0 31px}
+nav .switch{width:100%}
+nav .switch button{flex:1}
+@media(max-width:480px){#heading{font-size:clamp(16px,4.9vw,22px)}#heading small{font-size:15px}}
+
+#calendar .tag{white-space:normal;overflow-wrap:anywhere}
+aside .stickers{width:98%;max-width:350px;margin:24px auto 8px;aspect-ratio:100/76}
+.stickers .stamp{left:0;top:3cqw;width:36%;transform:rotate(-11deg);filter:drop-shadow(1px 2px 1px #50372d24)}
+.stickers .swim{left:34%;top:1cqw;width:43%;transform:rotate(6deg)}
+.stickers .phones{left:25%;top:25cqw;width:31%}
+.stickers .mini{filter:drop-shadow(1.5px 0 white) drop-shadow(-1.5px 0 white) drop-shadow(0 1.5px white) drop-shadow(0 -1.5px white) drop-shadow(1px 2px 1px #50372d32)}
+
+aside .stickers{margin:-10px auto 10px;aspect-ratio:100/75;z-index:1}
+.stickers .swim{left:46%;top:0;width:43%;transform:rotate(7deg)}
+.stickers .phones{left:25%;top:17cqw;width:33%;transform:rotate(-9deg)}
+#details .entry b{display:block;margin:0 0 6px}#details .entry .dot{float:left;margin-top:4px}#details .entry span{margin-left:0}.bday{background:#ffdc59;color:#173461;font-weight:bold;border:1px dashed #bf4263;padding:7px 3px;margin:6px 0;overflow-wrap:anywhere}.cell .bday{font-size:clamp(10px,1vw,14px)}#prev:disabled{opacity:.4;cursor:default;box-shadow:none}
+#legend{flex-wrap:wrap;gap:6px;padding:0 0 13px;align-items:center}
+#legend b{margin-right:4px}#legend button,.badge{border:1px solid #233f63;border-radius:16px;padding:5px 10px;background:white;font-size:13px}
+#legend button[aria-pressed=true]{background:#173563;color:white}
+#legend button:hover{box-shadow:0 2px #eb80a1}
+.entry .badge{display:inline-block;background:var(--color);border:none;margin:0 8px 5px 0;padding:3px 9px}
+#details .entry b{display:inline-block;margin-right:6px}
+@media(max-width:600px){#legend b{display:none}#legend button{font-size:11px;padding:5px 6px}#legend{gap:4px}#legend .dot{width:7px;height:7px;margin-right:3px}}
+.bday .badge{display:block;width:fit-content;background:var(--color);margin:0 0 5px;padding:2px 7px}
+#legend{padding:18px 0;gap:clamp(10px,2vw,20px)}
+#legend button,#legend button[aria-pressed=true],#legend button:hover{background:none;color:inherit;border:0;box-shadow:none;border-radius:0;padding:2px 0;font-size:13px}
+#legend button[aria-pressed=true],#legend button:hover{text-decoration:underline;text-underline-offset:4px}
+</style>
+<main><div class="meta"><span>★　VOL. 01　 /　 antinitonny</span><span>THE WEEKLY CLUB</span><span id="issue"></span></div>
+<header><div class="row brand"><svg width="66" viewBox="0 0 70 74" id="sun"></svg><h1>anton's schedule</h1></div></header>
+<nav><div class="row"><h2 id="heading"></h2><button id="prev" class="arrow" aria-label="Previous" onclick="move(-1)">‹</button><button class="arrow" aria-label="Next" onclick="move(1)">›</button></div><div class="switch" id="tabs"></div></nav>
+<div class="layout"><div><div id="calendar"></div><div class="legend" id="legend" role="group" aria-label="Filter by category"></div></div>
+<aside><svg class="brachio" viewBox="0 0 130 117" role="img" aria-label="A smiling dino puppy looking straight ahead">
+<path d="M52 17Q65-12 78 17" fill="#ffdf72"/>
+<g stroke="#876650" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path fill="#fffdf7" d="M65 13C36 13 13 34 13 62Q13 98 65 98Q117 98 117 62C117 34 94 13 65 13Z"/>
+<g id="pupSide">
+<path fill="#dec4a6" d="M32 25C18 27 2 49 3 65C4 77 20 76 23 66C27 52 21 40 32 25Z"/>
+<ellipse cx="48" cy="55" rx="3.6" ry="5.1" fill="#49392f" stroke="none"/>
+<path d="M31 65l3-3m2 4 3-3" stroke="#f4b5af" stroke-width="2.9"/>
+<path d="M13 103C13 84 45 84 45 103Q45 113 29 113T13 103Z" fill="#fffdf7"/>
+<path d="M23 106l-1 6m13-6 1 6" stroke-width="1.4"/>
+</g><use href="#pupSide" transform="translate(130 0) scale(-1 1)"/>
+<g stroke="#49392f" stroke-width="2.2">
+<ellipse cx="65" cy="63" rx="7" ry="5" fill="#49392f" stroke="none"/>
+<path d="M59 74C59 87 71 87 71 74" fill="#f69d9d"/>
+<path d="M54 71Q65 81 76 71" fill="none"/>
+</g></g></svg>
+<div class="note"><small class="red">★　DAILY LINEUP</small><h3 id="dateTitle"></h3><div id="details"></div><div class="lines"></div></div>
+<div class="stickers"><svg class="swim" viewBox="0 0 160 88" role="img" aria-label="Swim club sticker">
+<rect x="4" y="4" width="152" height="80" rx="39" fill="#ffdc47" stroke="white" stroke-width="7"/>
+<rect x="8" y="8" width="144" height="72" rx="36" fill="none" stroke="#172f5b" stroke-width="2.5"/>
+<g fill="#172f5b"><circle cx="101" cy="36" r="9"/><path d="M45 49L72 35 61 27 46 35Q39 36 42 29L60 18Q63 17 67 20L97 43 90 50Z"/></g>
+<path d="M30 47q10-9 20 0t20 0 20 0 20 0 20 0v9H30Z" fill="#ffdc47"/>
+<path d="M30 47q10-9 20 0t20 0 20 0 20 0 20 0" stroke="#265fad" stroke-width="4" fill="none" stroke-linecap="round"/>
+<text x="80" y="69" text-anchor="middle" font-family="Arial Black,Arial" font-weight="900" font-size="15" font-style="italic" fill="#172f5b">SWIM CLUB</text></svg>
+<svg class="phones" viewBox="0 0 145 106" role="img" aria-label="Pink headphones and music notes">
+<g stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M20 65V49a34 34 0 0 1 68 0v16" stroke="white" stroke-width="23"/><path d="M20 65V49a34 34 0 0 1 68 0v16" stroke="#172f5b" stroke-width="15"/><path d="M20 65V49a34 34 0 0 1 68 0v16" stroke="#ff91bf" stroke-width="8"/>
+<g id="earpad" transform="rotate(-14 24 73)"><rect x="9" y="52" width="30" height="42" rx="12" stroke="white" stroke-width="10" fill="#ff8abc"/><rect x="9" y="52" width="30" height="42" rx="12" stroke="#172f5b" stroke-width="4"/><rect x="24" y="51" width="15" height="44" rx="7" stroke="#172f5b" stroke-width="4" fill="#ffd4e8"/></g><use href="#earpad" transform="translate(108 0) scale(-1 1)"/>
+<g id="tunes" fill="#172f5b" stroke="#172f5b" stroke-width="2"><path d="M110 40V15l25-6v25h-3V17l-19 5v18Z"/><ellipse cx="106" cy="40" rx="7" ry="5"/><ellipse cx="128" cy="35" rx="7" ry="5"/><path d="M54 66V42l12 6v6l-9-5v17Z"/><ellipse cx="50" cy="66" rx="7" ry="5"/></g></g></svg>
+<svg class="mini" role="img" aria-label="Cello" viewBox="0 0 76 151" style="left:2%;top:12cqw;width:24%;transform:rotate(-12deg)" stroke="#172f5b" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle" font-family="Arial Black,Arial" font-weight="900"><path d="M34 127v19M33 12v40" stroke-width="7"/><path d="M26 12h15M26 20h15"/><circle cx="33" cy="8" r="5" fill="#f49741"/><path fill="#cc622e" d="M33 44C12 42 9 58 15 68L11 71Q25 84 9 89C-2 108 10 130 33 130S68 108 57 89Q41 84 55 71L51 68C57 58 54 42 33 44Z"/><path fill="#ffb34e" stroke="none" d="M31 49Q11 52 22 69Q29 84 17 94Q3 115 31 124Z"/><path d="M30 26h6l2 47H28ZM28 108h10l-4 21Z" fill="#172f5b"/><path d="M32 70v40m3-40v40M25 100h16" stroke="#fff4cd" stroke-width="1.5"/><path d="M21 79q-5 0 0 7t-1 8M46 79q5 0 0 7t1 8M69 23v105"/><path d="M65 24v102" stroke="#ffcc67" stroke-width="2"/></svg><svg class="mini" role="img" aria-label="Laptop" viewBox="0 0 116 88" style="left:60%;top:24cqw;width:37%;transform:rotate(8deg)" stroke="#172f5b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<rect x="12" y="4" width="92" height="60" rx="6" fill="#b8c9ed"/>
+<rect x="18" y="10" width="80" height="47" rx="2" fill="#93dafe"/>
+<path d="M47 26v5m22-5v5M48 39q10 11 20 0" fill="none" stroke-width="4"/>
+<path d="M12 63h92l10 16-4 5H6l-4-5Z" fill="#cbd8fa"/>
+<path d="M3 79h110M50 76h16"/><path d="M20 68h76M17 72h82" stroke-dasharray="5 3" stroke-width="2.5"/></svg><svg class="mini" role="img" aria-label="Anton Lee name tag" viewBox="0 0 144 74" style="left:24%;top:49cqw;width:37%;transform:rotate(5deg)" text-anchor="middle" font-family="Arial,sans-serif">
+<rect x="2" y="2" width="140" height="70" rx="9" fill="#df3648" stroke="#172f5b" stroke-width="3"/>
+<text x="72" y="20" fill="white" font-size="15" font-weight="900" letter-spacing="2">HELLO</text>
+<text x="72" y="31" fill="white" font-size="9" font-weight="bold" letter-spacing="1">MY NAME IS</text>
+<rect x="6" y="35" width="132" height="31" rx="3" fill="#fffdf4"/>
+<text x="72" y="58" fill="#172f5b" font-size="22" font-style="italic" font-weight="900">Anton Lee</text></svg><svg class="mini" role="img" aria-label="Swim goggles" viewBox="0 0 136 70" style="left:66%;top:54cqw;width:30%;transform:rotate(-12deg)" stroke="#172f5b" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" text-anchor="middle" font-family="Arial Black,Arial" font-weight="900"><path d="M8 40Q5 1 67 9Q130 1 128 40" fill="none" stroke-width="9"/><path d="M51 39Q68 25 85 39" fill="none" stroke-width="7"/><g fill="#ff96ba"><rect x="6" y="24" width="53" height="39" rx="18"/><rect x="77" y="24" width="53" height="39" rx="18"/></g><g fill="#79d1ff"><rect x="13" y="31" width="39" height="25" rx="12"/><rect x="84" y="31" width="39" height="25" rx="12"/></g><path d="M23 44l6-6m65 6 6-6" stroke="white"/></svg></div></aside></div>
+<footer><span>★　anton's schedule</span><span id="demo"></span><span>CALENDAR / READ ONLY</span></footer></main>
+
+<script>const $=id=>document.getElementById(id),pad=n=>String(n).padStart(2,'0'),key=d=>[d.getFullYear(),pad(d.getMonth()+1),pad(d.getDate())].join('-'),date=s=>new Date(s+'T12:00:00'),offset=(d,n)=>new Date(d.getFullYear(),d.getMonth(),d.getDate()+n,12),today=key(new Date()),week=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],wd=d=>d.getDay(),fmt=d=>d.toLocaleDateString('en-US',{month:'short',day:'numeric'}),types=['only anton','stage','video','event'],colors=['#dceeff','#ffe587','#ffcce0','#eee6ff'],lines=['#346da2','#b97832','#bc5374','#8161ad'],style=t=>'style="--color:'+colors[t]+';--line:'+lines[t]+'"',dot=t=>'<i class="dot" '+style(t)+'></i>',esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+let focusDate=date(today),mode=0,items
+const schedule=[
+{date:'2027-01-03',title:'香港 签售',detail:'香港 KMS签售',memo:'',type:3,time:''},
+{date:'2027-01-10',title:'首尔 Hibye&签售',detail:'首尔 Insomnia Hibye&签售',memo:'',type:3,time:''}
+,{date:'2027-03-21',title:'🎂 Anton 生日',birthday:true,type:0,time:''},
+{date:'2027-03-26',title:'墨西哥 音乐节',detail:'墨西哥 TecatePalNorte 2027 音乐节',type:1,time:''}
+];items=schedule;
+const floorDate='2027-01-01',birthday=(x,full=false)=>'<div class="bday">'+(full?badge(x.type):'')+esc(x.title)+'</div>';
+$('sun').innerHTML='<path d="M4 5H66V38Q66 57 35 71Q4 57 4 38Z" fill="#18396d"/><path d="M9 10H61V38Q61 54 35 65Q9 54 9 38Z" fill="none" stroke="white" stroke-width="2"/><text x="35" y="46" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-size="30" font-weight="900" fill="#ffda44" stroke="#ffda44" stroke-width="0.7">AT</text>'
+let category=-1
+function filterBy(i){category=category===i?-1:i;render()}
+function badge(i){return '<strong class="badge" '+style(i)+'>'+types[i]+'</strong>'}
+function filters(){if(!$('legend').children.length)$('legend').innerHTML=types.map((t,i)=>'<button onclick="filterBy('+i+')" title="Select again to show all">'+dot(i)+t+'</button>').join('');Array.from($('legend').children).forEach((b,i)=>b.setAttribute('aria-pressed',category===i))}
+function pick(s){focusDate=date(s);render()}
+function move(n){let d=focusDate,m=d.getMonth()+n,y=d.getFullYear();focusDate=mode?offset(d,n*(mode===1?7:1)):new Date(y,m,Math.min(d.getDate(),new Date(y,m+1,0).getDate()),12);render()}
+function list(s){return items.filter(x=>x.date===s&&(category===-1||x.type===category)).sort((a,b)=>a.time.localeCompare(b.time))}
+function entries(s,full=false){return list(s).map(x=>x.birthday?birthday(x,true):'<div class="entry">'+badge(x.type)+'<b>'+(x.time||'Time TBA')+'</b>'+esc(full&&x.detail||x.title)+(full&&x.memo?'<span>'+esc(x.memo)+'</span>':'')+'</div>').join('')||(category<0?'<p>No plans yet</p>':'<p>No matching plans</p>')}
+function render(){filters();
+if(key(focusDate)<floorDate)focusDate=date(floorDate)
+$('prev').disabled=mode===0?key(focusDate).startsWith('2027-01'):mode===1?key(focusDate)<='2027-01-02':key(focusDate)===floorDate
+let d=focusDate,y=d.getFullYear(),m=d.getMonth(),s=key(d),start=offset(d,-wd(d))
+$('issue').textContent='NO. '+y+' · '+pad(m+1)
+$('heading').innerHTML=(mode===2?fmt(d):mode?fmt(key(start)<floorDate?date(floorDate):start)+' – '+fmt(offset(start,6)):d.toLocaleDateString('en-US',{month:'long'}))+'<small>'+(mode===1 && key(start)>=floorDate && start.getFullYear()!==offset(start,6).getFullYear()?start.getFullYear()+'–'+offset(start,6).getFullYear():y)+'</small>'
+$('tabs').innerHTML=['Month','Week','Day'].map((t,i)=>'<button class="'+(i===mode?'active':'')+'" onclick="mode='+i+';render()">'+t+'</button>').join('')
+$('dateTitle').textContent=fmt(d)+' · '+week[wd(d)]
+$('details').innerHTML=entries(s,true)
+
+let html=''
+if(!mode){
+let first=new Date(y,m,1),count=Math.ceil((wd(first)+new Date(y,m+1,0).getDate())/7)*7
+html='<div class="grid">'+[...week].map((w,i)=>'<div class="dow">'+w.toUpperCase()+'</div>').join('')
+for(let i=0;i<count;i++){
+let a=offset(first,i-wd(first)),k=key(a),events=list(k);if(k<floorDate){html+='<div class="cell out" aria-hidden="true"></div>';continue}
+html+='<div role="button" tabindex="0" onkeydown="if(event.key===\'Enter\')this.click()" onclick="pick(\''+k+'\')" class="cell '+(a.getMonth()!=m?'out ':'')+(k===s?'selected ':'')+(k===today?'now':'')+'"><span class="num '+(wd(a)%6===0?'weekend':'')+'">'+a.getDate()+'</span>'+events.slice(0,2).map(x=>x.birthday?birthday(x):'<div class="tag" '+style(x.type)+'>'+esc(x.title)+'</div>').join('')+(events.length>2?'<small>＋'+(events.length-2)+'</small>':'')+'</div>'
+}html+='</div>'
+}else if(mode===1){html='<div class="agenda">'+[...week].map((w,i)=>{let a=offset(start,i),k=key(a);if(k<floorDate)return "";return '<section class="'+(s===k?'selected':'')+'"><button onclick="pick(\''+k+'\')">'+fmt(a)+'<br>'+w+'</button><div>'+entries(k)+'</div></section>'}).join('')+'</div>'
+}else{html='<div class="agenda">'+list(s).filter(x=>x.birthday).map(x=>birthday(x,true)).join('')+['Morning','Afternoon','Evening',...(list(s).some(x=>!x.birthday&&!x.time)?['Time TBA']:[])].map((t,i)=>'<h3>'+t+'</h3>'+ (list(s).filter(x=>!x.birthday&&(!x.time?3:x.time<'12:00'?0:x.time<'18:00'?1:2)===i).map(x=>'<div class="entry">'+badge(x.type)+(x.time?'<b>'+x.time+'</b>':'')+esc(x.detail||x.title)+(x.memo?'<span>'+esc(x.memo)+'</span>':'')+'</div>').join('')||(category<0?'<p>No plans yet</p>':'<p>No matching plans</p>'))).join('')+'</div>'}
+$('calendar').innerHTML=html
+}
+
+render()
+</script></html>
+
+
+

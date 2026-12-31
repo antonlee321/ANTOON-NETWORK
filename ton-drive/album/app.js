@@ -163,6 +163,11 @@ document.onkeydown=e=>{
 window.onresize=()=>{if(!wall.open&&!full.open&&!locked&&mode!=='closed'&&!drag)draw()}
 
 if(window.parent!==window && location.search.includes('locker')){
- const exit=document.createElement('button');exit.id='leave';exit.textContent='×';exit.setAttribute('aria-label','返回储物柜')
+ const exit=document.createElement('button');exit.id='leave';exit.textContent='×';exit.setAttribute('aria-label',location.search.includes('from=phone')?'返回手机':'返回储物柜')
  exit.onclick=()=>parent.postMessage('ton-album-close',location.origin);$('nav').append(exit)
+}
+
+if(window.parent===window){
+ const exit=document.createElement('button');exit.id='leave';exit.textContent='×';exit.setAttribute('aria-label','返回储物柜')
+ exit.onclick=()=>location.assign('../locker/');$('nav').append(exit)
 }
