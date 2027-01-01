@@ -1,5 +1,89 @@
 [
   {
+    "date": "2026-12-29",
+    "stageDate": null,
+    "publishedKST": null,
+    "type": "stage",
+    "title": "D-D-Done",
+    "song": "D-D-Done",
+    "event": "Music Bank Global Festival in Japan",
+    "cam": "个人直拍",
+    "tags": [
+      "D-D-Done",
+      "Music Bank Global Festival in Japan",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "KBS Kpop",
+      "channel": "https://www.youtube.com/@KBSKpop"
+    },
+    "url": "https://www.youtube.com/watch?v=_w4HAtcH-1Q",
+    "rights": "official",
+    "id": "2026-12-29-_w4HAtcH-1Q",
+    "youtubeId": "_w4HAtcH-1Q",
+    "originalTitle": "[K-Fancam] 라이즈 앤톤 직캠 'D-D-Done' (RIIZE ANTON Fancam) @2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN",
+    "cover": null,
+    "thumbnailUrl": "https://i.ytimg.com/vi/_w4HAtcH-1Q/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2026-12-29",
+    "stageDate": null,
+    "publishedKST": null,
+    "type": "stage",
+    "title": "Do your dance",
+    "song": "Do your dance",
+    "event": "Music Bank Global Festival in Japan",
+    "cam": "个人直拍",
+    "tags": [
+      "Do your dance",
+      "Music Bank Global Festival in Japan",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "KBS Kpop",
+      "channel": "https://www.youtube.com/@KBSKpop"
+    },
+    "url": "https://www.youtube.com/watch?v=wkidBn7mq7U",
+    "rights": "official",
+    "id": "2026-12-29-wkidBn7mq7U",
+    "youtubeId": "wkidBn7mq7U",
+    "originalTitle": "[K-Fancam] 라이즈 앤톤 직캠 'Do your dance' (RIIZE ANTON Fancam) @2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN",
+    "cover": null,
+    "thumbnailUrl": "https://i.ytimg.com/vi/wkidBn7mq7U/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
+    "date": "2026-12-24",
+    "stageDate": "2026-12-24",
+    "publishedKST": null,
+    "type": "stage",
+    "title": "Hope from KWANGYA (1998)",
+    "song": "Hope from KWANGYA (1998)",
+    "event": "SBS Gayo Daejeon",
+    "cam": "个人直拍",
+    "tags": [
+      "Hope from KWANGYA (1998)",
+      "SBS Gayo Daejeon",
+      "个人直拍"
+    ],
+    "source": {
+      "name": "YouTube",
+      "author": "SBS",
+      "channel": "https://www.youtube.com/@SBSKPOP"
+    },
+    "url": "https://www.youtube.com/watch?v=v2ruR1-KtqM",
+    "rights": "official",
+    "id": "2026-12-24-v2ruR1-KtqM",
+    "youtubeId": "v2ruR1-KtqM",
+    "originalTitle": "[2026 가요대전 30th 4K] 라이즈 앤톤 '빛 (1998)' (RIIZE ANTON 'Hope from KWANGYA' FanCam)",
+    "cover": null,
+    "thumbnailUrl": "https://i.ytimg.com/vi/v2ruR1-KtqM/hqdefault.jpg",
+    "preDebut": false
+  },
+  {
     "date": "2026-12-22",
     "stageDate": null,
     "publishedKST": "2026-12-22",

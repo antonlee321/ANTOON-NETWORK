@@ -16,7 +16,7 @@ function show(n,source){
  current=n;pages.forEach((p,i)=>p.classList.toggle('active',i===n))
  if(n===0)lock.classList.remove('revealed')
  pages[n].style.transformOrigin=pt?((pt.left+pt.width/2-box.left)/box.width*100)+'% '+((pt.top+pt.height/2-box.top)/box.height*100)+'%':'50% 60%'
- animate(pages[n],[{opacity:.35,transform:n===2?'scale(.24)':old===0?'translateY(6%) scale(1.06)':'scale(.94)'},{opacity:1,transform:'none'}],380)
+ animate(pages[n],[{opacity:n===1?1:.35,transform:n===2?'scale(.24)':old===0?'translateY(6%) scale(1.06)':'scale(.94)'},{opacity:1,transform:'none'}],380)
 }
 function drag(el,fn){let a;el.addEventListener('pointerdown',e=>{a=e.clientY;e.target.setPointerCapture(e.pointerId)});el.addEventListener('pointerup',e=>{if(Math.abs(e.clientY-a)>40){fn(e.clientY<a?1:-1);el.addEventListener('click',e=>e.stopImmediatePropagation(),{once:true,capture:true})}})}
 bind(lock,'轻点查看通知',e=>{if(e.target.closest('.bottom,.bar'))show(1);else if(e.target.closest('.notification'))show(2,e.target);else if(!lock.classList.contains('revealed'))lock.classList.add('revealed');else show(1)})
@@ -29,7 +29,7 @@ function sheet(html){
 function clock(){let s=sheet('<b>World Clock</b><div></div>'),refresh=()=>q('div',s).innerHTML=['New Jersey','Seoul','New York','Shanghai'].map((c,i)=>'<div class="city">'+c+'<b>'+new Date().toLocaleTimeString('en-GB',{timeZone:['America/New_York','Asia/Seoul','America/New_York','Asia/Shanghai'][i]})+'</b></div>').join('');refresh();timer=setInterval(refresh,1000)}
 function out(url){window.open(url,'_blank','noopener')}
 let urlLink=(name,url)=>'<a target="_blank" rel="noopener" href="'+url+'">'+name+'</a>'
-function music(){sheet('<iframe title="TON AIR" src="https://open.spotify.com/embed/episode/'+pod+'" allow="autoplay; encrypted-media"></iframe>'+urlLink('TON AIR · 全部节目',root+'ton-air/')+urlLink('Spotify','https://open.spotify.com/episode/'+pod))}
+function music(){locker('air')}
 bind(q('.music'),'TON AIR 播放器',music);bind(q('.weather'),'世界时钟',clock)
 function rememberPhone(){
  try{sessionStorage.setItem('ton.mp4.last',JSON.stringify({page:current,category,scroll:feed.scrollTop,search:!form.hidden,values:fields.map(f=>f.value)}))}catch{}
@@ -38,21 +38,40 @@ function rememberPhone(){
 function locker(dest){
  rememberPhone()
  if(parent!==window)parent.postMessage(dest,location.origin)
- else location.assign(base)
+ else location.assign(({jpg:base+'?section=jpg',text:base+'?section=text',pov:root+'ton-drive/pov/',schedule:root+'schedule/',air:root+'ton-air/',cam:root+'stage/'})[dest]||base)
 }
 // One explicit global exit, separate from the phone's in-app back/home.
 function backToLocker(){try{sessionStorage.removeItem('ton.mp4.last')}catch{};if(parent!==window)parent.postMessage('locker',location.origin);else location.assign(base)}
 const leave=document.createElement('button');leave.className='phoneExit';leave.innerHTML='<span aria-hidden="true">×</span><strong>退出手机</strong>';leave.setAttribute('aria-label','退出手机，返回 TON DRIVE');leave.onclick=backToLocker;document.body.append(leave)
 for(const n of [0,1,2]){const status=q('.status b',pages[n]);status.textContent='03:21'}
 q('.snap').setAttribute('aria-label','照片小组件');
-all('.dock>span').forEach((b,i)=>bind(b,['Instagram','Photos','Stage','Files'][i],[()=>show(2,b),()=>locker('jpg'),()=>out(root+'stage/'),()=>backToLocker()][i]))
-all('.apps>div').forEach((b,i)=>bind(b,b.textContent.trim().slice(-5),[()=>locker('text'),()=>parent===window?location.assign('../pov/'):locker('pov'),()=>out(root+'ton-pool/'),clock][i]))
-q('.dock>span:last-child').remove();
-const apps=q('.apps');apps.replaceChildren();
-[['▶','Videos',0],['◉','Solo',1],['✦','Challenge',2],['♡','Saved',4]].forEach(([symbol,label,idx])=>{let b=document.createElement('div');b.innerHTML='<div class="icon video-shortcut">'+symbol+'</div><span>'+label+'</span>';bind(b,label,()=>{category=idx;render();show(2,b)});apps.append(b)});
-all('.dock>span').slice(1).forEach(b=>b.remove());
-q('.music').remove();q('.snap').style.pointerEvents='none';q('.dock').style.justifyContent='center';
-
+// Keep deliberate app roles: Notes, Clock, Calendar and IG, with distinct archive destinations below.
+const apps=q('.apps');
+const oldApps=all('.apps>div',apps),oldDock=all('.dock>span');
+const notes=oldApps[0],clockApp=oldApps[3];
+clockApp.lastChild.textContent='Clock';
+// Bright, original archive icons; each symbol represents its own destination.
+const glyph=(inner)=>'<svg viewBox="0 0 64 64" aria-hidden="true" focusable="false">'+inner+'</svg>';
+notes.firstElementChild.classList.add('ton-notes');
+notes.firstElementChild.innerHTML=glyph('<rect x="13" y="10" width="38" height="44" rx="7" fill="#fffef1"/><path d="M21 23h22M21 31h22M21 39h15" stroke="#d8990e" stroke-width="3.5" stroke-linecap="round"/><path d="M23 10v8m18-8v8" stroke="#a97100" stroke-width="3" stroke-linecap="round"/>');
+clockApp.firstElementChild.classList.add('ton-clock');
+clockApp.firstElementChild.innerHTML=glyph('<circle cx="32" cy="32" r="23" fill="#fff"/><circle cx="32" cy="32" r="18" fill="none" stroke="#dceafb" stroke-width="1.5" stroke-dasharray="2 7.4"/><path d="M32 18v15l10 6" fill="none" stroke="#153957" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M32 32 23 45" stroke="#fa9630" stroke-width="2" stroke-linecap="round"/><circle cx="32" cy="32" r="3" fill="#f88b23"/>');
+const calendar=document.createElement('div');
+calendar.innerHTML='<div class="icon calendar-icon"><small>CALENDAR</small><b>'+String(new Date().getDate()).padStart(2,'0')+'</b></div>Calendar';
+const ig=document.createElement('div');
+ig.innerHTML='<div class="icon ig-icon">'+glyph('<rect x="12" y="12" width="40" height="40" rx="14" fill="none" stroke="white" stroke-width="3.5"/><circle cx="32" cy="32" r="10" fill="none" stroke="white" stroke-width="3.5"/><path d="M43 20h2m-1-1v2" stroke="white" stroke-width="3" stroke-linecap="round"/>')+'</div>IG';
+apps.replaceChildren(notes,clockApp,calendar,ig);
+bind(notes,'Notes · TON.TEXT',()=>locker('text'));
+bind(clockApp,'World Clock',clock);
+bind(calendar,'Calendar · Schedule',()=>locker('schedule'));
+bind(ig,'IG · 视频档案',()=>{category=0;render();show(2,ig)});
+const dock=q('.dock');dock.replaceChildren();
+[['JPG',glyph('<rect x="14" y="11" width="34" height="37" rx="5" fill="#b5e4ff" transform="rotate(-11 31 29)"/><rect x="13" y="16" width="40" height="37" rx="5" fill="#fff"/><circle cx="42" cy="25" r="4" fill="#ffd65a"/><path d="m17 46 12-15 9 10 5-6 6 11Z" fill="#3f9ed9"/>'),'archive-photos','jpg'],['POV',glyph('<rect x="9" y="20" width="46" height="32" rx="9" fill="#fff"/><path d="m19 20 4-7h17l4 7" fill="#fff"/><circle cx="32" cy="35" r="12" fill="#0e6d82"/><circle cx="32" cy="35" r="7" fill="#2ec6de"/><circle cx="29" cy="32" r="2.7" fill="#eaffff"/>'),'archive-pov','pov'],['CAM',glyph('<rect x="10" y="17" width="44" height="36" rx="8" fill="#fff"/><path d="M10 24h44" stroke="#7c39dc" stroke-width="10"/><path d="m20 19 5 9m11-9 5 9" stroke="#fff" stroke-width="4"/><path d="m28 32 13 8-13 8Z" fill="#7c39dc"/>'),'archive-cam','cam']].forEach(([label,markup,cls,key])=>{
+ const b=document.createElement('button');b.type='button';b.className='archive-app';
+ b.innerHTML='<span class="'+cls+'">'+markup+'</span><small>'+label+'</small>';
+ b.setAttribute('aria-label','TON.'+label);b.onclick=()=>locker(key);dock.append(b);
+});
+bind(q('.snap'),'照片小组件 · TON.JPG',()=>locker('jpg'));
 const [back,search]=all('svg',nav)
 const profileLink=document.createElement('a');profileLink.href='https://www.instagram.com/yesitsanton';profileLink.target='_blank';profileLink.rel='noopener noreferrer';profileLink.textContent='yesitsanton';profileLink.className='profileLink';profileLink.setAttribute('aria-label','yesitsanton · Instagram 主页')
 nav.replaceChildren(back,profileLink,search)

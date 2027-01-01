@@ -68,7 +68,7 @@
     "cover": "assets/ton-air/ep-04.webp",
     "alt": "穿蓝色连帽衫的 ANTON 戴着耳机，封面写着「Life doesn’t follow a script」",
     "spotify": "https://open.spotify.com/episode/6VYCxxUjrE2XgUFiy3UUey?si=R2Ij_PeDSqCph7QRDbReAQ",
-    "playlist": "https://open.spotify.com/playlist/432z3YId85QjdIG0znkXCt?si=e88f72212cdd47b1&pt=81dbc727deaa851558b1fcade8d2b1cb",
+    "playlist": "https://open.spotify.com/playlist/432z3YId85QjdIG0znkXCt",
     "type": "music",
     "id": "ton-air-ep-04",
     "url": "https://open.spotify.com/episode/6VYCxxUjrE2XgUFiy3UUey?si=R2Ij_PeDSqCph7QRDbReAQ",
@@ -80,6 +80,49 @@
       "TON-AIR"
     ],
     "alt_en": "ANTON wears headphones and a blue hoodie. The cover reads “Life doesn’t follow a script.”",
-    "youtube": "https://www.youtube.com/watch?v=gZJw04xlE-Q"
+    "youtube": "https://www.youtube.com/watch?v=gZJw04xlE-Q",
+    "subtitles": "https://b23.tv/tdr99N9"
+  },
+  {
+    "number": "05",
+    "title": "Perspectives",
+    "alt": "ANTON 坐在夜晚的窗边，封面写着「Why saying goodbye so difficult for us?」",
+    "alt_en": "ANTON sits by a window at night. The cover reads “Why saying goodbye so difficult for us?”",
+    "spotify": "https://open.spotify.com/episode/1BAQSMvdoFWGPRVUshUPbV",
+    "youtube": "https://m.youtube.com/watch?v=jUhznlxQjUE",
+    "playlist": "https://open.spotify.com/playlist/2cKIjhSyoIHfv4eezX0MZn",
+    "subtitles": "https://b23.tv/1pmjzF3",
+    "cover": "assets/ton-air/ep-05.jpeg",
+    "type": "music",
+    "id": "ton-air-ep-05",
+    "url": "https://open.spotify.com/episode/1BAQSMvdoFWGPRVUshUPbV",
+    "source": {
+      "name": "Spotify",
+      "author": "TON-AIR"
+    },
+    "tags": [
+      "TON-AIR"
+    ]
+  },
+  {
+    "number": "06",
+    "title": "안녕（Annyeong）",
+    "alt": "身穿浅绿色上衣的 ANTON 坐在夜景窗前，封面写着「Make room for what’s next」",
+    "alt_en": "ANTON wears a pale green sweater by a window at night. The cover reads “Make room for what’s next.”",
+    "spotify": "https://open.spotify.com/episode/1qv3918Inj7VooWlWTajnz",
+    "youtube": "https://m.youtube.com/watch?v=ffeQPhbciFY&ra=m",
+    "playlist": "https://open.spotify.com/playlist/5lJCFPNUEOTkLmbuT0L4m8?si=e409e8b934894ed3&pt=be1074774f96c6f25c5b074724221d77",
+    "subtitles": "https://b23.tv/xNHWL1V",
+    "cover": "assets/ton-air/ep-06.jpeg",
+    "type": "music",
+    "id": "ton-air-ep-06",
+    "url": "https://open.spotify.com/episode/1qv3918Inj7VooWlWTajnz",
+    "source": {
+      "name": "Spotify",
+      "author": "TON-AIR"
+    },
+    "tags": [
+      "TON-AIR"
+    ]
   }
 ]

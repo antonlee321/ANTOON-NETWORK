@@ -226,13 +226,20 @@ window.addEventListener('popstate',e=>{
 })
 function openSectionFrame(key){
  const parentKey=currentFrame()?.key;
- const names={jpg:'album',mp4:'phone',pov:'pov'};
+ const names={jpg:'../album/',mp4:'../phone/',pov:'../pov/',schedule:'../../schedule/',air:'../../ton-air/',cam:'../../stage/'};
+ const linked=['schedule','air','cam'].includes(key);
  const dialog=document.createElement('dialog'),frame=document.createElement('iframe');
  dialog.className='ton-section-frame';frame.className='ton-section-content';
- frame.title={jpg:'TON.JPG',mp4:'TON.MP4',pov:'TON.POV'}[key];
+ frame.title={jpg:'TON.JPG',mp4:'TON.MP4',pov:'TON.POV',schedule:'Schedule',air:'TON-AIR',cam:'TON.CAM'}[key];
  frame.allow='autoplay; fullscreen; encrypted-media; picture-in-picture';frame.allowFullscreen=true;
- frame.src='../'+names[key]+'/?locker'+(parentKey==='mp4'?'&from=phone':'');
- dialog.append(frame);document.body.append(dialog);dialog.showModal();
+ frame.src=names[key]+'?locker'+(parentKey==='mp4'?'&from=phone':'');
+ dialog.append(frame);
+ if(linked){
+  dialog.classList.add('phone-linked');
+  const bar=document.createElement('div');bar.className='phone-linked-bar';
+  const back=document.createElement('button');back.type='button';back.textContent='返回手机桌面';back.onclick=()=>dialog.close();bar.append(back);dialog.append(bar);
+ }
+ document.body.append(dialog);dialog.showModal();
  trackSection(dialog,key,frame)
 }
 window.addEventListener('message',e=>{
@@ -240,5 +247,5 @@ window.addEventListener('message',e=>{
  if(e.origin!==location.origin||!active?.frame||e.source!==active.frame.contentWindow)return
  const command=e.data
  if(command==='ton-album-close'||command==='locker'){active.dialog.close();return}
- if(active.key==='mp4'&&['jpg','text','pov'].includes(command))launch(command)
+ if(active.key==='mp4'&&['jpg','text','pov','schedule','air','cam'].includes(command))launch(command)
 })

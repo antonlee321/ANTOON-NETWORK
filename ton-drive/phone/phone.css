@@ -52,3 +52,47 @@ main>div{position:absolute;inset:0;padding:0;display:none}main>div.active{displa
 @media(min-width:541px) and (max-width:700px){.phoneExit{top:8px;right:8px;padding:6px 8px;font-size:11px;min-height:34px}}
 
 @media(max-width:540px){.overlay .tools{padding-top:42px;height:94px}.p2 .profile{margin-top:12px}.p0 .bottom{min-height:44px}.p0 .bottom:focus-visible{outline:2px solid white;outline-offset:5px}}
+
+/* Ton Petit Monde home, based on the earlier archive arrangement. */
+.p0 .time,.p0 .date{color:#fff;text-shadow:0 2px 14px #061426a0}
+.p1 .apps{color:#fff;gap:8px;text-shadow:0 1px 6px #0a172f90;justify-content:space-between;font-size:13px}
+.p1 .apps>div{display:flex;flex-direction:column;align-items:center;min-width:55px}
+.p1 .calendar-icon{display:flex;flex-direction:column;justify-content:center;background:#f6f7f7;color:#24415c;gap:1px;box-shadow:0 2px 5px #0e203733}
+.calendar-icon small{font-size:10px;letter-spacing:.14em;color:#c76c65;font-weight:700}.calendar-icon b{font-size:29px;line-height:1;font-weight:650}
+.p1 .ig-icon{background:linear-gradient(145deg,#687cc5,#c55383 60%,#e7ae71);color:white}
+.p1 .ig-icon svg{width:74%;height:74%}
+.p1 .snap{cursor:pointer}
+.p1 .music{background:linear-gradient(145deg,#20374be8,#192c3adf);border:1px solid #c5d8e147;cursor:pointer;backdrop-filter:blur(16px);text-align:left}
+.p1 .radio-play{height:43px;width:43px;flex:none;border-radius:50%;display:grid;place-items:center;color:#20374b;background:#d5e6f4;font-size:17px;padding-left:2px}
+.p1 .music-caption{border-top:1px solid #e0e9f144;margin-top:12px;padding-top:9px;display:flex;justify-content:space-between;color:#dbe7f0;font-size:12px}
+.p1 .dock{max-width:none;display:flex;justify-content:space-evenly;align-items:center;background:#d0e3f259;backdrop-filter:blur(15px);padding:11px 18px;inset-inline:21px}
+.archive-app{display:flex;align-items:center;flex-direction:column;gap:5px;color:#fff;font-size:11px;letter-spacing:.08em;text-shadow:0 1px 5px #18304b}
+.archive-app span{overflow:hidden;width:54px;height:54px;border-radius:14px;display:grid;place-items:center;background:#edf5ff;margin:0}
+.archive-app span svg{width:100%;height:100%}.archive-app .flower{transform:scale(.84)}
+.p1 .widgets{gap:12px}.p1 .widgets section{flex:1;min-width:0}
+@media(max-width:540px){
+ .p1 .widgets,.p1 .apps,.p1 .music{margin-inline:26px}
+ .p1 .widgets{margin-top:calc(var(--space,20px) + 28px)}
+ .p1 .apps{margin-top:16px;font-size:12px}
+ .p1 .music{margin-top:18px}
+ .p1 .calendar-icon b{font-size:25px}
+ .p1 .dock{bottom:22px}
+ .p1 .music-caption{font-size:11px;margin-top:9px;padding-top:7px}
+ .p1 .radio-play{width:34px;height:34px;font-size:14px}
+}
+.short .p1 .widgets{margin-top:12px}.short .p1 .widgets section{height:120px}.short .p1 .apps{margin-top:12px}.short .p1 .music{margin-top:12px}.short .p1 .dock{padding-block:7px;bottom:18px}
+@media(max-width:540px){.short .p1 .widgets{margin-top:42px}.short .p1 .widgets section{height:110px}}
+
+/* Brighter archive home icons, independent from the surrounding photograph. */
+.p1 .apps .icon,.p1 .archive-app span{box-shadow:0 4px 9px #061a3d45,inset 0 0 0 1px #ffffff44;opacity:1;filter:none}
+.p1 .apps .icon svg,.p1 .archive-app span svg{width:100%;height:100%;display:block}
+.p1 .ton-notes{background:linear-gradient(150deg,#ffe35e,#ffb600)}
+.p1 .ton-clock{background:linear-gradient(150deg,#387eff,#1049b9)}
+.p1 .calendar-icon{background:#fff;color:#18263a;gap:3px;overflow:hidden}
+.p1 .calendar-icon small{display:block;background:#f33f4e;color:white;letter-spacing:.04em;width:100%;text-align:center;padding:4px 0;font-size:9px;line-height:1;}
+.p1 .calendar-icon b{flex:1;display:grid;place-items:center;padding-bottom:4px;font-size:28px}
+.p1 .ig-icon{background:radial-gradient(circle at 20% 105%,#ffd75d 4%,#ff5365 39%,#d72cb5 64%,#7440e9 90%)}
+.p1 .archive-app .archive-photos{background:linear-gradient(145deg,#71d1ff,#1678dc)}
+.p1 .archive-app .archive-pov{background:linear-gradient(145deg,#47dfc8,#0788b4)}
+.p1 .archive-app .archive-cam{background:linear-gradient(145deg,#b96bff,#6332cd)}
+.p1 .apps>div:focus-visible,.p1 .archive-app:focus-visible{outline:2px solid #fff;outline-offset:4px;border-radius:12px}
