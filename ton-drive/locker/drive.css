@@ -3,14 +3,14 @@
 .wing{top:0;bottom:0;width:39.5%;background-image:url(asset0.png);background-size:253.165% 100%}
 .leftwing{left:0}.rightwing{right:0;background-position:100% 0}
 .bay,#leaf{top:2.73%;bottom:3.91%;left:39.48%;width:21.15%}
-.bay{background:url(asset1.png) 53.26% 41.18%/387% 107.11%;box-shadow:0 0 1px #3e5c80}
+.bay{background:url(asset1.png?v=dog17) 53.26% 41.18%/387% 107.11%;box-shadow:0 0 1px #3e5c80}
 .bay:before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#0f244990,#04172dda);opacity:.98;transition:opacity .85s}
 .open .bay:before{opacity:0}
 #leaf{transform-origin:100% center;transform-style:preserve-3d;transform:translateZ(3px) rotateY(0deg);transition:transform 1.04s cubic-bezier(.43,.03,.2,1);z-index:2}
 .open #leaf{transform:translateZ(3px) rotateY(166deg)}
 .exterior,.liner{inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:2px}
 .exterior{background:url(asset0.png) 50.07% 41.18%/472.83% 107.11%;transform:translateZ(2.5px)}
-.liner{transform:rotateY(180deg) translateZ(2.5px);background:url(asset1.png) 79.59% 44%/588.5% 113.6%;border:3px ridge #c5def6;box-shadow:5px 3px 12px #18395755}
+.liner{transform:rotateY(180deg) translateZ(2.5px);background:url(asset1.png?v=dog17) 79.59% 44%/588.5% 113.6%;border:3px ridge #c5def6;box-shadow:5px 3px 12px #18395755}
 .edge{height:100%;width:5px;left:-2.5px;transform:rotateY(-90deg);background:linear-gradient(90deg,#7399c4,#cce6fd,#88b8dc)}
 .exterior:after,.liner:after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(100deg,#619ace55,transparent 65%);opacity:0;transition:opacity .52s}
 .open .exterior:after,#stage:not(.open) .liner:after{opacity:1}
@@ -43,7 +43,7 @@
 .albumHead,.noteHead{display:flex;gap:15px;align-items:baseline;flex-wrap:wrap;margin-right:28px}.albumHead h2{font:italic bold 30px Georgia}
 .bookCover{position:absolute;inset:0;background:repeating-linear-gradient(80deg,#b5946811 0 1px,transparent 1px 3px),linear-gradient(90deg,#e0d2bc,#f6f0e7 6%,#ece0cd);z-index:4;transform-origin:left;display:grid;place-items:center;pointer-events:none;animation:unfold .95s .16s ease-in-out forwards;backface-visibility:hidden}
 @keyframes unfold{to{transform:perspective(1300px) rotateY(-116deg);visibility:hidden}}
-.bookCover>div{display:grid;text-align:center;gap:10px;font:italic 20px Georgia}.bookCover b{font:700 28px Georgia;letter-spacing:3px}.bookCover i{display:block;background:url(asset1.png) 48.5% 21%/1120% auto;width:140px;height:155px;margin:auto;rotate:-6deg;box-shadow:0 4px 6px #1233}
+.bookCover>div{display:grid;text-align:center;gap:10px;font:italic 20px Georgia}.bookCover b{font:700 28px Georgia;letter-spacing:3px}.bookCover i{display:block;background:url(asset1.png?v=dog17) 48.5% 21%/1120% auto;width:140px;height:155px;margin:auto;rotate:-6deg;box-shadow:0 4px 6px #1233}
 #pages{position:relative;margin-top:12px}
 .layoutALBUM{padding:14px 14px 14px 38px;border-radius:8px;background:linear-gradient(90deg,#cfc6b4,#fffdf7 9%,#fcfbf7);box-shadow:0 3px #d4cbbb,0 5px ivory}
 .sheet,.layoutGRID{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;transform-origin:left}.layoutGRID,.layoutCALENDAR{max-height:54svh;overflow:auto;padding:8px}
@@ -67,7 +67,7 @@
 .glass{height:100%;display:flex;flex-direction:column;position:relative}
 .glass:before{content:'';position:absolute;width:27%;height:21px;top:9px;left:36.5%;background:#101824;border-radius:24px;z-index:3;pointer-events:none}
 .glass:after{content:'';position:absolute;bottom:5px;left:33%;width:34%;height:4px;border-radius:20px;background:#173b5a}
-#wake{position:absolute;inset:0;width:100%;height:100%;background:linear-gradient(#17366744,#25498711),url(asset1.png) 76.8% 64.9%/2000% auto;color:white;display:flex;flex-direction:column;align-items:center;justify-content:start;padding:18% 5% 9%;text-shadow:0 2px 12px #17345644;touch-action:none}
+#wake{position:absolute;inset:0;width:100%;height:100%;background:linear-gradient(#17366744,#25498711),url(asset1.png?v=dog17) 76.8% 64.9%/2000% auto;color:white;display:flex;flex-direction:column;align-items:center;justify-content:start;padding:18% 5% 9%;text-shadow:0 2px 12px #17345644;touch-action:none}
 #wake span{font:300 clamp(55px,10svh,90px)/1.12 Arial;letter-spacing:-4px}#wake small{font-size:16px}#wake strong{margin-top:auto;margin-bottom:20px;border-radius:16px;text-align:left;padding:15px;background:#ffffffe6;color:#153451;width:100%;font-size:15px;text-shadow:none}#wake em{font:14px Georgia}#wake i{font-size:13px;background:#214a78b0;padding:5px 15px;border-radius:18px}
 .phoneIn{animation:swipein .45s ease-out}@keyframes swipein{from{transform:translateY(85%);opacity:.2}}
 .status{display:flex;justify-content:space-between;font:bold 12px Arial;padding:13px 44px 8px 19px}.phoneIn h2{padding:5px 12px 3px;font-size:26px}.phoneIn .tabs{gap:1px;justify-content:space-evenly}.phoneIn .tabs button{font:700 11px Arial;padding:6px}
@@ -95,7 +95,7 @@
 .cut{display:block;width:100%;height:100%;object-fit:cover;object-position:center;min-width:0;min-height:0}
 .print .cut{transform:scale(1.08)}
 #camera button{width:100%;min-width:0}
-#wake{background:linear-gradient(#25497b52,#1c467f26),url(asset1.png) 45.56% 50.65%/3400% auto}
+#wake{background:linear-gradient(#25497b52,#1c467f26),url(asset1.png?v=dog17) 45.56% 50.65%/3400% auto}
 .edition:not(.searching) .filters{display:none}
 .toolsRow,.phoneTitle,.transport,#providers,.outlinks{display:flex;align-items:center;gap:8px}
 .toolsRow button{font:500 13px/32px Arial,sans-serif;letter-spacing:.04em;border-bottom:1px solid #43618345;color:#254260}
@@ -228,3 +228,21 @@
 /* Nested desktop shortcuts preserve the phone below the opened archive. */
 .ton-section-frame.phone-linked .ton-section-content{height:calc(100% - 48px)}
 .ton-section-frame.phone-linked .phone-linked-bar{height:48px;display:flex;justify-content:center;align-items:center;background:#f6f9fc;border-top:1px solid #bed3e3}.phone-linked-bar button{font:600 14px system-ui;color:#23496b;padding:9px 22px;border:1px solid #a5bfd5;border-radius:22px;background:white;cursor:pointer}
+
+/* The original swimming souvenir remains in the photograph; its two fields
+   are updated as aligned typeset labels and the entire ticket opens SwimCloud. */
+#stage{container-type:inline-size}
+#swimTicket{position:absolute;left:64.45%;top:65.72%;width:14.05%;height:8.6%;transform:rotate(-7.1deg);z-index:7;display:block;cursor:pointer;text-decoration:none;outline:none}
+#stage.open #swimTicket,#stage.busy #swimTicket{z-index:1}
+#swimTicket:focus-visible{outline:2px solid #27588a;outline-offset:3px;border-radius:2px}
+#swimTicket:hover{box-shadow:0 0 0 1px #f9f5e4aa;border-radius:2px}
+#swimTicket span{position:absolute;display:block;white-space:nowrap;font-family:"Arial Narrow","Helvetica Neue",Arial,sans-serif;line-height:1;color:#24364f;font-weight:700;letter-spacing:.035em;background:#e9e4dc;box-shadow:0 0 .18cqw .08cqw #e9e4dc}
+#swimTicket .swim-ticket-number{right:4.8%;top:5.7%;font-size:.77cqw;color:#9c3f3c;letter-spacing:.01em;padding:.12cqw .17cqw}
+#swimTicket .swim-ticket-club{left:6.8%;bottom:5%;font-size:.67cqw;letter-spacing:.055em;padding:.10cqw .12cqw}
+
+/* Separate mascot artwork preserves its original natural aspect ratio. */
+.locker-mascot{position:absolute;display:block;width:49%;height:auto;right:0%;bottom:7.3%;pointer-events:none;user-select:none;filter:drop-shadow(1px 2px 2px #163c5a26);z-index:0}
+
+/* The existing goggle pixels are rendered above the mascot, not behind it. */
+.locker-mascot-shadow{position:absolute;right:5%;bottom:7%;width:37%;height:2.8%;background:radial-gradient(ellipse,#19395250 0%,#19395225 42%,transparent 76%);pointer-events:none;z-index:0}
+.locker-goggles-front{position:absolute;inset:0;background:url(asset1.png?v=dog17) 53.26% 41.18%/387% 107.11% no-repeat;clip-path:polygon(25.023% 89.433%, 27.039% 88.806%, 32.078% 88.597%, 34.597% 87.969%, 38.376% 87.760%, 43.415% 87.969%, 46.691% 88.492%, 49.966% 89.120%, 53.746% 88.910%, 58.029% 89.015%, 61.556% 89.433%, 63.824% 89.956%, 69.115% 90.584%, 72.138% 91.002%, 72.642% 92.258%, 70.878% 93.094%, 66.595% 92.990%, 62.312% 92.676%, 58.281% 93.094%, 52.486% 92.990%, 49.210% 92.467%, 46.943% 91.839%, 46.187% 92.258%, 42.156% 92.676%, 37.117% 92.362%, 33.841% 91.839%, 31.826% 91.421%, 26.283% 91.421%, 24.771% 90.793%);z-index:0;pointer-events:none}
